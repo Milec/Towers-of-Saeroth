@@ -1,0 +1,79 @@
+{
+  "_id": "729ac74773fa2bb6",
+  "_stats": {
+    "coreVersion": "14.364"
+  },
+  "name": "Session 6 — Caravan Wreckage",
+  "active": false,
+  "navigation": false,
+  "width": 1536,
+  "height": 1024,
+  "padding": 0,
+  "initial": {
+    "x": 768,
+    "y": 512,
+    "scale": 0.65
+  },
+  "initialLevel": "defaultLevel0000",
+  "thumb": "modules/saeroth-pf2e-content/assets/maps/caravan-wreckage.webp",
+  "grid": {
+    "type": 1,
+    "size": 64,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15,
+    "color": "#c6bca3",
+    "style": "solidLines",
+    "thickness": 1
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 0
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": true,
+    "cycle": false,
+    "globalLight": {
+      "enabled": true,
+      "bright": true,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    }
+  },
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Ground",
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "background": {
+        "src": "modules/saeroth-pf2e-content/assets/maps/caravan-wreckage.webp",
+        "color": "#34352a"
+      },
+      "textures": {
+        "fit": "fill"
+      }
+    }
+  ],
+  "walls": [],
+  "lights": [],
+  "tokens": [],
+  "notes": [],
+  "sounds": [],
+  "drawings": [],
+  "regions": [],
+  "tiles": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "saeroth": {
+      "source": "campaign/sessions/Session 6 Prep - The Bandits of Frohn.md"
+    }
+  }
+}
