@@ -50,7 +50,7 @@ Forest, conifer and tropical canopy now follow the forest biomes as contiguous w
 
 Country, pass and settlement names are in the final labels layer, above terrain, settlement/POI symbols, trade goods, selection and journey overlays. Name visibility filters still apply.
 
-Current estimated world population: 30,722,498 (26,463,423 rural; 4,259,075 in settlements), including unclaimed lands. The southern wilderness remains unpopulated. This sums corrected rural cell data and current settlements using the atlas population multiplier; see world-population.json.
+Current estimated world population: 30,838,983 (26,463,423 rural; 4,375,560 in settlements), including unclaimed lands. The southern wilderness remains unpopulated. This sums corrected rural cell data and current settlements using the atlas population multiplier; see world-population.json.
 
 
 ## Progressive cartography
