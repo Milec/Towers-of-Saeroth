@@ -30,9 +30,10 @@ The [[Vox Silentii]] serve as Melisor's secret police.
 
 ## Government
 
-**Headmaster.** The Headmaster is Melisor's head of state and has final say
-over all its affairs. They often defer to the Council's judgment and let
-the Curia carry on its legislative work.
+**Headmaster.** Archmage Melisor founded Melisor Academy in Thelemar and
+still leads it. As Headmaster, they are also the Magocracy's head of state
+and have final say over all its affairs. They often defer to the Council's
+judgment and let the Curia carry on its legislative work.
 
 **Council of Archmages.** The heads of Melisor's five orders each hold
 one seat, including the head of the Curia. The archmages make decisions
