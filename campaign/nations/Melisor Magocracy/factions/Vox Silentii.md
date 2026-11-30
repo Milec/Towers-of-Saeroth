@@ -34,7 +34,9 @@ own officers. Members keep their directorate ranks while serving on the Detail.
 
 ## Directorates
 
-Each directorate draws its wizards from one arcane school.
+Most Vox agents are wizards trained in one of the three arcane schools below.
+Each directorate draws its wizards from its associated school. Sorcerers,
+bards, and other spellcasters also serve in the Vox.
 
 - **Inquiry (Mentalist School).** [[Aelia Venn]] directs the officers who
   interview witnesses, examine memories, and look for magical coercion or
