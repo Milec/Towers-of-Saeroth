@@ -7,6 +7,8 @@ Every [[Vox Silentii]] agent receives the Last Key when sworn in. The tattoo
 is an invisible key on the inside of the wrist. Its teeth identify the
 receiving seal assigned to the agent.
 
+![A pair of silver key tattoos appears as two Vox Silentii agents touch wrists](Last%20Key.webp)
+
 ```pf2e-stats
 # Last Key
 ## Item 13
