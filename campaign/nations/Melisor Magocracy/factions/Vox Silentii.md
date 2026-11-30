@@ -78,6 +78,11 @@ warrant.
 
 ## Office of the Seal
 
-The Office of the Seal reports directly to the First Voice and serves all
-three directorates. Its quartermasters issue Last Keys, assign receiving seals,
-and record whose bodies come back.
+The Office of the Seal serves all three directorates and has two ranks.
+
+- **Locksmith.** Leads the office and reports directly to the First Voice.
+  The Locksmith establishes receiving locations by creating the fixed return
+  seals there. They magically invest each Mold with the ability to bind Last
+  Keys to agents.
+- **Molds.** The office's other sworn officers. They issue and bind Last Keys,
+  assign each tattoo to a return seal, and record whose bodies come back.

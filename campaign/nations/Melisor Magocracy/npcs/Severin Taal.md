@@ -12,9 +12,9 @@ academies taught him how many doors lead to a student's room
 instead of a laboratory.
 
 Taal wants to know whether a particular receiving seal could have admitted
-the same dead agent twice. He has offered to examine it with its quartermaster
-present. His first concern is whether a subsequent change to the wards could
-have altered the room without showing up in the [[Vox Silentii]] ledger.
+the same dead agent twice. He has asked the Mold who tends it to be present
+for the examination. His first concern is whether a change to the wards
+could have altered the room without showing up in the [[Vox Silentii]] ledger.
 
 **At the table.** He reads a warrant through once in silence and again aloud,
 including any limitations. For a witness who expects trouble, he finds a seat
