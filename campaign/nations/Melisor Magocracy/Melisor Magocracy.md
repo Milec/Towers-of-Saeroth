@@ -18,6 +18,8 @@ spellblade theory — mixing the sword into the working is held to be a failure
 of the working — which has left the discipline to duellists like
 [[Ashwin Devaraj (The Drink)]], who are hired constantly and cited never.
 
+The [[Vox Silentii]] serve as Melisor's secret police.
+
 - **Founded** c. 2190 AR, when a single academy annexed its own hinterland to stop being taxed by it. The academy itself dates to c. 2010. The Council of Archmages is the original faculty board and has never entirely stopped behaving like one.
 - **Capital** Thelemar, a city of competing spires where each great academy builds upward to overlook its rivals
 - **Geography** A high plateau chosen for the ley-lines beneath it; academy-cities scattered across it, linked by teleportation circles rather than roads
