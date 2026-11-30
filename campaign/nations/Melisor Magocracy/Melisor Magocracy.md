@@ -2,7 +2,7 @@
 title: Melisor Magocracy
 type: nation
 theme: Arcane supremacy
-government: Council of Archmages
+government: Headmaster, Council of Archmages, and Curia Arcana
 founded: c. 2190 AR; the first academy, c. 2010
 view: nation
 ---
@@ -18,7 +18,7 @@ The [[Vox Silentii]] serve as Melisor's secret police.
 - **Founded** c. 2190 AR, when a single academy annexed its own hinterland to stop being taxed by it. The academy itself dates to c. 2010. The Council of Archmages is the original faculty board and has never entirely stopped behaving like one.
 - **Capital** Thelemar, a city of competing spires where each great academy builds upward to overlook its rivals
 - **Geography** A high plateau chosen for the ley-lines beneath it; academy-cities scattered across it, linked by teleportation circles rather than roads
-- **Government** Council of Archmages representing the greatest magical academies
+- **Government** A Headmaster with final authority, a Council of Archmages, and a two-house Curia
 - **Races** [[Human|Humans]], [[Elf|Elves]], [[Gnome|Gnomes]], [[Tiefling|Tieflings]], [[Fetchling|Fetchlings]], any race with magical aptitude
 - **Naming** Latinate and invented for effect, because half of them chose it. Thessaly Orne, Magister Calvane
 - **Faith** Patron [[Nethys]], god of magic in all its forms, whose temple sits at the centre of every academy campus. [[Irori]] is the scholar's second god here — self-perfection through study is how Melisor justifies its own hierarchy
@@ -27,6 +27,28 @@ The [[Vox Silentii]] serve as Melisor's secret police.
 - **History** Sold arcane artillery and weather to both sides of the [[The Two-Crown War|Two-Crown War]] through separately incorporated academies, and has never apologised for it. The Council's modern horror of ruling on anything dates precisely from the two decades of recrimination that followed.
 - **Reputation** Arrogant, brilliant, indispensable
 - **Tension** Two academies claim the same [[Magitech]] process, and the Council of Archmages has stalled on ruling for a year rather than hand either one the prestige
+
+## Government
+
+**Headmaster.** The Headmaster is Melisor's head of state and has final say
+over all its affairs. They often defer to the Council's judgment and let
+the Curia carry on its legislative work.
+
+**Council of Archmages.** The heads of Melisor's five orders each hold
+one seat, including the head of the Curia. The archmages make decisions
+together by majority vote. The Headmaster can let a vote stand or give
+a different ruling.
+
+**Curia Arcana.** The senators help make laws in two houses that sit
+separately from the Council. One house represents magical residents.
+The other speaks for mundane residents. Both houses are made up of
+powerful spellcasters who have earned public esteem and generally
+stand below the archmages.
+
+**Vox Silentii.** The Vox answer only to the Headmaster and work to
+maintain the Magocracy's stability and prosperity. The First Voice
+attends every Council meeting as an observer and hears the archmages'
+judgment. Orders to the Vox come from the Headmaster.
 
 ## Orders of Melisor
 
@@ -64,8 +86,9 @@ Every spellcaster in the Magocracy must register. Visiting spellcasters
 register at a local Magistratuum office. An unregistered spellcaster is
 classed as a rogue caster and treated as a fugitive under Melisor law.
 
-Practising alchemy requires an alchemy license. Anyone who also casts
-spells must register as a spellcaster.
+The [[Collegium Fabrorum]] issues the standard license to practise alchemy.
+Each order may issue specialized alchemy permits for work within its own remit.
+Alchemists who cast spells must also register as spellcasters.
 
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Elven Confederacy]] — **Trade**: Magical plants to the academies. …
