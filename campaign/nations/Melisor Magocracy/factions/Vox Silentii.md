@@ -3,8 +3,10 @@ title: Vox Silentii
 type: faction
 ---
 
-The Vox Silentii are the secret police of the [[Melisor Magocracy]].
-[[The First Voice]] directs the organization and answers to the Council of Archmages.
+The Vox Silentii are the secret police of the [[Melisor Magocracy]]. They
+work to maintain the Magocracy's stability and prosperity and answer only to
+the Headmaster. [[The First Voice]] directs the Vox and attends every Council
+of Archmages meeting as an observer.
 
 Every sworn agent bears a [[Last Key]], an invisible wrist tattoo used for
 recognition and the return of their body on death.
