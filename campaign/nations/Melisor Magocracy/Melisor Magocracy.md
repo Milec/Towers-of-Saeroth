@@ -21,7 +21,7 @@ of the working — which has left the discipline to duellists like
 The [[Vox Silentii]] serve as Melisor's secret police.
 
 - **Founded** c. 2190 AR, when a single academy annexed its own hinterland to stop being taxed by it. The academy itself dates to c. 2010. The Council of Archmages is the original faculty board and has never entirely stopped behaving like one.
-- **Capital** Thelemar, a city of competing spires where each great academy builds upward to overlook its rivals
+- **Capital** [[Thelemar]], the leading centre of wizardry in Saeroth, with about 120,000 residents and scarce housing
 - **Geography** A high plateau chosen for the ley-lines beneath it; academy-cities scattered across it, linked by teleportation circles rather than roads
 - **Government** Council of Archmages representing the greatest magical academies
 - **Races** [[Human|Humans]], [[Elf|Elves]], [[Gnome|Gnomes]], [[Tiefling|Tieflings]], [[Fetchling|Fetchlings]], any race with magical aptitude
