@@ -6,9 +6,10 @@ founder: Archmage Melisor
 headmaster: Archmage Melisor
 ---
 
-Archmage Melisor founded Melisor Academy in [[Thelemar]], the capital of
-the [[Melisor Magocracy]], and still leads it as Headmaster. It is Saeroth's
-foremost school of magic.
+Archmage Melisor founded Melisor Academy in [[Thelemar]] and still leads it
+as Headmaster. Saeroth's foremost school of magic is also the founding seat
+of the [[Melisor Magocracy]]. Around 2190 AR, the academy annexed its
+hinterland and its faculty board became the Council of Archmages.
 
 Its curriculum spans every magical discipline. Accomplished spellcasters
 teach across the academy, from practical spellwork to planar study and
