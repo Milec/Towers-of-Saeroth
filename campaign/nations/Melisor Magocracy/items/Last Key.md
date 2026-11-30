@@ -21,7 +21,7 @@ receiving seal assigned to the agent.
 
 **Recognition** Two bearers can touch their wrists together and deliberately reveal their marks. Each sees the other's key for 1 round.
 
-**Assignment** A Vox quartermaster can bind a Last Key to a fixed receiving seal while at that seal. Each Last Key has one assigned seal.
+**Assignment** A Mold invested by the Locksmith can bind a Last Key to an agent and assign it to a fixed receiving seal created by the Locksmith. The Mold must be at the new seal to assign or change the destination. Each Last Key has one assigned seal.
 
 **Final Return** When the bearer dies, the mark activates automatically. The body, its worn gear, and the contents of worn containers teleport to its assigned seal anywhere on Saeroth on the same plane. A destroyed seal or a ward blocking teleportation at either end prevents the return. A successful return leaves a key-shaped trace of silver ash where the wrist was.
 
