@@ -10,3 +10,6 @@ Red Mantis School.
 ![Vox Silentii emblem, an ornate silver key on a crimson shield](Vox%20Silentii%20emblem.jpg)
 
 The banner reads *Silentium est lex* (Silence is law).
+
+The [[Wand of the Special Drip Cannon]] illustration uses the emblem's silver
+and crimson motif.
