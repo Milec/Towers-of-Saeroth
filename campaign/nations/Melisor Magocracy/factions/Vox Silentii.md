@@ -3,9 +3,8 @@ title: Vox Silentii
 type: faction
 ---
 
-The Vox Silentii are the secret police of the [[Melisor Magocracy]]. Their
-members are wizards from the Mentalist School, the Shadow Veils School, and the
-Red Mantis School.
+The Vox Silentii are the secret police of the [[Melisor Magocracy]]. The First
+Voice directs the organization and answers to the Council of Archmages.
 
 Every sworn agent bears a [[Last Key]], an invisible wrist tattoo used for
 recognition and the return of their body on death.
@@ -16,3 +15,34 @@ The banner reads *Silentium est lex* (Silence is law).
 
 The [[Wand of the Special Drip Cannon]] illustration uses the emblem's silver
 and crimson motif.
+
+## Directorates
+
+Each directorate draws its wizards from one arcane school.
+
+- **Inquiry (Mentalist School).** Builds cases by interviewing witnesses,
+  examining memories, and looking for magical coercion or tampering.
+- **Operations (Shadow Veils School).** Maintains covers and sources, verifies
+  leads in the field, and usually leads cases that involve several directorates.
+- **Enforcement (Red Mantis School).** Carries out warrants, arrests dangerous
+  spellcasters, and seizes proscribed magic. The First Voice authorizes lethal
+  force.
+
+## Special Agents
+
+The First Voice can commission an officer from any of the three directorates
+as a Special Agent, on the recommendation of that officer's director. Special
+Agents remain in their home directorates and can take assignments alone. Their
+orders set the scope of each mission, and the usual warrant rules still apply.
+The First Voice can assign them directly to cases that span directorates.
+
+An Inquiry Special Agent might examine a witness's altered memory. An
+Operations Special Agent might trace a lead through an academy under cover. An
+Enforcement Special Agent might take custody of a forbidden grimoire under
+warrant.
+
+## Office of the Seal
+
+The Office of the Seal reports directly to the First Voice and serves all
+three directorates. Its quartermasters issue Last Keys, assign receiving seals,
+and record whose bodies come back.
