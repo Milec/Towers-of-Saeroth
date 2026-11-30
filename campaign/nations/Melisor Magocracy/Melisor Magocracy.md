@@ -15,7 +15,7 @@ utterly indispensable to anyone who needs magic done properly.
 
 The [[Vox Silentii]] serve as Melisor's secret police.
 
-- **Founded** c. 2190 AR, when a single academy annexed its own hinterland to stop being taxed by it. The academy itself dates to c. 2010. The Council of Archmages is the original faculty board and has never entirely stopped behaving like one.
+- **Founded** c. 2190 AR, when [[Melisor Academy]] annexed its own hinterland to stop being taxed by it. The academy itself dates to c. 2010. The Council of Archmages is the original faculty board and has never entirely stopped behaving like one.
 - **Capital** [[Thelemar]], the leading centre of wizardry in Saeroth, with about 120,000 residents and scarce housing
 - **Geography** A high plateau chosen for the ley-lines beneath it; academy-cities scattered across it, linked by teleportation circles rather than roads
 - **Government** A Headmaster with final authority, a Council of Archmages, and a two-house Curia
@@ -58,6 +58,11 @@ judgment. Orders to the Vox come from the Headmaster.
 - [[Collegium Fabrorum]] builds public works and maintains the teleportation network.
 - [[Curia Arcana]] brings together Melisor's senators.
 - [[Schola Suprema]] pursues advanced magical research and recovers lost knowledge.
+
+Students at [[Melisor Academy]] can join an order while still enrolled. The
+work gives them practical experience and helps keep Melisor's services
+running. After graduation, they can serve their order full time or seek
+their fortunes elsewhere.
 
 ## Magic and social standing
 
