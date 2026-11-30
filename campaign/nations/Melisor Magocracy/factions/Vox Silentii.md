@@ -16,6 +16,18 @@ The banner reads *Silentium est lex* (Silence is law).
 The [[Wand of the Special Drip Cannon]] illustration uses the emblem's silver
 and crimson motif.
 
+## Office of the First Voice
+
+The **Second Voice** is the First Voice's executive assistant. They organize
+briefings, record decisions, and relay sealed orders. They can act on the First
+Voice's behalf in matters the First Voice has expressly delegated.
+
+The **First Voice's Detail** is a standing team of three officers, one drawn
+from each directorate. They take their assignments from the First Voice and
+report back directly. The First Voice calls on the Detail for sensitive cases
+that need all three schools and for inquiries into the conduct of the Vox's
+own officers. Members keep their directorate ranks while serving on the Detail.
+
 ## Directorates
 
 Each directorate draws its wizards from one arcane school.
