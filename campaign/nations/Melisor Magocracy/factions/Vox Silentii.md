@@ -28,11 +28,28 @@ Each directorate draws its wizards from one arcane school.
   spellcasters, and seizes proscribed magic. The First Voice authorizes lethal
   force.
 
+## Directorate ranks
+
+Inquiry, Operations, and Enforcement use the same ranks, from junior to
+senior.
+
+1. **Agent.** A sworn officer who carries out assignments and reports findings.
+2. **Senior Agent.** Supervises junior agents and leads small teams on an
+   assignment.
+3. **Case Officer.** Runs a case from opening to closure. They assign work to
+   agents, keep the case record, and request warrants when needed.
+4. **Section Chief.** Oversees several cases, assigns Case Officers, and
+   decides which cases get staff when priorities compete.
+5. **Deputy Director.** Coordinates work across sections and acts for the
+   Director in their absence.
+6. **Director.** Sets the directorate's priorities and answers to the First
+   Voice.
+
 ## Special Agents
 
 The First Voice can commission an officer from any of the three directorates
 as a Special Agent, on the recommendation of that officer's director. Special
-Agents remain in their home directorates and can take assignments alone. Their
+Agents keep their rank and directorate and can take assignments alone. Their
 orders set the scope of each mission, and the usual warrant rules still apply.
 The First Voice can assign them directly to cases that span directorates.
 
