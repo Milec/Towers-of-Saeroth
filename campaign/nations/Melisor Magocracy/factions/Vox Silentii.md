@@ -3,8 +3,8 @@ title: Vox Silentii
 type: faction
 ---
 
-The Vox Silentii are the secret police of the [[Melisor Magocracy]]. The First
-Voice directs the organization and answers to the Council of Archmages.
+The Vox Silentii are the secret police of the [[Melisor Magocracy]].
+[[The First Voice]] directs the organization and answers to the Council of Archmages.
 
 Every sworn agent bears a [[Last Key]], an invisible wrist tattoo used for
 recognition and the return of their body on death.
@@ -18,9 +18,9 @@ and crimson motif.
 
 ## Office of the First Voice
 
-The **Second Voice** is the First Voice's executive assistant. They organize
-briefings, record decisions, and relay sealed orders. They can act on the First
-Voice's behalf in matters the First Voice has expressly delegated.
+The **Second Voice**, [[Ione Varro]], is the executive assistant. She organizes
+briefings, records decisions, and relays sealed orders. She can act on the
+First Voice's behalf in matters the First Voice has expressly delegated.
 
 The **First Voice's Detail** is a standing team of three officers, one drawn
 from each directorate. They take their assignments from the First Voice and
@@ -28,17 +28,23 @@ report back directly. The First Voice calls on the Detail for sensitive cases
 that need all three schools and for inquiries into the conduct of the Vox's
 own officers. Members keep their directorate ranks while serving on the Detail.
 
+- [[Neria Corven]], Inquiry Case Officer
+- [[Mara Voss]], Operations Senior Agent and Special Agent
+- [[Severin Taal]], Enforcement Senior Agent
+
 ## Directorates
 
 Each directorate draws its wizards from one arcane school.
 
-- **Inquiry (Mentalist School).** Builds cases by interviewing witnesses,
-  examining memories, and looking for magical coercion or tampering.
-- **Operations (Shadow Veils School).** Maintains covers and sources, verifies
-  leads in the field, and usually leads cases that involve several directorates.
-- **Enforcement (Red Mantis School).** Carries out warrants, arrests dangerous
-  spellcasters, and seizes proscribed magic. The First Voice authorizes lethal
-  force.
+- **Inquiry (Mentalist School).** [[Aelia Venn]] directs the officers who
+  interview witnesses, examine memories, and look for magical coercion or
+  tampering.
+- **Operations (Shadow Veils School).** [[Lucan Rell]] oversees covers,
+  sources, and field verification. His officers usually lead cases that
+  involve several directorates.
+- **Enforcement (Red Mantis School).** [[Tiber Sorn]] directs the officers who
+  carry out warrants, arrest dangerous spellcasters, and seize proscribed
+  magic. The First Voice authorizes lethal force.
 
 ## Directorate ranks
 
