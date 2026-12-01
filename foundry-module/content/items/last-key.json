@@ -1,0 +1,58 @@
+{
+  "name": "Last Key",
+  "type": "equipment",
+  "img": "https://raw.githubusercontent.com/Milec/Towers-of-Saeroth/6e3366f03215ff75ac5e86770c8e1244e6d0eb56/campaign/nations/Melisor%20Magocracy/items/Last%20Key.webp",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 0
+    },
+    "containerId": null,
+    "description": {
+      "value": "<p>Every Vox Silentii agent receives the Last Key when sworn in. The tattoo is an invisible key on the inside of the wrist. Its teeth identify the receiving seal assigned to the agent.</p>\n<p><strong>Usage</strong> tattooed on the inner wrist</p>\n<hr />\n<p><strong>Recognition</strong> Two bearers can touch their wrists together and deliberately reveal their marks. Each sees the other's key for 1 round.</p>\n<p><strong>Assignment</strong> A Mold invested by the Locksmith can bind a Last Key to an agent and assign it to a fixed receiving seal created by the Locksmith. The Mold must be at the new seal to assign or change the destination. Each Last Key has one assigned seal.</p>\n<p><strong>Final Return</strong> When the bearer dies, the mark activates automatically. The body, its worn gear, and the contents of worn containers teleport to its assigned seal anywhere on Saeroth on the same plane. A destroyed seal or a ward blocking teleportation at either end prevents the return. A successful return leaves a key-shaped trace of silver ash where the wrist was.</p>\n<p><strong>Failsafe</strong> If the teleportation fails, the mark releases a @Template[type:burst|distance:5]{5-foot burst} of 6th-rank <em>disintegrate</em> centered on the bearer’s body. Each creature in the burst takes @Damage[12d10[untyped]]{12d10 untyped damage} with a @Check[fortitude|dc:31|basic|options:area-effect]{DC 31 basic Fortitude save}. A creature reduced to 0 HP by this damage turns to fine powder, leaving its gear behind.</p>\n<p>The bearer’s corpse and its gear, unattended objects, and force constructs in the burst are destroyed. Only matter in the burst is affected, up to a 10-foot cube of matter in total. Artifacts and similarly powerful objects are unaffected.</p>\n<p>The mark burns out whether the return succeeds or the failsafe triggers.</p>\n<p><em>Rules reference: Disintegrate, Player Core p. 325.</em></p>",
+      "gm": ""
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 13
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {}
+    },
+    "publication": {
+      "license": "",
+      "remaster": true,
+      "title": "Towers of Saeroth"
+    },
+    "quantity": 1,
+    "rules": [],
+    "size": "med",
+    "slug": "last-key",
+    "traits": {
+      "rarity": "rare",
+      "value": [
+        "invested",
+        "magical",
+        "tattoo",
+        "teleportation"
+      ],
+      "otherTags": []
+    },
+    "usage": {
+      "value": "tattooed-on-the-body"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "pf2e",
+    "systemVersion": "8.5.0"
+  }
+}

@@ -6,6 +6,28 @@ player ancestries as a native PF2e Item compendium. The
 initial build discovers five existing campaign statblocks, including Skinwright,
 The Cream Man, Wenzel Grauth, Garrick Thorne, and Ashwin Devaraj.
 
+## Standalone PF2e item imports
+
+[Download the Item JSON files](content/items/) for a Foundry PF2e world. In the
+Items directory, create an Item of the type below, then right-click it, choose
+**Import Data**, and select the matching file. Repeat for each item you want.
+These files use Foundry's native Item import.
+
+| Item | Type |
+| --- | --- |
+| Last Key | Equipment |
+| Wand of the Special Drip Cannon | Equipment |
+| Teleportation Towel Talisman | Consumable |
+| Vox Silentii Mission Briefing | Equipment |
+
+The 13th-level Last Key includes clickable PF2e template, damage, and save
+controls for its failsafe. The 3rd-level wand uses the Wand trait and has an
+at-will activation. The towel is a single-use mission item keyed to the
+assigned flask. Resolve its transfer before spending the item's use. Give the
+briefing to the intended character as an inventory item to share its text.
+The GM handles item teleportation, the new assignment, and the wand’s outfit
+effect at the table. Custom artwork loads from the campaign repository.
+
 ## Session Inbox (0.5.0)
 
 The GM website can export one session package containing a journal, selected
