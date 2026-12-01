@@ -18,6 +18,8 @@ A few hundred feet beyond the bridge, the road bends around the wreck of [[The M
 
 The survivor is bloodied and barely breathing. Bring [[Bobby]] into play as soon as someone reaches them. Ask Bobby what the others notice first and, once the character can speak, what name they give. Leave their history and how much of the attack they saw to Bobby.
 
+Give Bobby the [Vox Silentii private orders (PDF)](https://github.com/Milec/Towers-of-Saeroth/blob/75b21509365349b9f41b79f1c672c140d2bb324a/campaign/players/Bobby/Vox%20Silentii%20-%20Private%20Orders.pdf) separately.
+
 Give anyone searching the carts the trail. The cargo is gone, and bootprints lead off the road beside the drag marks of a heavy load. A torn sack has spilled grain where the carriers stopped to lift it. The players can follow even if the survivor remembers nothing. Someone who scouts ahead can spot the first lookout in time for the party to decide how to approach.
 
 ## Who has the supplies?
