@@ -5,3 +5,6 @@
 # Native Foundry LevelDB packs are binary. Text normalization corrupts their
 # manifest filenames on Windows and prevents a subsequent pack rebuild.
 foundry-module/packs/** -text -diff
+
+# Preserve generated PDF bytes, including PDFs with ASCII-encoded streams.
+*.pdf binary
