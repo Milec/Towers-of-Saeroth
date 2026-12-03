@@ -1,0 +1,66 @@
+{
+  "name": "Teleportation Towel Talisman",
+  "type": "consumable",
+  "img": "icons/commodities/cloth/cloth-bolt-embroidered-pink.webp",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 0
+    },
+    "containerId": null,
+    "description": {
+      "value": "<p>Vox Inquiry issued this towel to recover a specific Melisor flask. A silver key is stitched into one corner.</p>\n<p><strong>Usage</strong> Tie the towel securely around the neck of the assigned flask, then let go.</p>\n<p><strong>Effect</strong> The towel and flask teleport to the tower. The towel is expended on a successful transfer. The tower issues the next assignment after confirming receipt.</p>",
+      "gm": ""
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 0
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {}
+    },
+    "publication": {
+      "license": "",
+      "remaster": true,
+      "title": "Towers of Saeroth"
+    },
+    "quantity": 1,
+    "rules": [],
+    "size": "med",
+    "slug": "teleportation-towel-talisman",
+    "traits": {
+      "rarity": "unique",
+      "value": [
+        "consumable",
+        "magical",
+        "talisman",
+        "teleportation"
+      ],
+      "otherTags": []
+    },
+    "usage": {
+      "value": "held-in-one-hand"
+    },
+    "category": "talisman",
+    "damage": null,
+    "spell": null,
+    "uses": {
+      "autoDestroy": true,
+      "max": 1,
+      "value": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "pf2e",
+    "systemVersion": "8.5.0"
+  }
+}

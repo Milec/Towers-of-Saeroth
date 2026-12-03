@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
-import { copyFile, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, mkdtemp, readdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, extname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { repairDocumentIds } from "./foundry-document-ids.mjs";
@@ -14,6 +14,9 @@ const ancestryPackDir = join(moduleDir, "packs", "saeroth-ancestries");
 const ancestryAssetDir = join(moduleDir, "assets", "ancestries");
 const sanguinorEffectsPackDir = join(moduleDir, "packs", "saeroth-sanguinor-effects");
 const ancestryFeaturesPackDir = join(moduleDir, "packs", "saeroth-ancestry-features");
+const itemPackDir = join(moduleDir, "packs", "saeroth-items");
+const itemSupportPackDir = join(moduleDir, "packs", "saeroth-item-support");
+const itemAssetDir = join(moduleDir, "assets", "items");
 const syncContentDir = join(moduleDir, "content");
 const syncManifestPath = join(syncContentDir, "saeroth-creatures.json");
 const moduleId = "saeroth-pf2e-content";
@@ -73,6 +76,114 @@ function githubRawUrl(path) {
 // and their references after generation, preserving every already-valid ID.
 function foundryId(seed) {
   return createHash("sha256").update(seed).digest("hex").slice(0, 16);
+}
+
+function buildItemSupport(items) {
+  const [lastKey, wand, towel] = ["last-key", "wand-of-the-special-drip-cannon", "teleportation-towel-talisman"]
+    .map(slug => items.find(item => item.system.slug === slug));
+  const supportId = slug => foundryId(`saeroth-item-support:${slug}`);
+  const uuid = slug => `Compendium.${moduleId}.saeroth-item-support.Item.${supportId(slug)}`;
+  const publication = wand.system.publication;
+  const outfitSlug = "effect-special-drip-cannon-outfit";
+  const wandActionSlug = "special-drip-cannon";
+  const failsafeSlug = "last-key-failsafe";
+
+  function format(item, value) {
+    item.flags = { ...item.flags, [moduleId]: { previousDescription: item.system.description.value } };
+    item.system.description.value = value;
+  }
+
+  const keyed = lastKey.system.description.value
+    .replace("@Damage[12d10[untyped]]", "@Damage[12d10[untyped]|immutable|overrideTraits|traits:magical|options:area-effect|name:Last Key Failsafe]")
+    .replace("@Check[fortitude|dc:31|basic|options:area-effect]{DC 31 basic Fortitude save}", "@Check[fortitude|dc:31|basic|immutable|overrideTraits:magical|options:area-effect]{basic Fortitude save}");
+  const failsafe = keyed.match(/<p><strong>Failsafe<\/strong>[\s\S]+?(?=\n<p><em>Rules reference)/)?.[0];
+  if (keyed === lastKey.system.description.value || !failsafe) {
+    throw new Error("The Last Key source no longer contains the expected failsafe controls.");
+  }
+  format(lastKey, `${keyed}\n<p>@UUID[${uuid(failsafeSlug)}]{Last Key Failsafe action card}</p>`);
+
+  const wandBody = wand.system.description.value;
+  const outfitLink = `<p><strong>Track the outfit</strong> Drag @UUID[${uuid(outfitSlug)}]{Conjured Outfit} onto the target. Remove the effect once none of its garments remain.</p>`;
+  format(wand, `${wandBody}\n${outfitLink}\n<p>@UUID[${uuid(wandActionSlug)}]{Special Drip Cannon action card}</p>`);
+
+  const towelBody = towel.system.description.value.replace("<strong>Usage</strong>", "<strong>Activate</strong>");
+  format(towel, `${towelBody}\n<p><strong>Frequency</strong> once. Use the item's Consume control after the assigned flask reaches the tower.</p>`);
+
+  return [
+    {
+      _id: supportId(failsafeSlug), name: "Last Key Failsafe", type: "action", img: lastKey.img,
+      system: {
+        slug: failsafeSlug, actionType: { value: "passive" }, actions: { value: null }, category: "defensive",
+        traits: { value: ["magical"] }, rules: [], publication,
+        description: { value: `<p><strong>Trigger</strong> A dead bearer's Last Key fails to return their body to the assigned seal.</p>\n${failsafe}` },
+      },
+    },
+    {
+      _id: supportId(wandActionSlug), name: "Special Drip Cannon", type: "action", img: wand.img,
+      system: {
+        slug: wandActionSlug, actionType: { value: "action" }, actions: { value: 2 }, category: "interaction",
+        traits: { value: ["concentrate", "manipulate"] }, rules: [], publication,
+        description: { value: `<p><strong>Requirements</strong> You are holding the Wand of the Special Drip Cannon.</p>\n${wandBody}\n${outfitLink}` },
+      },
+    },
+    {
+      _id: supportId(outfitSlug), name: "Effect: Conjured Outfit", type: "effect",
+      img: "icons/equipment/chest/shirt-collared-pink.webp",
+      system: {
+        slug: outfitSlug, level: { value: 3 }, traits: { value: [] }, rules: [], publication,
+        duration: { value: -1, unit: "unlimited", expiry: null, sustained: false },
+        fromSpell: false, start: { value: 0, initiative: null }, tokenIcon: { show: true },
+        description: { value: "<p>You are wearing a mundane outfit from the Wand of the Special Drip Cannon. The outfit has the normal benefits of comparable clothing. Each garment disintegrates when you remove it. Remove this effect when all its garments are gone.</p>" },
+      },
+    },
+  ];
+}
+
+async function writeItemPack(ClassicLevel, target, items) {
+  const staging = await mkdtemp(join(dirname(target), ".saeroth-items-"));
+  try {
+    const db = new ClassicLevel(staging, { valueEncoding: "json" });
+    await db.open();
+    try {
+      for (const item of items) await db.put(`!items!${item._id}`, item);
+      await db.compactRange("\x00", "\xff");
+    } finally {
+      await db.close();
+    }
+    await rm(target, { recursive: true, force: true });
+    await rename(staging, target);
+  } finally {
+    await rm(staging, { recursive: true, force: true });
+  }
+}
+
+async function buildItemPack(ClassicLevel) {
+  const definitions = [
+    ["last-key", "equipment", "nations/Melisor Magocracy/items/Last Key.webp"],
+    ["wand-of-the-special-drip-cannon", "equipment", "items/Wand of the Special Drip Cannon.webp"],
+    ["teleportation-towel-talisman", "consumable", null],
+    ["vox-silentii-mission-briefing", "equipment", "nations/Melisor Magocracy/factions/Vox Silentii emblem.jpg"],
+  ];
+  await mkdir(itemAssetDir, { recursive: true });
+  const items = [];
+  for (const [slug, type, artwork] of definitions) {
+    const sourcePath = join(syncContentDir, "items", `${slug}.json`);
+    const item = JSON.parse(await readFile(sourcePath, "utf8"));
+    if (!item.name || item.type !== type || item.system?.slug !== slug) {
+      throw new Error(`Invalid ${type} item source: ${sourcePath}`);
+    }
+    item._id = foundryId(`saeroth-item:${slug}`);
+    if (artwork) {
+      const filename = slug + extname(artwork);
+      await copyFile(join(campaignDir, artwork), join(itemAssetDir, filename));
+      item.img = `modules/${moduleId}/assets/items/${filename}`;
+    }
+    items.push(item);
+  }
+  const support = buildItemSupport(items);
+  await writeItemPack(ClassicLevel, itemPackDir, items);
+  await writeItemPack(ClassicLevel, itemSupportPackDir, support);
+  console.log(`Built ${items.length} campaign items and ${support.length} item support documents.`);
 }
 
 const sanguinorEffectIds = Object.freeze({
@@ -612,6 +723,10 @@ async function walk(directory) {
 }
 
 const ClassicLevel = loadClassicLevel();
+if (process.argv.includes("--items-only")) {
+  await buildItemPack(ClassicLevel);
+  process.exit(0);
+}
 const foundryDataDir = process.env.FOUNDRY_DATA_DIR ?? join(process.env.LOCALAPPDATA ?? "", "FoundryVTT", "Data");
 const spellPackDir = join(foundryDataDir, "systems", "pf2e", "packs", "spells");
 async function readSpells(directory) {
@@ -750,3 +865,4 @@ console.log(`Built ${ancestries.length} PF2e ancestries and copied ${ancestryPor
 console.log(`Built ${sanguinorEffects.length} Sanguinor tracking effects in ${relative(repositoryDir, sanguinorEffectsPackDir)}.`);
 console.log(`Built ${sanguinorAncestryFeatures.length} Sanguinor ancestry features in ${relative(repositoryDir, ancestryFeaturesPackDir)}.`);
 console.log(`Built ${syncedActors.length} runtime-sync actors in ${relative(repositoryDir, syncManifestPath)}.`);
+await buildItemPack(ClassicLevel);

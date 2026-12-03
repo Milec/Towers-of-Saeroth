@@ -1,0 +1,53 @@
+{
+  "name": "Vox Silentii Mission Briefing",
+  "type": "equipment",
+  "img": "https://raw.githubusercontent.com/Milec/Towers-of-Saeroth/6e3366f03215ff75ac5e86770c8e1244e6d0eb56/campaign/nations/Melisor%20Magocracy/factions/Vox%20Silentii%20emblem.jpg",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 0
+    },
+    "containerId": null,
+    "description": {
+      "value": "<h2>VOX SILENTII</h2>\n<p><strong>Directorate of Inquiry · Private Orders</strong></p>\n<p>A flask of Melisor make is outside the Magocracy. No registered mage accompanied it. It was last located near the expedition site. That is why you were sent there.</p>\n<p>Find out who has it and recover it intact. Once you have the flask, tie the enclosed towel securely around its neck and let go. The towel will send the flask to the tower.</p>\n<p>You’ll receive your next assignment once the tower confirms receipt.</p>\n<p><em>Silentium est lex.</em></p>\n<p><a href=\"https://github.com/Milec/Towers-of-Saeroth/blob/6e3366f03215ff75ac5e86770c8e1244e6d0eb56/campaign/players/Bobby/Vox%20Silentii%20-%20Private%20Orders.pdf\">Printable briefing (PDF)</a></p>",
+      "gm": ""
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 0
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {}
+    },
+    "publication": {
+      "license": "",
+      "remaster": true,
+      "title": "Towers of Saeroth"
+    },
+    "quantity": 1,
+    "rules": [],
+    "size": "med",
+    "slug": "vox-silentii-mission-briefing",
+    "traits": {
+      "rarity": "common",
+      "value": [],
+      "otherTags": []
+    },
+    "usage": {
+      "value": "held-in-one-hand"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "pf2e",
+    "systemVersion": "8.5.0"
+  }
+}

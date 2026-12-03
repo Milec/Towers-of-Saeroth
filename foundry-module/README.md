@@ -1,10 +1,48 @@
 # Towers of Saeroth PF2e Content
 
-This module is generated from the campaign's own Markdown notes. It publishes
-homebrew creatures and NPCs as a native Foundry VTT PF2e Actor compendium, and
-player ancestries as a native PF2e Item compendium. The
-initial build discovers five existing campaign statblocks, including Skinwright,
+This module publishes homebrew creatures and NPCs as a native Foundry VTT
+PF2e Actor compendium, with native compendiums for maps, items, and player
+ancestries. The initial build discovers five existing campaign statblocks, including Skinwright,
 The Cream Man, Wenzel Grauth, Garrick Thorne, and Ashwin Devaraj.
+
+## Import Saeroth Items
+
+With version **0.6.0** or newer enabled in a Foundry PF2e world, open the
+**Items** directory as GM and click **Import Saeroth Items**. This copies the
+four items from the **Saeroth Items** compendium into the world's Items
+directory. Imports start with no player ownership. In **0.6.1**, repeating the
+import refreshes the stock description of an existing world item, including
+copies made from standalone JSON. Edited descriptions, quantities, and uses
+are preserved.
+
+| Item | Type |
+| --- | --- |
+| Last Key | Equipment |
+| Wand of the Special Drip Cannon | Equipment |
+| Teleportation Towel Talisman | Consumable |
+| Vox Silentii Mission Briefing | Equipment |
+
+The **Saeroth Item Actions & Effects** compendium supplies the controls linked
+in the item descriptions:
+
+- **Last Key.** Open or post its Failsafe card. It has a 5-foot burst
+  template, a fixed DC 31 basic Fortitude save, and a 12d10 untyped damage
+  roll. The GM decides when the return fails and resolves what is destroyed.
+- **Wand.** Open or post the two-action **Special Drip Cannon** card. Drag
+  **Conjured Outfit** to the target to track the outfit. Keep the existing
+  effect when the wand replaces the outfit. Remove it once the last garment
+  is gone. The effect tracks the clothing without adding bonuses.
+- **Towel.** Resolve the transfer of the assigned flask, then click
+  **Consume** in the actor's inventory to spend the towel's single use.
+- **Briefing.** Give the briefing item to the intended character. Its
+  description contains the private orders and a link to the printable PDF.
+
+The GM resolves teleportation and the follow-up assignment. Artwork for the
+module imports ships with the module.
+
+[Standalone Item JSON files](content/items/) are also available. Create a
+matching item in Foundry, right-click it, and choose **Import Data**. The
+standalone files load custom artwork from the campaign repository.
 
 ## Session Inbox (0.5.0)
 
@@ -392,8 +430,8 @@ $env:FOUNDRY_NODE_MODULES = "$env:LOCALAPPDATA\Programs\Foundry Virtual Tabletop
 node foundry-module/scripts/build-packs.mjs
 ```
 
-The script validates frontmatter and the core PF2e stat lines before replacing
-only `foundry-module/packs/saeroth-actors`. It builds NPC actor statistics,
+The script validates frontmatter and the core PF2e stat lines before rebuilding
+the module's generated packs. It builds NPC actor statistics,
 melee strikes, action entries, and spellcasting entries. Action descriptions
 turn common statblock mechanics into PF2e inline check, damage, Escape, and
 template controls, as well as links to the standard PF2e conditions named in
@@ -402,6 +440,12 @@ copied from the installed PF2e system; a spell that is absent there becomes a
 clearly marked placeholder while its source statblock remains in the actor's
 public notes. Commit the generated pack with the source-note changes so a
 GitHub release can ship an installable module zip.
+
+To rebuild the **Saeroth Items** and **Saeroth Item Actions & Effects** packs
+from `content/items/`, run
+`node foundry-module/scripts/build-packs.mjs --items-only` with
+`FOUNDRY_NODE_MODULES` set. This leaves the scene, actor, and ancestry packs in
+place and skips reading the installed PF2e spell pack.
 
 If Foundry is running, its spell compendium is locked. In that case the builder
 preserves official spell documents from the existing Saeroth pack while it

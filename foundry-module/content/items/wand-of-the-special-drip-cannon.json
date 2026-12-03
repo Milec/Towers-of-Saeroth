@@ -1,0 +1,56 @@
+{
+  "name": "Wand of the Special Drip Cannon",
+  "type": "equipment",
+  "img": "https://raw.githubusercontent.com/Milec/Towers-of-Saeroth/6e3366f03215ff75ac5e86770c8e1244e6d0eb56/campaign/items/Wand%20of%20the%20Special%20Drip%20Cannon.webp",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 0.1
+    },
+    "containerId": null,
+    "description": {
+      "value": "<p><strong>Activate—Special Drip Cannon</strong> <span class=\"action-glyph\">2</span> (concentrate, manipulate)</p>\n<p><strong>Range</strong> 30 feet; <strong>Target</strong> 1 willing creature</p>\n<hr />\n<p><strong>Effect</strong> Point the wand at the target and say “Special Drip Cannon!” A complete mundane outfit of your design appears on the target, tailored to fit.</p>\n<p>The outfit provides the usual benefits of comparable mundane clothing, including protection from ordinary heat or cold when designed for it. It has no sale value, can't function as armor, and grants no item bonuses or magical benefits.</p>\n<p>If the target is already wearing an outfit from this wand, the old outfit vanishes as the new one appears. Each conjured garment disintegrates the instant it's removed.</p>\n<p>You can activate this wand at will. It contains no spell and can't be overcharged.</p>\n<p><em>“Looking good is free. Keeping it is the hard part.”</em></p>",
+      "gm": ""
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 3
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {}
+    },
+    "publication": {
+      "license": "",
+      "remaster": true,
+      "title": "Towers of Saeroth"
+    },
+    "quantity": 1,
+    "rules": [],
+    "size": "med",
+    "slug": "wand-of-the-special-drip-cannon",
+    "traits": {
+      "rarity": "unique",
+      "value": [
+        "magical",
+        "wand"
+      ],
+      "otherTags": []
+    },
+    "usage": {
+      "value": "held-in-one-hand"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "pf2e",
+    "systemVersion": "8.5.0"
+  }
+}
