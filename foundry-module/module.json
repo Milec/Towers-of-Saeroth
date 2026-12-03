@@ -1,8 +1,8 @@
 {
   "id": "saeroth-pf2e-content",
   "title": "Towers of Saeroth PF2e Content",
-  "description": "Custom creatures and NPCs from the Towers of Saeroth campaign.",
-  "version": "0.5.0",
+  "description": "Custom maps, creatures, and items from the Towers of Saeroth campaign.",
+  "version": "0.6.0",
   "compatibility": {
     "minimum": "14.364",
     "verified": "14.367",
@@ -17,6 +17,7 @@
     "scripts/caravan-background-repair.mjs",
     "scripts/sanguinor-hunger-tracker.mjs",
     "scripts/saeroth-content-sync.mjs",
+    "scripts/saeroth-item-import.mjs",
     "scripts/foundry-mcp-bridge.mjs",
     "scripts/session-inbox.mjs"
   ],
@@ -86,6 +87,14 @@
         "PLAYER": "LIMITED",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "saeroth-items",
+      "label": "Saeroth Items",
+      "path": "packs/saeroth-items",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" }
     }
   ]
 }

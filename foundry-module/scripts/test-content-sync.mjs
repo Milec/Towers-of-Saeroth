@@ -68,3 +68,4 @@ context.invalidSource = structuredClone(sources[0]);context.invalidSource.__item
 assert.throws(() => vm.runInContext("actorData(invalidSource)", context), /without its spellcasting entry/);
 assert.equal(notices.length, 2);
 console.log("Content sync: legacy/current flags, first/repeat sync, source preservation, embedded IDs and spellcasting references passed.");
+await import("./test-item-import.mjs");

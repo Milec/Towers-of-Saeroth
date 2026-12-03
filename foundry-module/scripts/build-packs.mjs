@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
-import { copyFile, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, mkdtemp, readdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, extname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { repairDocumentIds } from "./foundry-document-ids.mjs";
@@ -14,6 +14,8 @@ const ancestryPackDir = join(moduleDir, "packs", "saeroth-ancestries");
 const ancestryAssetDir = join(moduleDir, "assets", "ancestries");
 const sanguinorEffectsPackDir = join(moduleDir, "packs", "saeroth-sanguinor-effects");
 const ancestryFeaturesPackDir = join(moduleDir, "packs", "saeroth-ancestry-features");
+const itemPackDir = join(moduleDir, "packs", "saeroth-items");
+const itemAssetDir = join(moduleDir, "assets", "items");
 const syncContentDir = join(moduleDir, "content");
 const syncManifestPath = join(syncContentDir, "saeroth-creatures.json");
 const moduleId = "saeroth-pf2e-content";
@@ -73,6 +75,47 @@ function githubRawUrl(path) {
 // and their references after generation, preserving every already-valid ID.
 function foundryId(seed) {
   return createHash("sha256").update(seed).digest("hex").slice(0, 16);
+}
+
+async function buildItemPack(ClassicLevel) {
+  const definitions = [
+    ["last-key", "equipment", "nations/Melisor Magocracy/items/Last Key.webp"],
+    ["wand-of-the-special-drip-cannon", "equipment", "items/Wand of the Special Drip Cannon.webp"],
+    ["teleportation-towel-talisman", "consumable", null],
+    ["vox-silentii-mission-briefing", "equipment", "nations/Melisor Magocracy/factions/Vox Silentii emblem.jpg"],
+  ];
+  await mkdir(itemAssetDir, { recursive: true });
+  const items = [];
+  for (const [slug, type, artwork] of definitions) {
+    const sourcePath = join(syncContentDir, "items", `${slug}.json`);
+    const item = JSON.parse(await readFile(sourcePath, "utf8"));
+    if (!item.name || item.type !== type || item.system?.slug !== slug) {
+      throw new Error(`Invalid ${type} item source: ${sourcePath}`);
+    }
+    item._id = foundryId(`saeroth-item:${slug}`);
+    if (artwork) {
+      const filename = slug + extname(artwork);
+      await copyFile(join(campaignDir, artwork), join(itemAssetDir, filename));
+      item.img = `modules/${moduleId}/assets/items/${filename}`;
+    }
+    items.push(item);
+  }
+  const staging = await mkdtemp(join(dirname(itemPackDir), ".saeroth-items-"));
+  try {
+    const db = new ClassicLevel(staging, { valueEncoding: "json" });
+    await db.open();
+    try {
+      for (const item of items) await db.put(`!items!${item._id}`, item);
+      await db.compactRange("\x00", "\xff");
+    } finally {
+      await db.close();
+    }
+    await rm(itemPackDir, { recursive: true, force: true });
+    await rename(staging, itemPackDir);
+  } finally {
+    await rm(staging, { recursive: true, force: true });
+  }
+  console.log(`Built ${items.length} campaign items in ${relative(repositoryDir, itemPackDir)}.`);
 }
 
 const sanguinorEffectIds = Object.freeze({
@@ -612,6 +655,10 @@ async function walk(directory) {
 }
 
 const ClassicLevel = loadClassicLevel();
+if (process.argv.includes("--items-only")) {
+  await buildItemPack(ClassicLevel);
+  process.exit(0);
+}
 const foundryDataDir = process.env.FOUNDRY_DATA_DIR ?? join(process.env.LOCALAPPDATA ?? "", "FoundryVTT", "Data");
 const spellPackDir = join(foundryDataDir, "systems", "pf2e", "packs", "spells");
 async function readSpells(directory) {
@@ -750,3 +797,4 @@ console.log(`Built ${ancestries.length} PF2e ancestries and copied ${ancestryPor
 console.log(`Built ${sanguinorEffects.length} Sanguinor tracking effects in ${relative(repositoryDir, sanguinorEffectsPackDir)}.`);
 console.log(`Built ${sanguinorAncestryFeatures.length} Sanguinor ancestry features in ${relative(repositoryDir, ancestryFeaturesPackDir)}.`);
 console.log(`Built ${syncedActors.length} runtime-sync actors in ${relative(repositoryDir, syncManifestPath)}.`);
+await buildItemPack(ClassicLevel);
