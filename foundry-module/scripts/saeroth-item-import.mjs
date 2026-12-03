@@ -1,6 +1,7 @@
 const MODULE_ID = "saeroth-pf2e-content";
 const ITEM_PACK = `${MODULE_ID}.saeroth-items`;
 const BUTTON = ".saeroth-item-import-button";
+const OUTFIT = "effect-special-drip-cannon-outfit";
 let importing = false;
 
 function canImportItems() {
@@ -30,8 +31,22 @@ async function importSaerothItems() {
     if (!sources.length) throw new Error("The Saeroth Items compendium is empty.");
 
     const existing = [...game.items.values()];
-    const missing = sources.filter(source => !existing.some(item => sameItem(item, source)));
-    if (!missing.length) {
+    const missing = [];
+    const updates = [];
+    for (const source of sources) {
+      const matches = existing.filter(item => sameItem(item, source));
+      if (!matches.length) missing.push(source);
+
+      // Migrate only the old, unedited description. Keep other fields and GM text.
+      const previous = source.flags?.[MODULE_ID]?.previousDescription;
+      const current = source.system.description?.value;
+      if (typeof previous !== "string" || typeof current !== "string" || previous === current) continue;
+      for (const item of matches) {
+        const description = item._source?.system.description?.value ?? item.system.description?.value;
+        if (description === previous) updates.push({ _id: item.id, "system.description.value": current });
+      }
+    }
+    if (!missing.length && !updates.length) {
       ui.notifications.info("All Saeroth items are already in this world's Items directory.");
       return;
     }
@@ -43,8 +58,10 @@ async function importSaerothItems() {
       item._stats = { ...item._stats, compendiumSource: source.uuid };
       return item;
     });
-    const created = await CONFIG.Item.documentClass.createDocuments(data, { keepId: true });
-    ui.notifications.info(`Saeroth items imported: ${created.length} new, ${sources.length - missing.length} already present.`);
+    const ItemClass = CONFIG.Item.documentClass;
+    const created = data.length ? await ItemClass.createDocuments(data, { keepId: true }) : [];
+    const updated = updates.length ? await ItemClass.updateDocuments(updates) : [];
+    ui.notifications.info(`Saeroth items: ${created.length} imported, ${updated.length} descriptions refreshed.`);
   } catch (error) {
     console.error(`${MODULE_ID}: item import failed`, error);
     ui.notifications.error(`Saeroth item import failed: ${error.message}`);
@@ -64,4 +81,12 @@ Hooks.on("renderItemDirectory", (_app, html) => {
   button.innerHTML = '<i class="fas fa-box-open" aria-hidden="true"></i> Import Saeroth Items';
   button.addEventListener("click", importSaerothItems);
   (root.querySelector(".directory-footer, footer") ?? root).append(button);
+});
+
+Hooks.on("preCreateItem", item => {
+  if (item.type !== "effect" || item.system.slug !== OUTFIT) return;
+  if (item.parent?.itemTypes?.effect?.some(effect => effect.system.slug === OUTFIT && !effect.isExpired)) {
+    ui.notifications.info("The target already has a conjured outfit effect. Keep it for the replacement outfit.");
+    return false;
+  }
 });

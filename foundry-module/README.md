@@ -2,8 +2,7 @@
 
 This module publishes homebrew creatures and NPCs as a native Foundry VTT
 PF2e Actor compendium, with native compendiums for maps, items, and player
-ancestries. The
-initial build discovers five existing campaign statblocks, including Skinwright,
+ancestries. The initial build discovers five existing campaign statblocks, including Skinwright,
 The Cream Man, Wenzel Grauth, Garrick Thorne, and Ashwin Devaraj.
 
 ## Import Saeroth Items
@@ -11,8 +10,10 @@ The Cream Man, Wenzel Grauth, Garrick Thorne, and Ashwin Devaraj.
 With version **0.6.0** or newer enabled in a Foundry PF2e world, open the
 **Items** directory as GM and click **Import Saeroth Items**. This copies the
 four items from the **Saeroth Items** compendium into the world's Items
-directory. Imports start with no player ownership. Repeating the import skips
-existing copies, including items previously imported from the standalone JSON.
+directory. Imports start with no player ownership. In **0.6.1**, repeating the
+import refreshes the stock description of an existing world item, including
+copies made from standalone JSON. Edited descriptions, quantities, and uses
+are preserved.
 
 | Item | Type |
 | --- | --- |
@@ -21,13 +22,23 @@ existing copies, including items previously imported from the standalone JSON.
 | Teleportation Towel Talisman | Consumable |
 | Vox Silentii Mission Briefing | Equipment |
 
-The 13th-level Last Key includes clickable PF2e template, damage, and save
-controls for its failsafe. The 3rd-level wand uses the Wand trait and has an
-at-will activation. The towel is a single-use mission item keyed to the
-assigned flask. Resolve its transfer before spending the item's use. Give the
-briefing to the intended character as an inventory item to share its text.
-The GM handles item teleportation, the new assignment, and the wand’s outfit
-effect at the table. Artwork for the module imports ships with the module.
+The **Saeroth Item Actions & Effects** compendium supplies the controls linked
+in the item descriptions:
+
+- **Last Key.** Open or post its Failsafe card. It has a 5-foot burst
+  template, a fixed DC 31 basic Fortitude save, and a 12d10 untyped damage
+  roll. The GM decides when the return fails and resolves what is destroyed.
+- **Wand.** Open or post the two-action **Special Drip Cannon** card. Drag
+  **Conjured Outfit** to the target to track the outfit. Keep the existing
+  effect when the wand replaces the outfit. Remove it once the last garment
+  is gone. The effect tracks the clothing without adding bonuses.
+- **Towel.** Resolve the transfer of the assigned flask, then click
+  **Consume** in the actor's inventory to spend the towel's single use.
+- **Briefing.** Give the briefing item to the intended character. Its
+  description contains the private orders and a link to the printable PDF.
+
+The GM resolves teleportation and the follow-up assignment. Artwork for the
+module imports ships with the module.
 
 [Standalone Item JSON files](content/items/) are also available. Create a
 matching item in Foundry, right-click it, and choose **Import Data**. The
@@ -430,7 +441,8 @@ clearly marked placeholder while its source statblock remains in the actor's
 public notes. Commit the generated pack with the source-note changes so a
 GitHub release can ship an installable module zip.
 
-To rebuild just the **Saeroth Items** compendium from `content/items/`, run
+To rebuild the **Saeroth Items** and **Saeroth Item Actions & Effects** packs
+from `content/items/`, run
 `node foundry-module/scripts/build-packs.mjs --items-only` with
 `FOUNDRY_NODE_MODULES` set. This leaves the scene, actor, and ancestry packs in
 place and skips reading the installed PF2e spell pack.

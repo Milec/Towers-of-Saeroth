@@ -2,7 +2,7 @@
   "id": "saeroth-pf2e-content",
   "title": "Towers of Saeroth PF2e Content",
   "description": "Custom maps, creatures, and items from the Towers of Saeroth campaign.",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "compatibility": {
     "minimum": "14.364",
     "verified": "14.367",
@@ -95,6 +95,14 @@
       "type": "Item",
       "system": "pf2e",
       "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "saeroth-item-support",
+      "label": "Saeroth Item Actions & Effects",
+      "path": "packs/saeroth-item-support",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "LIMITED", "ASSISTANT": "OWNER" }
     }
   ]
 }
