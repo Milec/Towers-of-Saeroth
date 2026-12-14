@@ -12,6 +12,7 @@ import { buildMountainCampsiteScene } from "./mountain-campsite-scene.mjs";
 import { buildHotSpringsScene } from "./hot-springs-scene.mjs";
 import { buildExpeditionRecoveryScene } from "./expedition-recovery-scene.mjs";
 import { buildCaravanWreckageScene } from "./caravan-wreckage-scene.mjs";
+import { buildCaravanWreckScene } from "./caravan-wreck-scene.mjs";
 import { buildBanditCampScene } from "./bandit-camp-scene.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -79,6 +80,7 @@ const entries = [
   buildHotSpringsScene(),
   buildExpeditionRecoveryScene(),
   buildCaravanWreckageScene(),
+  buildCaravanWreckScene(),
   buildBanditCampScene()
 ];
 await mkdir(join(root, "content", "scenes"), { recursive: true });

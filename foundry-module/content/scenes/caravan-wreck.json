@@ -1,0 +1,1915 @@
+{
+  "_stats": {
+    "coreVersion": "14.364"
+  },
+  "_id": "c111911051a083c0",
+  "name": "Caravan Wreck — Ambush Site",
+  "active": false,
+  "navigation": false,
+  "navOrder": 0,
+  "width": 3200,
+  "height": 3200,
+  "padding": 0,
+  "shiftX": 0,
+  "shiftY": 0,
+  "initial": {
+    "x": 1600,
+    "y": 1600,
+    "scale": 0.3
+  },
+  "initialLevel": "defaultLevel0000",
+  "thumb": "modules/saeroth-pf2e-content/assets/maps/caravan-wreck.jpg",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.12,
+    "color": "#c9b99d",
+    "style": "solidLines",
+    "thickness": 1
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true
+  },
+  "environment": {
+    "darknessLevel": 0.6,
+    "darknessLock": true,
+    "cycle": false,
+    "globalLight": {
+      "enabled": false,
+      "bright": false,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    }
+  },
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Road",
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "background": {
+        "src": "modules/saeroth-pf2e-content/assets/maps/caravan-wreck.jpg",
+        "color": "#262820"
+      },
+      "textures": {
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0
+      }
+    }
+  ],
+  "walls": [
+    {
+      "_id": "a87cbe0e3903158e",
+      "c": [
+        456,
+        953,
+        884,
+        544
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Wayshrine NW wall"
+        }
+      }
+    },
+    {
+      "_id": "113e3ec03ccb89d7",
+      "c": [
+        884,
+        544,
+        1047,
+        709
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Wayshrine NE wall north"
+        }
+      }
+    },
+    {
+      "_id": "0ab49311b9bd6eba",
+      "c": [
+        1047,
+        709,
+        1156,
+        822
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Wayshrine east window"
+        }
+      }
+    },
+    {
+      "_id": "8f93d4a2f12797d5",
+      "c": [
+        1156,
+        822,
+        1278,
+        947
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Wayshrine NE wall south"
+        }
+      }
+    },
+    {
+      "_id": "e2a9b09004b40f1d",
+      "c": [
+        1278,
+        947,
+        1122,
+        1100
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Wayshrine SE wall east"
+        }
+      }
+    },
+    {
+      "_id": "a59f020cf9783f20",
+      "c": [
+        1122,
+        1100,
+        1003,
+        1216
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Wayshrine door"
+        }
+      }
+    },
+    {
+      "_id": "ad7bbd1d90b7b198",
+      "c": [
+        1003,
+        1216,
+        853,
+        1356
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Wayshrine SE wall west"
+        }
+      }
+    },
+    {
+      "_id": "8c4c67f012ed15e2",
+      "c": [
+        853,
+        1356,
+        613,
+        1113
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Wayshrine SW wall south"
+        }
+      }
+    },
+    {
+      "_id": "74bafc3f08455080",
+      "c": [
+        613,
+        1113,
+        519,
+        1019
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 2,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Wayshrine secret exit"
+        }
+      }
+    },
+    {
+      "_id": "bc3742be17aed67d",
+      "c": [
+        519,
+        1019,
+        456,
+        953
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Wayshrine SW wall north"
+        }
+      }
+    },
+    {
+      "_id": "619770d884b1a309",
+      "c": [
+        2078,
+        631,
+        2525,
+        375
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Paymaster coach NW wall"
+        }
+      }
+    },
+    {
+      "_id": "0df3eaf603fabf8f",
+      "c": [
+        2525,
+        375,
+        2697,
+        638
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Paymaster coach NE wall"
+        }
+      }
+    },
+    {
+      "_id": "852f9e71926faa16",
+      "c": [
+        2697,
+        638,
+        2653,
+        663
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Paymaster coach SE wall east"
+        }
+      }
+    },
+    {
+      "_id": "ffe00712317f9bad",
+      "c": [
+        2653,
+        663,
+        2563,
+        716
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Paymaster coach window"
+        }
+      }
+    },
+    {
+      "_id": "2f6d945c7710d07d",
+      "c": [
+        2563,
+        716,
+        2531,
+        731
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Paymaster coach SE post"
+        }
+      }
+    },
+    {
+      "_id": "8126a0eaad58f0b6",
+      "c": [
+        2531,
+        731,
+        2406,
+        803
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 1,
+      "ds": 2,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Paymaster coach door"
+        }
+      }
+    },
+    {
+      "_id": "59e3838b7987766f",
+      "c": [
+        2406,
+        803,
+        2250,
+        894
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Paymaster coach SE wall west"
+        }
+      }
+    },
+    {
+      "_id": "2ae9f3354b8b5067",
+      "c": [
+        2250,
+        894,
+        2078,
+        631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Paymaster coach SW wall"
+        }
+      }
+    },
+    {
+      "_id": "b35d2dbb90e6a011",
+      "c": [
+        1406,
+        1906,
+        1775,
+        1288
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Overturned wagon NW hull"
+        }
+      }
+    },
+    {
+      "_id": "274a02bd268d04f9",
+      "c": [
+        1775,
+        1288,
+        1950,
+        1394
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Overturned wagon NE end"
+        }
+      }
+    },
+    {
+      "_id": "cc931cb0e81054f4",
+      "c": [
+        1950,
+        1394,
+        1581,
+        2019
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Overturned wagon SE hull"
+        }
+      }
+    },
+    {
+      "_id": "ea1a0b372ef296e0",
+      "c": [
+        1581,
+        2019,
+        1406,
+        1906
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Overturned wagon rear hatch"
+        }
+      }
+    },
+    {
+      "_id": "304e69f88c4e9f3c",
+      "c": [
+        506,
+        2569,
+        925,
+        2244
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Supply wagon NW side"
+        }
+      }
+    },
+    {
+      "_id": "dff3b0c59327f985",
+      "c": [
+        925,
+        2244,
+        1125,
+        2500
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Supply wagon front bulkhead"
+        }
+      }
+    },
+    {
+      "_id": "e5b6cbf883b0f1ff",
+      "c": [
+        1125,
+        2500,
+        706,
+        2819
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Supply wagon SE side"
+        }
+      }
+    },
+    {
+      "_id": "6d9ef5e45c6cf760",
+      "c": [
+        706,
+        2819,
+        506,
+        2569
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Supply wagon tailgate"
+        }
+      }
+    },
+    {
+      "_id": "29c20b6b464a459d",
+      "c": [
+        2106,
+        2375,
+        2181,
+        2306
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Cage NW bars west"
+        }
+      }
+    },
+    {
+      "_id": "d512a00cca9311cb",
+      "c": [
+        2181,
+        2306,
+        2319,
+        2175
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 1,
+      "ds": 2,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Cage door"
+        }
+      }
+    },
+    {
+      "_id": "e6c91b722a792790",
+      "c": [
+        2319,
+        2175,
+        2413,
+        2088
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Cage NW bars east"
+        }
+      }
+    },
+    {
+      "_id": "c37db01f4b99f3cc",
+      "c": [
+        2413,
+        2088,
+        2706,
+        2381
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Cage bars 1"
+        }
+      }
+    },
+    {
+      "_id": "caee38e7f399a4a7",
+      "c": [
+        2706,
+        2381,
+        2400,
+        2681
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Cage bars 2"
+        }
+      }
+    },
+    {
+      "_id": "e2afd389d7fda695",
+      "c": [
+        2400,
+        2681,
+        2106,
+        2375
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "Cage bars 3"
+        }
+      }
+    },
+    {
+      "_id": "1675af9c35c2dabc",
+      "c": [
+        1556,
+        625,
+        1575,
+        500
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "North boulder 1"
+        }
+      }
+    },
+    {
+      "_id": "7939ef65f8c8b0b8",
+      "c": [
+        1575,
+        500,
+        1675,
+        400
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "North boulder 2"
+        }
+      }
+    },
+    {
+      "_id": "cc902bb9761e9f7e",
+      "c": [
+        1675,
+        400,
+        1825,
+        356
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "North boulder 3"
+        }
+      }
+    },
+    {
+      "_id": "d61227460b2c3f1e",
+      "c": [
+        1825,
+        356,
+        1919,
+        413
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "North boulder 4"
+        }
+      }
+    },
+    {
+      "_id": "73344522c77f8bfc",
+      "c": [
+        1919,
+        413,
+        1931,
+        519
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "North boulder 5"
+        }
+      }
+    },
+    {
+      "_id": "2ffe876b476a4672",
+      "c": [
+        1931,
+        519,
+        1850,
+        613
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "North boulder 6"
+        }
+      }
+    },
+    {
+      "_id": "d3ac4faa7ab03d58",
+      "c": [
+        1850,
+        613,
+        1725,
+        663
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "North boulder 7"
+        }
+      }
+    },
+    {
+      "_id": "8264abff7c3e182b",
+      "c": [
+        1725,
+        663,
+        1600,
+        675
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "North boulder 8"
+        }
+      }
+    },
+    {
+      "_id": "55ada849b2936b4f",
+      "c": [
+        1600,
+        675,
+        1556,
+        625
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "North boulder 9"
+        }
+      }
+    },
+    {
+      "_id": "952dbe6b37e127ce",
+      "c": [
+        2506,
+        1463,
+        2556,
+        1356
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "East boulder 1"
+        }
+      }
+    },
+    {
+      "_id": "63701ad9a59e0a3e",
+      "c": [
+        2556,
+        1356,
+        2663,
+        1263
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "East boulder 2"
+        }
+      }
+    },
+    {
+      "_id": "9748ca660f31a797",
+      "c": [
+        2663,
+        1263,
+        2763,
+        1244
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "East boulder 3"
+        }
+      }
+    },
+    {
+      "_id": "5d3d96a40e8762d3",
+      "c": [
+        2763,
+        1244,
+        2831,
+        1319
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "East boulder 4"
+        }
+      }
+    },
+    {
+      "_id": "1c60325a5c403ee9",
+      "c": [
+        2831,
+        1319,
+        2856,
+        1463
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "East boulder 5"
+        }
+      }
+    },
+    {
+      "_id": "abfd22170558ce4d",
+      "c": [
+        2856,
+        1463,
+        2794,
+        1575
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "East boulder 6"
+        }
+      }
+    },
+    {
+      "_id": "eb331081add2f88c",
+      "c": [
+        2794,
+        1575,
+        2669,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "East boulder 7"
+        }
+      }
+    },
+    {
+      "_id": "68f1dfa922b45a1b",
+      "c": [
+        2669,
+        1631,
+        2544,
+        1600
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "East boulder 8"
+        }
+      }
+    },
+    {
+      "_id": "977b296004e27691",
+      "c": [
+        2544,
+        1600,
+        2506,
+        1463
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "East boulder 9"
+        }
+      }
+    },
+    {
+      "_id": "19b1bde05296e33f",
+      "c": [
+        269,
+        2106,
+        300,
+        1956
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "West boulder 1"
+        }
+      }
+    },
+    {
+      "_id": "6c413954d3c21f0b",
+      "c": [
+        300,
+        1956,
+        413,
+        1825
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "West boulder 2"
+        }
+      }
+    },
+    {
+      "_id": "b4d4c8f609c9b552",
+      "c": [
+        413,
+        1825,
+        569,
+        1775
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "West boulder 3"
+        }
+      }
+    },
+    {
+      "_id": "1293db316b792fc3",
+      "c": [
+        569,
+        1775,
+        675,
+        1838
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "West boulder 4"
+        }
+      }
+    },
+    {
+      "_id": "e15441407de8d530",
+      "c": [
+        675,
+        1838,
+        694,
+        1950
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "West boulder 5"
+        }
+      }
+    },
+    {
+      "_id": "0e2a9979b46f9f3a",
+      "c": [
+        694,
+        1950,
+        619,
+        2069
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "West boulder 6"
+        }
+      }
+    },
+    {
+      "_id": "e42aac67618182f9",
+      "c": [
+        619,
+        2069,
+        481,
+        2150
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "West boulder 7"
+        }
+      }
+    },
+    {
+      "_id": "ec813e92108dc04e",
+      "c": [
+        481,
+        2150,
+        338,
+        2175
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "West boulder 8"
+        }
+      }
+    },
+    {
+      "_id": "5dc60f3fad14f6ea",
+      "c": [
+        338,
+        2175,
+        269,
+        2106
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "West boulder 9"
+        }
+      }
+    },
+    {
+      "_id": "b8dc3da972404273",
+      "c": [
+        925,
+        2900,
+        963,
+        2756
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "South boulder 1"
+        }
+      }
+    },
+    {
+      "_id": "4e938ebaf08d28d8",
+      "c": [
+        963,
+        2756,
+        1088,
+        2656
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "South boulder 2"
+        }
+      }
+    },
+    {
+      "_id": "9aad21908bd8a7a3",
+      "c": [
+        1088,
+        2656,
+        1231,
+        2600
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "South boulder 3"
+        }
+      }
+    },
+    {
+      "_id": "58a736902d57e888",
+      "c": [
+        1231,
+        2600,
+        1338,
+        2600
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "South boulder 4"
+        }
+      }
+    },
+    {
+      "_id": "abe608e7f08dc337",
+      "c": [
+        1338,
+        2600,
+        1375,
+        2688
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "South boulder 5"
+        }
+      }
+    },
+    {
+      "_id": "1f0d49eff49c1a46",
+      "c": [
+        1375,
+        2688,
+        1331,
+        2819
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "South boulder 6"
+        }
+      }
+    },
+    {
+      "_id": "8e2f7f856cff78b5",
+      "c": [
+        1331,
+        2819,
+        1200,
+        2919
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "South boulder 7"
+        }
+      }
+    },
+    {
+      "_id": "eac646f38e07b2a4",
+      "c": [
+        1200,
+        2919,
+        1038,
+        2963
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "South boulder 8"
+        }
+      }
+    },
+    {
+      "_id": "bdaa9f512a37a1fa",
+      "c": [
+        1038,
+        2963,
+        925,
+        2900
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {
+        "saeroth-pf2e-content": {
+          "label": "South boulder 9"
+        }
+      }
+    }
+  ],
+  "lights": [
+    {
+      "_id": "79f4cebc140776e1",
+      "name": "Wreckage bonfire",
+      "x": 1994,
+      "y": 1750,
+      "elevation": 2,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "bright": 25,
+        "dim": 50,
+        "angle": 360,
+        "color": "#ff9438",
+        "alpha": 0.32,
+        "luminosity": 0.5,
+        "attenuation": 0.5,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "animation": {
+          "type": "torch",
+          "speed": 3,
+          "intensity": 3
+        }
+      }
+    },
+    {
+      "_id": "53914a8607c6bee2",
+      "name": "Coach lantern",
+      "x": 1934,
+      "y": 769,
+      "elevation": 3,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "bright": 10,
+        "dim": 25,
+        "angle": 360,
+        "color": "#ffc47a",
+        "alpha": 0.22,
+        "luminosity": 0.5,
+        "attenuation": 0.5,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "animation": {
+          "type": "torch",
+          "speed": 1,
+          "intensity": 1
+        }
+      }
+    },
+    {
+      "_id": "08bf420225ac5063",
+      "name": "Coach interior lamp",
+      "x": 2422,
+      "y": 641,
+      "elevation": 5,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "bright": 5,
+        "dim": 15,
+        "angle": 360,
+        "color": "#ffc47a",
+        "alpha": 0.22,
+        "luminosity": 0.5,
+        "attenuation": 0.5,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "animation": {
+          "type": "torch",
+          "speed": 1,
+          "intensity": 1
+        }
+      }
+    },
+    {
+      "_id": "327fd35eb9b26f25",
+      "name": "Dropped road lantern",
+      "x": 894,
+      "y": 2131,
+      "elevation": 1,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "bright": 10,
+        "dim": 25,
+        "angle": 360,
+        "color": "#ffc47a",
+        "alpha": 0.22,
+        "luminosity": 0.5,
+        "attenuation": 0.5,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "animation": {
+          "type": "torch",
+          "speed": 1,
+          "intensity": 1
+        }
+      }
+    },
+    {
+      "_id": "ef154d1a8a2359a7",
+      "name": "Wayshrine hearth",
+      "x": 738,
+      "y": 813,
+      "elevation": 2,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "bright": 10,
+        "dim": 25,
+        "angle": 360,
+        "color": "#ff9f4d",
+        "alpha": 0.32,
+        "luminosity": 0.5,
+        "attenuation": 0.5,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "animation": {
+          "type": "torch",
+          "speed": 3,
+          "intensity": 3
+        }
+      }
+    },
+    {
+      "_id": "7e24f26ba7b4cc81",
+      "name": "Oil barrel flare",
+      "x": 1797,
+      "y": 1969,
+      "elevation": 2,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": true,
+      "config": {
+        "bright": 30,
+        "dim": 60,
+        "angle": 360,
+        "color": "#ff6a28",
+        "alpha": 0.32,
+        "luminosity": 0.5,
+        "attenuation": 0.5,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "animation": {
+          "type": "torch",
+          "speed": 3,
+          "intensity": 3
+        }
+      }
+    }
+  ],
+  "tokens": [],
+  "notes": [],
+  "sounds": [],
+  "drawings": [],
+  "regions": [],
+  "tiles": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "saeroth-pf2e-content": {
+      "setup": "160ft square, 32 x 32 five-foot squares, dusk. Northeast armored paymaster coach has solid walls, a LOCKED southeast side door and a see-through southeast window. Center overturned freight wagon forms a solid barricade with a closed rear hatch. Southwest supply wagon has low see-through bed sides and an openable rear tailgate. Northwest stone wayshrine has solid walls, a closed southeast door, a see-through east window, and a SECRET loose-stone exit on its southwest wall (GM-only until found). Southeast transport cage bars block movement only, with a LOCKED northwest cage door. Four large roadside boulders provide hard cover. Lit lights: wreckage bonfire, coach lantern, coach interior lamp, dropped road lantern, and wayshrine hearth embers. Hidden light: Oil barrel flare beside the center wreck—reveal if the spilled oil ignites. Mud, debris, logs and trees are GM-adjudicated terrain. No actors preplaced."
+    }
+  }
+}

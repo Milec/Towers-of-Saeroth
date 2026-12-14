@@ -219,6 +219,7 @@ reusable encounters, not alternate states of the Session 1 ambush.
 | Berruel Caravan — Roadside Ambush | 32 x 32 squares; 160 x 160 feet | Original Session 1 setup, unchanged |
 | Large Roadside Tavern — Three Floors | 36 x 24 squares; 180 x 120 feet | Taproom, cellar, upstairs with eight bedrooms |
 | Bandit Camp — Forest Stockade | 32 x 32 squares; 160 x 160 feet | Dusk, palisade ring, gate, cabin, lookout, prisoner cage |
+| Caravan Wreck — Ambush Site | 32 x 32 squares; 160 x 160 feet | Dusk, three wrecked wagons, stone wayshrine, cage, bonfire |
 
 All use five-foot squares and gridless source art; Foundry supplies the grid.
 The caravan's original 1254px square rasters are fitted to the scene canvas without
@@ -352,6 +353,41 @@ No actors are placed. Standalone import: `content/scenes/bandit-camp.json`
 `node foundry-module/scripts/test-bandit-camp-scene.mjs` after rebuilding. It
 checks the enclosure, the door, gate and cage routes, the secret and locked
 doors, and the hidden brazier.
+
+### Caravan wreck (0.6.3)
+
+`Caravan Wreck — Ambush Site` is a reusable roadside ambush scene; it is
+separate from `Session 6 — Caravan Wreckage`. The art was generated with Nano
+Banana through the Antigravity `generate_image` tool; its prompt is in
+`assets/maps/caravan-wreck.prompt.txt`. The 1024px square JPEG is fitted to a
+3200px canvas: 32 x 32 five-foot squares. The scene starts at dusk (darkness
+0.6, no global light) with token vision and fog exploration.
+
+- **Wrecked wagons.** The northeast armored paymaster coach has solid walls, a
+  **locked** southeast side door above its running board, and a see-through
+  southeast window. The overturned center freight wagon forms a solid timber
+  barricade with a closed southwest rear hatch. The southwest open-top supply
+  wagon has low sides that block movement only and an openable southwest
+  tailgate.
+- **Wayshrine ruin.** The northwest stone shelter blocks movement, sight,
+  light, and sound, with a closed southeast door, a see-through east window,
+  and a **secret** loose-stone exit on the southwest wall (GM-only until
+  revealed).
+- **Transport cage.** The fallen southeast cage has see-through bars that block
+  movement only and a **locked** northwest cage door.
+- **Lights.** The wreckage bonfire, coach lantern, coach interior lamp, dropped
+  road lantern, and wayshrine hearth are lit. The **Oil barrel flare** beside
+  the center wreck starts hidden; reveal it in the Lighting layer if the
+  spilled oil ignites.
+- **Terrain.** Four large ambush boulders block movement, sight, and light.
+  Mud, fallen logs, crates, barrels, and trees are painted terrain for the GM
+  to adjudicate.
+
+No actors are placed. Standalone import: `content/scenes/caravan-wreck.json`
+(installed module assets still required). Run
+`node foundry-module/scripts/test-caravan-wreck-scene.mjs` after rebuilding. It
+checks all enclosures, door routes, locked and secret doors, windows, bars, and
+the hidden flare light.
 
 ## Creature source format
 
