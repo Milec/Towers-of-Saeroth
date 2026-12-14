@@ -86,6 +86,39 @@ paths, a preinstalled browser, or a particular global Node installation.
   Cache atlas assets and tiles on demand; do not precache the entire atlas or
   rules vault. Missing offline images/scripts must not receive wiki HTML.
 
+## Foundry battle maps
+
+The pipeline is in the `foundry-module/README.md` "Battle maps" section. Copy
+`scripts/bandit-camp-scene.mjs` and `test-bandit-camp-scene.mjs` as templates.
+Use these shortcuts:
+
+- **Art.** "Nano Banana" requests use the Antigravity CLI. No Gemini API key or
+  VM scope exists, so do not search for one. Run `agy -p "Use your
+  generate_image tool exactly once with AspectRatio \"1:1\", ImageName
+  \"<slug>\", and this exact prompt (do not rewrite it): <prompt>. Then copy the
+  image into <dir> as <slug>.<ext>." --dangerously-skip-permissions --add-dir
+  <dir> --print-timeout 480s` from a scratch `<dir>`. Allow about 2 minutes.
+  The tool does not report the model version. Save the prompt as
+  `assets/maps/<slug>.prompt.txt`; JPEG output can be committed as is.
+- **Helpers.** System Python has no pip or Pillow. Install `@napi-rs/canvas`
+  and `classic-level@1.4.1` with npm into a scratch directory outside the repo.
+  If Foundry is not installed, set `FOUNDRY_NODE_MODULES` to that scratch
+  `node_modules`.
+- **Tracing.** Read coordinates from zoomed crops with labelled 20px grid
+  lines (`@napi-rs/canvas`); full-image estimates were off by up to 70px. Then
+  draw the builder's walls and lights over the art. Colour solid walls, door,
+  locked and secret states differently. Check the overlay before building.
+- **Scene data.** Use `door: 1` (`ds: 2` locked) or `door: 2` (secret).
+  Set `sight`/`light` to 0 for bars or windows. A hidden light can be revealed
+  by the GM. Clamp all coordinates inside the canvas. `build-scenes.mjs` packs only
+  levels, walls and lights, so regions, notes, sounds and tiles would be lost.
+- **Finish.** Register the builder in `build-scenes.mjs`, run it, and then run
+  the new test and the other `test-*scene*.mjs` round-trips. Add the scene to
+  the README table and a section, then bump `module.json`'s version.
+  `test-caravan-background-repair` (needs Foundry sources) and
+  `test-session-inbox` (needs `tools/atlas-tests` deps) fail without those
+  installs; that is not a regression.
+
 ## Campaign authoring and synchronization
 
 - Read `campaign/README.md` for filing conventions, and the prose skill before
