@@ -12,6 +12,7 @@ import { buildMountainCampsiteScene } from "./mountain-campsite-scene.mjs";
 import { buildHotSpringsScene } from "./hot-springs-scene.mjs";
 import { buildExpeditionRecoveryScene } from "./expedition-recovery-scene.mjs";
 import { buildCaravanWreckageScene } from "./caravan-wreckage-scene.mjs";
+import { buildBanditCampScene } from "./bandit-camp-scene.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const moduleId = "saeroth-pf2e-content";
@@ -77,7 +78,8 @@ const entries = [
   buildMountainCampsiteScene(),
   buildHotSpringsScene(),
   buildExpeditionRecoveryScene(),
-  buildCaravanWreckageScene()
+  buildCaravanWreckageScene(),
+  buildBanditCampScene()
 ];
 await mkdir(join(root, "content", "scenes"), { recursive: true });
 for (const entry of entries) {

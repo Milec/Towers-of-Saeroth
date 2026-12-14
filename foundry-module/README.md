@@ -208,7 +208,7 @@ The repair is idempotent and can be run again from the GM console with
 
 ### Available scenes
 
-**Saeroth Battle Maps** contains four Foundry v14 Scenes. Import the desired
+**Saeroth Battle Maps** contains Foundry v14 Scenes, including those below. Import the desired
 scene from that compendium into Scenes. The campsite and woodland road are
 reusable encounters, not alternate states of the Session 1 ambush.
 
@@ -218,6 +218,7 @@ reusable encounters, not alternate states of the Session 1 ambush.
 | Berruel Caravan — Woodland Road | 32 x 32 squares; 160 x 160 feet | Daylight, three intact wagons, clear verges and boulder cover |
 | Berruel Caravan — Roadside Ambush | 32 x 32 squares; 160 x 160 feet | Original Session 1 setup, unchanged |
 | Large Roadside Tavern — Three Floors | 36 x 24 squares; 180 x 120 feet | Taproom, cellar, upstairs with eight bedrooms |
+| Bandit Camp — Forest Stockade | 32 x 32 squares; 160 x 160 feet | Dusk, palisade ring, gate, cabin, lookout, prisoner cage |
 
 All use five-foot squares and gridless source art; Foundry supplies the grid.
 The caravan's original 1254px square rasters are fitted to the scene canvas without
@@ -319,6 +320,38 @@ Standalone import: `content/scenes/large-tavern.json` (installed module assets
 still required). Built-in ImageGen source images and prompts are under
 `assets/maps/large-tavern-*`. Run `node foundry-module/scripts/test-tavern-scene.mjs`
 after rebuilding; setting `FOUNDRY_NODE_MODULES` also checks the native pack.
+
+### Bandit camp (0.6.2)
+
+`Bandit Camp — Forest Stockade` is a reusable, unlocated camp; it is not tied
+to a particular session. The art was generated with Nano Banana through the
+Antigravity `generate_image` tool; its prompt is in
+`assets/maps/bandit-camp.prompt.txt`. The 1024px square JPEG is fitted to a
+3200px canvas: 32 x 32 five-foot squares. The scene starts at dusk (darkness
+0.6, no global light) with token vision and fog exploration.
+
+- **Palisade.** Blocks movement, sight and light, but not sound, so sentries
+  can hear trouble outside. The lookout tower's outer face closes the
+  northeast corner.
+- **Doors.** The south gate has two independent closed leaves. The leader's
+  cabin has one closed south door and an east window that blocks movement
+  but not sight. The prisoner cage door starts **locked**. Its bars block
+  movement only.
+- **Secret bolt-hole.** A loose section of the west palisade is a secret
+  door, visible only to the GM until it is revealed.
+- **Lights.** The campfire, cabin lamp post, gate lantern and cabin desk
+  candle are lit. The **Lookout signal brazier** on the tower starts hidden.
+  Show it in the Lighting layer when the alarm goes up.
+- **Terrain.** Exterior boulders block movement and sight. Tents, logs, loot
+  stacks, the weapon rack and the northeast ravine are painted terrain for
+  the GM to adjudicate. The platform stands 10 feet up, with its ladder on
+  the south side; set token elevation manually.
+
+No actors are placed. Standalone import: `content/scenes/bandit-camp.json`
+(installed module assets still required). Run
+`node foundry-module/scripts/test-bandit-camp-scene.mjs` after rebuilding. It
+checks the enclosure, the door, gate and cage routes, the secret and locked
+doors, and the hidden brazier.
 
 ## Creature source format
 
