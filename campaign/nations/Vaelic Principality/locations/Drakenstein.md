@@ -8,11 +8,11 @@ tenure: Imperial ground — no elector's land, by charter
 ---
 
 Carved straight into the granite ridge above the Sallow Gate, Drakenstein is
-the mother-aerie of the [[Drake Rider Order]]. Supply wagons climb four stages
-of narrow switchbacks to reach its lower stables, while drakes launch straight
-out of the upper rock galleries into the updrafts. Every Trial is held here,
-every bond is sworn here, and the Grand Marshal holds court here whenever the
-Diet is not in session.
+the mother-aerie of the [[Drake Rider Order]] in the [[Vaelic Principality]]'s
+eastern range. Supply wagons climb four stages of narrow switchbacks to reach
+its lower stables, while drakes launch straight out of the upper rock galleries
+into the updrafts. Every Trial is held here, every bond is sworn here, and the
+Grand Marshal holds court here whenever the Diet is not in session.
 
 Every watch-gallery faces east. On clear mornings, riders looking down past the
 parapets can see the granite slopes drop into the grey river haze over the
