@@ -9,12 +9,35 @@ pitch: Above party level — GM only; unknowable in-world
 atlas_poi: {"id":1794930454355,"name":"Moon Tower","kind":"tower","x":724,"y":1060}
 ---
 
-The Moon Tower stands in the mountains of the [[Vaelic Principality]], near and northwest of the [[Expedition Site]]. The expedition has not yet located it.
+The Moon Tower stands hidden in a high valley of the [[Vaelic Principality]]
+mountains, northwest of the [[Expedition Site]]. Neither Octavia's survey teams
+nor the party have sighted it yet.
+
+## Signs in the mountains (optional GM leads)
+
+Drop these quietly before the party ever crosses the ridge, so the tower feels
+uncanny and rooted in the landscape:
+
+- **Moonless glow.** On overcast or new-moon nights, a faint pale reflection
+  sometimes hangs behind the northwest peaks — too steady for lightning and too
+  cold for a shepherd's fire.
+- **Empty high pasture.** Goats and mountain sheep from [[Frohn]] refuse to
+  cross the second northwest saddle; herders who drove them up last month found
+  no wolf tracks, only quiet, untouched grass.
+- **Unmarked stone.** Older Frohn masons and trappers know every crag above the
+  valley by name, and swear nothing built by mortal hands stood past that ridge
+  last autumn.
 
 ## Campaign role (GM)
 
-This is planned to be the first of [[The Towers]] the party encounters. As of [[Session 5 Play - The Broken Bridge]], they have not reached it; they are still searching for [[The Missing Supply Caravan]].
+Planned as the party's first encounter with [[The Towers]]. As of
+[[Session 5 Play - The Broken Bridge]], they are still focused on recovering
+[[The Missing Supply Caravan]].
 
-Its pitch is **Above**: encounters sit a notch above whoever enters. That relation stays fixed as the party grows stronger. The rating cannot be learned from outside the tower.
+Its pitch is **Above**: encounters inside sit a notch above whoever crosses the
+threshold, and that relation holds steady even if the party levels up outside.
+No spell or outward examination reveals its pitch.
 
-The tower follows the established one-way threshold rules. Its appearance, interior, inhabitants, and encounters have not yet been specified.
+The tower follows the standard one-way threshold rules (no exit until cleared,
+no outward messages). Its exact exterior architecture, interior chambers,
+trapped earlier entrants, and encounters remain open for session preparation.

@@ -7,67 +7,59 @@ holds: The mother-aerie of the [[Drake Rider Order]]
 tenure: Imperial ground — no elector's land, by charter
 ---
 
-The mother-aerie of the [[Drake Rider Order]], cut into the granite of the
-[[Vaelic Principality]]'s eastern range above the Sallow Gate, high enough that the drakes launch downhill and the supply trains
-come up switchbacks in four stages. It is where the Trial is held, where every
-bond is made, and where the Grand Marshal sits when the Diet is not sitting.
+Carved straight into the granite ridge above the Sallow Gate, Drakenstein is
+the mother-aerie of the [[Drake Rider Order]]. Supply wagons climb four stages
+of narrow switchbacks to reach its lower stables, while drakes launch straight
+out of the upper rock galleries into the updrafts. Every Trial is held here,
+every bond is sworn here, and the Grand Marshal holds court here whenever the
+Diet is not in session.
 
-It faces east. Everything about it faces east. From the upper galleries on a
-clear morning you can see the ground fall away into the river haze over the
-[[Lazarian Lichdom]], and the Order has never pretended the fortress is
-oriented any other way or for any other reason.
+Every watch-gallery faces east. On clear mornings, riders looking down past the
+parapets can see the granite slopes drop into the grey river haze over the
+[[Lazarian Lichdom]] — a daily reminder of why the fortress exists.
 
-- **Tenure** Imperial ground, granted out of the Crown's own holdings at the
-  founding and never any elector's. This is the whole structural reason the
-  Order answers up its own chain rather than to a landlord — the chapter-house
-  aeries scattered on electors' territory are the compromise, and Drakenstein
-  is the thing the compromise was made to protect
-- **Garrison** Two Wings in rotation, roughly seventy-five riders, plus the
-  Fledglings in training and rather more grooms, smiths, herders and cooks than
-  anyone quite counts. The drakes eat what the eastern valleys can raise, which
-  is why the valleys are grazed and not ploughed
-- **The Trial** Every three years, thirty to fifty candidates aged eight to
-  twelve come up the switchbacks. Most go back down. Commoner and elector's son
-  climb the same road and are housed in the same hall, which is either the
-  finest thing about Vaelic or an elaborate piece of theatre, depending on who
-  is telling you
-- **The passes** Three, in four hundred miles of range, and that is the whole
-  strategic problem of Vaelic in one line:
-    - **The Sallow Gate**, east, down to the [[Lazarian Lichdom]]. Drakenstein
-      sits directly above it and the fortress is oriented to nothing else
-    - **The Marchgate**, west, back into the grain country. The supply road, the
-      Trial road, and the only reason the aerie can be fed
-    - **The Pilgrim's Stair**, north to [[Thesal Theocracy]]. Not the short way
-      — the *only* way. Vaelic and Thesal touch along one short stretch of
-      summit and nowhere else, and the alternative is a march through
-      [[Dalstan]], which is hostile to one ally and at odds with the other.
-      Hospice traffic, litters, physicians, and every coronation the
-      Principality has ever seated, in both directions — see [[Sigillum Dei]]
-- **What is not watched** Everything else. The three gates are held; the range
-  between them is four hundred miles of granite, snowfield and unmapped valley,
-  and no crown has ever pretended otherwise. Riders sweep what they can reach
-  and the Order's own maps go to hatching within two valleys of the passes.
-  Things live up there. Things are *put* up there. An expedition could work a
-  season in the high country without anyone in Reichsmund hearing of it —
-  which is exactly what one is doing
-- **The crowning** Because the Stair is the only road between the two
-  countries, the Order is the reason Vaelic can seat a High Prince at all.
-  Before the Peace that meant getting a Thesal celebrant down into Vaelic, and
-  in two recorded winters riders carried one over on drake-back when the snow
-  closed the road entirely. Now it means getting the prince and a column of a
-  hundred and seventy up the other way, which is the harder job and takes about
-  fifty days. No charter says either is the Order's duty. Nobody has ever
-  needed one to
-- **Tension** [[House Kesslin]]'s campaign to bring its own aerie under local
-  authority is aimed at Drakenstein by implication — nobody has yet said out
-  loud that the mother-aerie should sit on some elector's roll, and everyone
-  understands that is where the argument goes if the first one is won. What
-  nobody has said out loud either is what an elector who held the Stair could
-  do to a succession
+- **Imperial tenure.** Drakenstein sits on Crown land carved out at the Order's
+  founding, never on an elector's roll. That independence keeps the Order
+  answering to the High Prince instead of a territorial lord; the smaller
+  chapter-house aeries scattered across elector lands exist as a political
+  compromise to keep the main seat untouchable.
+- **Garrison.** Two Wings rotate through the aerie at a time — roughly
+  seventy-five riders — supported by Fledglings in training and a small town of
+  grooms, armourers, herders, and cooks. Feeding the drakes consumes most of
+  the livestock raised in the eastern valleys, which is why those uplands stay
+  pasture instead of wheatfields.
+- **The Trial.** Every three years, thirty to fifty children aged eight to
+  twelve climb the switchbacks together. Commoners and electors' sons sleep in
+  the same stone hall and face the same drake-yard; most walk back down
+  unbonded. Supporters call it the proudest proof of Vaelic fairness, while
+  cynics in Reichsmund call it expensive theatre.
+- **The three passes.** Across four hundred miles of mountain spine, Vaelic
+  holds three fortified gates:
+    - **The Sallow Gate** (east) descends toward the [[Lazarian Lichdom]],
+      directly beneath Drakenstein's watch.
+    - **The Marchgate** (west) links the aerie back to the grain heartland and
+      carries every supply train and Trial column.
+    - **The Pilgrim's Stair** (north) crosses the narrow mountain saddle into
+      [[Thesal Theocracy]]. It is Vaelic's sole direct link to Concord without
+      marching through hostile [[Dalstan]], carrying hospice litters,
+      physicians, and every royal coronation column (see [[Sigillum Dei]]).
+- **The unmapped range.** Outside those three passes lie four hundred miles of
+  granite, snowfield, and blind valleys that no garrison can hold. Patrol wings
+  sweep what they can reach, and even the Order's own charts fade into blank
+  hatching two valleys past the roads. An unlicensed foreign camp — like the
+  [[Expedition Site]] — can work a whole season up there until a stray wing
+  happens to cross its ridge.
+- **Coronation escort.** Because the Pilgrim's Stair is the only direct road to
+  Concord, the Order makes every Vaelic coronation possible. Before the Peace,
+  riders twice flew a Thesal celebrant over snowbound passes on drake-back;
+  today they escort the newly elected High Prince and a hundred-and-seventy-person
+  column fifty days north to Concord.
+- **Political threat.** [[House Kesslin]]'s push to place its local chapter-house
+  aerie under electoral authority is widely understood as an opening move
+  against Drakenstein itself. Nobody in the Diet has said aloud what an elector
+  who controlled the Pilgrim's Stair could do to a contested succession — yet
+  everybody in Reichsmund has done the arithmetic.
 
-*Anything happening within reach of the three gates is Drakenstein's business
-within about two days, whether or not anyone thought to tell them. Anything
-happening in the deep range is Drakenstein's business whenever a wing happens
-to pass over it, which could be next week or could be next spring. That
-includes expeditions nobody cleared with the Diet — and it is why one would
-choose the deep range in the first place.*
+*Trouble near the three passes reaches Drakenstein within two days. Trouble in
+the deep range stays invisible until a wing crosses the ridge — which might be
+tomorrow morning or next spring.*

@@ -7,23 +7,66 @@ founded: c. 1410 AR
 view: nation
 ---
 
-Reputation first and profit second, on the understanding that the first buys
-the second. A Thurion trader who breaks a contract once is finished in every
-port that matters. Wars are bad for shipping lanes. The Alliance stays
-neutral whenever neutrality pays.
+In Thurion, a merchant house's credit is worth more than its fleet. Any factor
+caught breaking a sealed contract is blacklisted across every Alliance harbour
+before their ship can weigh anchor, because the whole league rests on the
+promise that a bill stamped in Vessene will be honoured in every port along the
+archipelago. Wars disrupt shipping lanes and sink insured hulls, so the
+Merchant Senate defends neutrality fiercely — as long as neutrality pays.
 
-- **Founded** c. 1410 AR, as a shared law rather than a shared territory: harbour city-states that adopted one commercial code so a contract sealed in any of them would be enforced in the rest. The Merchant Senate began as the panel that heard the appeals.
-- **Capital** Vessene, where the Merchant Senate sits above the largest bonded warehouse on the coast
-- **Geography** A chain of harbor city-states rather than one contiguous territory, held together by shipping routes and shared law
+Beneath the polished marble exchanges and ledger clerks, the great houses fight
+quiet, ruthless wars over underwriting margins, harbour dues, and shipping
+monopolies. Every major syndicate keeps an altar to [[Abadar]] in its counting
+house and an unlit shrine to [[Norgorber]] somewhere behind the locked strongroom
+door.
+
+## Internal fault lines
+
+- **The [[Casa Berruel]] solvency crisis.** [[Casa Berruel]] has quietly
+  underwritten far more marine and expedition insurance than its vaults can
+  cover. Rival houses that suspect the shortfall face an ugly choice: blow the
+  whistle before a default shakes faith in the entire Alliance code, or quietly
+  buy up Berruel's debt and pick its warehouses clean when it collapses.
+- **Tower loans against Clause 2.** Thurion drafted Clause 2 of
+  [[The Pilgrim's Peace]] to stop banks from financing ruinous wars. Now
+  younger syndicates are making fortunes underwriting private tower expeditions
+  in a legal grey zone, while older banking families warn that a wave of
+  uninsured losses — or a single tower appearing inside a harbour city — could
+  wreck the league.
+- **Vessene against the outer ports.** Smaller harbour city-states pay bonded
+  warehouse dues to Vessene and furnish sailors for the Alliance navy, yet the
+  great Vessene houses dominate Senate votes and steer the richest eastern silk
+  runs to their own hulls.
+
+- **Founded** c. 1410 AR, as a shared commercial law linking independent
+  harbour city-states so a contract sealed in any port would be enforced across
+  all of them. The Merchant Senate grew out of the original appellate court
+  that settled maritime disputes.
+- **Capital** Vessene, where the Merchant Senate convenes in a white stone hall
+  built directly above the coast's largest bonded warehouse
+- **Geography** An archipelago and chain of fortified harbour city-states bound
+  together by sea lanes and common maritime law
 - **Government** Merchant Senate elected by the great trade houses
 - **Races** Every ancestry
-- **Naming** Italian maritime, the house before the person. Renzo of Casa Ilvano, Serafina Doro
+- **Naming** Maritime Italian, placing the trade house beside or before the
+  person — Renzo of Casa Ilvano, Serafina Doro
 - **Faith** Patron [[Abadar]] as god of contracts and honest wealth, which is close enough to the Alliance's founding charter. [[Desna]] is the sailors' luck. [[Norgorber]] is the one nobody admits to, and every great house keeps a shrine to him somewhere unlit
-- **Economic Specialties** Banking, shipping, insurance, mercenary contracts, luxury imports
-- **Military** Professional navy, privateers, mercenary companies, marines
-- **History** Lent to both sides of the [[The Two-Crown War|Two-Crown War]], nearly failed as a nation when it became clear neither would repay, and ended the war by calling the loans in the eleventh year. Clause 2 of the [[The Pilgrim's Peace|Pilgrim's Peace]] is Thurion's, drafted by Thurion. The Alliance has honoured it for sixty years. Whether it is honouring it now, underwriting tower expeditions, is a question the Senate has not put to itself out loud.
-- **Reputation** Rich, influential, and politically neutral when profitable
-- **Tension** [[Casa Berruel]] has quietly underwritten more insurance than it can cover, and everyone who suspects it is deciding whether to warn the others or profit first
+- **Economic Specialties** Banking, shipping, insurance, mercenary contracts,
+  luxury imports
+- **Military** Professional navy, licensed privateers, contracted mercenary
+  companies, harbour marines
+- **History** During the [[The Two-Crown War|Two-Crown War]], Thurion lent
+  heavily to both sides until default threatened to bankrupt the league, then
+  forced the war to a halt in its eleventh year by calling in every loan at
+  once. Thurion's own lawyers drafted Clause 2 of [[The Pilgrim's Peace]],
+  which the Alliance has upheld for sixty years — though its current surge in
+  tower-expedition underwriting has left the Senate carefully avoiding a formal
+  ruling.
+- **Reputation** Wealthy, calculating, and strictly neutral wherever profit
+  allows
+- **Tension** [[Casa Berruel]] has underwritten more risk than its vaults can
+  meet, and rival houses are deciding whether to protect the Alliance's shared
+  credit or profit from the fall.
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Dalstan]] — **Trade**: Gilded relics out, tithe-silver in, and the Alliance's factors are the only foreigners the Cathedral Court receives without an inquisitor present
     - [[Kesmarch Frontier]] — **Trade**: Furs, timber and prospected ore, which is how a frontier with no fleet reaches a market

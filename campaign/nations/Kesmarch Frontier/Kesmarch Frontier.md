@@ -7,25 +7,63 @@ founded: 2317 AR — the year after the Pilgrim's Peace
 view: nation
 ---
 
-Kesmarch is young, expanding, and built almost entirely out of other
-countries' overflow. Second sons and disinherited daughters. Failed
-harvests, and wars somebody else lost. Barn-raising and an armed homestead
-are the same instinct here, because the frontier does not forgive going it
-alone, and because land out here is claimed rather than granted. Claimed
-land has to be held.
+Kesmarch is barely sixty years old, built out of every neighbouring realm's
+overflow — second sons from [[Vaelic Principality|Vaelic]] and [[Nordheim]],
+displaced families from the Hungry Year, debtors, and prospectors looking for
+open soil. Barn-raising and militia drills go hand in hand here: homesteads
+depend on neighbours to survive a hard winter, and land out on the plains is
+held by whoever fences it and stays standing on it.
 
-- **Founded** 2317 AR, the youngest nation on the board. The Territorial Council's charter is dated the year after the [[The Pilgrim's Peace|Pilgrim's Peace]]. Half the first homesteads went to families shipped out of the Hungry Year who had nothing to go back to.
-- **Capital** Charterhold, a stockade town that has outgrown its walls twice and rebuilt them further out both times
-- **Geography** Open plains giving way to jungle edge in the south; the border is wherever the newest homestead stands this year
-- **Government** Elected Territorial Council, ratified under a founding charter
-- **Races** [[Human|Humans]], [[Halfling|Halflings]], [[Dwarf|Dwarves]], [[Half-Orc|Half-Orcs]], [[Gnome|Gnomes]]; settlers out of every neighbouring nation's overflow
-- **Naming** Colonial English, scriptural first names, hard surnames. Josiah Pike, Nell Awber
+Now that [[The Charter Tower]] has risen on the disputed jungle edge,
+Kesmarch's habit of printing land deeds faster than surveyors can walk the
+ground has turned from a local gamble into an international flashpoint.
+
+## Internal fault lines
+
+- **Paper deeds versus blood on the border.** Speculators and Council clerks
+  in Charterhold sell homestead charters for unsurveyed jungle and steppe
+  parcels to raise revenue. Settlers who actually haul their wagons out to
+  those claims — only to find [[Thornwild Confederation]] scouts or
+  [[Khazan Khaganate]] riders already there — feel used as human boundary
+  stakes by town politicians.
+- **Town merchants against outer homesteaders.** Charterhold has outgrown its
+  stockade walls twice and now hosts tavern-keepers, wagon brokers, and
+  [[Silicar]] pump-dealers who want tidy taxes and paved roads. Outer ranchers
+  and trappers complain the Territorial Council spends their fees on
+  Charterhold while leaving frontier marshals undermanned.
+- **Tower fever.** Prospectors and fortune-hunters pouring south toward
+  [[The Charter Tower]] are driving up the price of salt pork, mules, and rope
+  across the frontier while bringing armed strangers into quiet farming towns.
+
+- **Founded** 2317 AR, the year after [[The Pilgrim's Peace]], making Kesmarch
+  the youngest nation on Saeroth. Half the original homesteads went to Hungry
+  Year refugees with nowhere left to return.
+- **Capital** Charterhold, a booming stockade town that has outgrown its outer
+  palisade twice and rebuilt further out both times
+- **Geography** Wide open grasslands sloping down toward dense jungle edge in
+  the south, with borders defined practically by the furthest inhabited
+  homesteads
+- **Government** Elected Territorial Council operating under a founding charter
+  modelled loosely on Nordheim's Thing procedure
+- **Races** [[Human|Humans]], [[Halfling|Halflings]], [[Dwarf|Dwarves]],
+  [[Half-Orc|Half-Orcs]], [[Gnome|Gnomes]], drawn from every neighbouring
+  country's migrants
+- **Naming** Colonial English with scriptural given names and blunt surnames —
+  Josiah Pike, Nell Awber
 - **Faith** Patron [[Erastil]], god of the homestead, the hunt, and the family that holds both. [[Desna]] is kept by anyone still travelling. [[Cayden Cailean]] by everyone who left somewhere else to get here
-- **Economic Specialties** Furs, timber, ranching, homestead grain, prospecting, wagon-trade
-- **Military** Militia rangers, homestead defense companies, scout cavalry, frontier marshals
-- **History** Kesmarch has never fought a war, and has been in a low-grade shooting quarrel on two frontiers for most of its existence. Both have been before the Concord Table: the Thornwild charters eleven times, the Khazan grazing eight. Neither has ever been settled there. The Council has learned to treat that as the point.
-- **Reputation** Rugged, independent, and a little lawless at the edges
-- **Tension** The Territorial Council keeps issuing homestead charters for land it has never surveyed, and some of those deeds describe [[Thornwild Confederation]] ground
+- **Economic Specialties** Furs, timber, ranching, homestead grain,
+  prospecting, overland wagon trade
+- **Military** Militia rangers, homestead defence companies, scout cavalry,
+  frontier marshals
+- **History** Kesmarch has never fought a declared war, yet it has lived in
+  low-grade border skirmishes on two fronts almost since its founding. The
+  Thornwild charters have come before the Concord Table eleven times and
+  Khazan grazing claims eight times without a binding settlement — a stalemate
+  the Territorial Council quietly treats as permission to keep issuing deeds.
+- **Reputation** Self-reliant, rough-edged, and eager to push its luck
+- **Tension** The Territorial Council keeps issuing homestead charters for
+  unsurveyed ground — including parcels inside [[Thornwild Confederation]]
+  range and right beside [[The Charter Tower]].
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Nordheim]] — **Friendly**: Half the frontier's charters are held by second sons out of the fjords, and the Territorial Council still runs its founding assembly on Nordheim's Thing procedure
     - [[Silicar]] — **Friendly**: The frontier was built with Silicar ploughs and Silicar pumps, and Silicar's engineers treat the Kesmarch homesteads as a proving ground they get paid to visit

@@ -70,9 +70,10 @@ their dialogue should not be it. The gap is the character.
 
 ### Rhythm
 
-Martin cuts hard at the end. A long paragraph, then four words. The vault's
-own prose does the opposite almost everywhere, which is why the
-**short-sentence share** in `prose_check.py` matters.
+Vary sentence length to match the content rather than forcing a punchline at
+the end of every paragraph. A short sentence works when the fact itself is
+stark; used after every second paragraph it becomes a predictable tic. Let
+ordinary exposition move at a steady, readable pace.
 
 ---
 
@@ -225,3 +226,18 @@ than the successes.
 
 And the general failure: doing all three at once in a single paragraph. Pick
 the one that solves this note's problem.
+
+---
+
+## Breaking the "smug narrator" tic
+
+The vault's most common writing flaw is an ironic, aphoristic tone that sounds
+like a clever narrator commenting on a chessboard from a distance. Watch for
+these patterns and replace them with direct, human-scale prose:
+
+| Avoid (distanced / formulaic) | Prefer (direct / lived-in) |
+| --- | --- |
+| *"It is not discretion. The silence is the shape of the hole."* | *"Clerics who pray about the empire hear nothing back, because even the gods no longer have a name to answer to."* |
+| *"So the sorcerer-kings did not start with a weapon. They started with a census."* | *"The sorcerer-kings began with a census, reassigning temples and copying out old liturgies one province at a time."* |
+| *"Thesal supplies the room, the record, and no opinion whatever."* | *"Thesal hosts the Concord Table every third spring, keeps the minutes, and refuses to take a side in the debates."* |
+| *"A Sarenite hospice and a Desnan waystation share a street and a well and give each other no trouble at all."* | *"A Sarenite hospice and a Desnan waystation share a well in the Pilgrim's Quarter; their stewards still argue over who pays to keep the bucket chain mended, though both take in the same refugees."* |

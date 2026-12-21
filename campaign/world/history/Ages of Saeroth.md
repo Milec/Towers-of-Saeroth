@@ -7,45 +7,35 @@ epoch: Year 0 is the Red Year. Nobody in the world knows what that means
 known: Ordinary history except where a linked note says otherwise
 ---
 
-The world's shared past in order, dated. Each row links the note that covers
-it, and everything below the tables is how the dating works.
+The world's shared timeline in order. Each entry links to its full note; the
+calendar convention is explained first.
 
 ## Counting the years
 
-Saeroth counts in **AR** — *After the Red* — and the present year is
-**2376 AR**. To convert anything the notes say in plain speech, subtract:
-sixty years ago is 2316 AR, four centuries ago is around 1976.
+Saeroth dates its records in **AR** — *After the Red* — and the current year is
+**2376 AR**. For standard months, weekdays, and date formatting, see
+[[The Saeroth Calendar]].
 
-For the standard months, weekdays, and date format used in current records,
-see [[The Saeroth Calendar]].
+What puzzles historians is how every major culture agrees on the year within a
+margin of a year or two, yet none can point to an event at Year 1. [[Xian Ti]]'s
+ministries keep the longest unbroken series, inherited from earlier clerks when
+the first examination was held. Elven forest memory keeps a parallel count;
+Thurion's maritime code preserves it to keep multi-generation contracts valid;
+Stoneborn carvers chisel it into lintels; Sahenna Storytellers recite it by
+heart. Every tradition inherited a running total from people who were already
+counting.
 
-The remarkable thing about the count is not its length. It is that
-**everybody's agrees**, to within a year or two, and **nobody can say what it
-counts from**.
+[[Melisor Magocracy]] runs a standing seminar on the anomaly, and [[Xian Ti]]'s
+archives carry a four-hundred-year margin note asking the same question. Most
+scholars fall back on the polite guess that Year 0 marked a forgotten eclipse
+or comet, mainly to avoid admitting that civilization does not know what its
+own calendar counts from.
 
-Xian Ti's ministries hold the longest unbroken series — they have added one
-every year since the first examination and inherited a number when they began.
-The elven tribes keep a parallel count from tribal memory. Thurion's commercial
-code dates contracts by it because a contract has to agree with the contract it
-replaces. The Stoneborn carve it. The Sahenna Storytellers recite it. Every one
-of these traditions arrived at the same number by a different route, and not
-one of them has a founding event at year 1 — they simply inherited a running
-total from people who were already counting.
-
-Scholars have noticed. [[Melisor Magocracy]] has a standing seminar on it and
-[[Xian Ti]] has a four-hundred-year marginal note asking the same question.
-The usual answer is that the count must begin at some agreed astronomical
-event nobody bothered to record, which satisfies nobody and is repeated
-because the alternative is admitting the world does not know what year it is
-counting from.
-
-**GM:** it counts from the seven days the sky bled. The people who repopulated
-an emptied world were scattered survivors the empire had barely administered
-and therefore barely erased, and every one of those isolated groups started a
-count from the most important thing that had ever happened to anybody. Their
-counts agree because they are all counting the same sky. Every dated document
-in Saeroth is reckoned from the murder of a god, and this is not knowable —
-see [[The God Sundering]].
+**GM:** the count begins with the seven days blood fell from the sky. Scattered
+survivors on the fringes of the erased empire each started reckoning years from
+the same terrifying week, so their independent calendars stayed in sync. Every
+contract, tombstone, and royal charter on Saeroth is dated from the murder of
+a god — a truth nobody alive can recover (see [[The God Sundering]]).
 
 ## Year 0 — The Red Year
 
@@ -161,32 +151,28 @@ for the church at the middle of it.*
 
 ## The small wars
 
-The [[The Pilgrim's Peace|Pilgrim's Peace]] defines a war as a declared
-campaign between signatory states, and there has not been one since 2316. That
-is a real claim rather than a lawyer's one, and it still leaves a great deal of
-violence outside itself, none of which anybody calls a war:
+[[The Pilgrim's Peace]] forbids declared wars between signatory states, and no
+signatory has broken that ban since 2316 AR. Even so, plenty of fighting
+continues along the margins under quieter names:
 
-- **Raiding and skirmish**, most years, on half a dozen frontiers. Homesteads
-  burned on the Kesmarch line, herds driven off the steppe edge, logging camps
-  in the northern pine that wake up surrounded.
-- **Patrol actions** across borders nobody ever surveyed, fought by marshals
-  and militia and written up as police work at both ends.
-- **The frontier at 1776**, garrisoned and shot at for six centuries by two
-  powers who never signed anything.
-- **The Delta War of 2370**, which was unambiguously a major war and which the
-  Peace did not forbid, contain by arbitration, or need to.
+- **Border raids and skirmishes** break out most seasons — burned homesteads on
+  the Kesmarch edge, lifted cattle along the steppe, and Nordheim logging camps
+  waking up surrounded in the northern pine.
+- **Patrol clashes** across unsurveyed borders get logged as local policing by
+  both capitals.
+- **[[The Long Frontier]]** between Khazan and Xian Ti has stayed under arms
+  continuously since 1776, untouched by western treaties.
+- **[[The Delta War]] of 2370 AR** was a full-scale seaborne campaign against a
+  non-signatory power, completely outside the Peace's reach.
 
-The distinction is not pedantry and the people on those frontiers do not find
-it comforting. It is simply true that a caravan has crossed this continent
-without an escort for sixty years, and that no adult alive has organised their
-life around anything else.
+Border families find little comfort in those legal distinctions, yet for sixty
+years merchant caravans have crossed the western heartlands without armed
+escorts — the only world most living adults have ever known.
 
 ## The towers
 
-[[The Towers]], and nothing else on the board. Not because a tower is an army —
-because the Peace is a machine for making war unaffordable, and a conquered
-tower is understood, on no evidence whatever, to make its master answerable to
-no ledger at all.
-
-The Concord Table has sat twice since 2375 and adjourned twice without a
-finding.
+[[The Towers]] threaten that sixty-year order where no army could. Because the
+Peace works by making war financially ruinous, the rumour that a conquered
+tower makes its master wealthier than any crown — and beholden to no bank or
+treaty — has rattled every court on Saeroth. The Concord Table has convened
+twice since 2375 AR and adjourned both times without a ruling.

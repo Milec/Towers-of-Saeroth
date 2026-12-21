@@ -7,38 +7,66 @@ founded: c. 1120 AR
 view: nation
 ---
 
-A rocky highland desert threaded with oasis valleys and incense groves,
-ruled from a walled market city under some of the clearest night skies on
-the continent. Qeshara has made a virtue of that rather than an accident.
-Every caravan-house of consequence keeps its own astronomer. A disputed
-succession here is settled by whose reading of the sky the Court of Viziers
-finds hardest to argue with.
+High rocky desert, oasis valleys, and terraced incense groves surround
+Myrrhkand, a walled market city sitting beneath dry, razor-clear night skies.
+Qeshara treats star-reading and commerce as twin crafts: every major
+caravan-house keeps its own observatory tower and hired astronomer, and court
+arguments are delivered in metered verse where a clever couplet can sway a
+tariff vote as effectively as a bribe.
 
-- **Founded** c. 1120 AR, on a reading of the stars that said a city belonged here. The reading was commissioned by a caravan-master who had every commercial reason to want one. Both accounts are taught, in that order, and the Court of Viziers finds the space between them instructive.
-- **Capital** Myrrhkand, a walled city of spice-souks and star-towers where
-  the incense trade and the astronomer-scholars share the same skyline
-- **Geography** Highland desert and oasis valleys, incense-tree groves, salt
-  flats crossed by caravan roads older than any single house that uses them
-- **Government** A Sultan chosen by the Court of Viziers from among the
-  great caravan-houses, and confirmed by the reading of the stars
-- **Races** [[Human|Humans]] and a substantial [[Ifrit|Ifrit]] minority,
-- **Naming** Persian and Arabic, and the court prefers the longer form. Roshanak, Vizier Tahir al-Myrrh
-  prominent among the glassworkers and the star-tower keepers, where the heat
-  nobody else will stand in is only home
+That polished surface hides a quiet constitutional standoff. The sitting Sultan
+recently published a celestial reading naming his chosen heir, and the Court of
+Viziers has quietly refused to ratify it — leaving Myrrhkand's caravan-houses
+smiling in public while hiring rival astronomers to prove the stars say
+something else.
+
+## Internal fault lines
+
+- **The unconfirmed heir.** By custom, the Court of Viziers selects the Sultan
+  from the great caravan-houses and the stars confirm the choice. By naming his
+  own heir first, the current Sultan has cornered the Viziers: openly rejecting
+  his chart would spark a crisis in the souks, while signing it would turn an
+  elected seat into a hereditary throne.
+- **Star-tower scholars against caravan masters.** Older astronomers take
+  celestial observation seriously and quietly despise wealthy merchant-houses
+  who shop around for compliant star-readings whenever a contract or marriage
+  needs heavenly backing.
+- **Ifrit glassworks and well-tolls.** [[Ifrit]] artisans dominate Myrrhkand's
+  fierce glass kilns and upper observatory spires, turning raw
+  [[Cindral Ashlands|Cindral]] obsidian into luxury ware worth eight times its
+  cost, yet human caravan-houses still control the oasis well-charters and the
+  bulk of seats on the Court of Viziers.
+
+- **Founded** c. 1120 AR, when a caravan-master commissioned a favourable
+  star-reading declaring that a walled city belonged at Myrrhkand's oasis.
+  Qeshari schools teach both the celestial omen and the merchant's commercial
+  motive side by side.
+- **Capital** Myrrhkand, a walled highland city of spice-souks, tiled
+  caravanserais, and brass-domed star-towers
+- **Geography** Arid rocky highlands, irrigated oasis valleys, incense groves,
+  and salt flats crossed by ancient caravan tracks
+- **Government** A Sultan chosen by the Court of Viziers from among the great
+  caravan-houses, confirmed by celestial observation
+- **Races** [[Human|Humans]] and a substantial [[Ifrit|Ifrit]] minority
+  prominent among the glassworkers and star-tower keepers
+- **Naming** Persian and Arabic, favouring formal full forms at court —
+  Roshanak, Vizier Tahir al-Myrrh
 - **Faith** Patron [[Abadar]], for a court built on trade and contract law;
   [[Shelyn]] is kept by the court poets, and a debate over whether her
   domain covers the stars themselves has run for longer than the current
   Sultan has been alive
-- **Economic Specialties** Incense, spice, dyed silk, glasswork, celestial
-  charts
-- **Military** Camel-mounted lancers, city militia, and ward-constructs
-  bound to guard the great caravanserai rather than the field
-- **History** Too far from the [[The Two-Crown War|Two-Crown War]] to be in it, and too well placed not to profit by it. Qeshara acceded to the [[The Pilgrim's Peace|Pilgrim's Peace]] by letter. It is one of two signatories never to have brought a matter before the Concord Table.
-- **Reputation** Cosmopolitan, mercantile, and famously difficult to
-  out-haggle
-- **Tension** The current Sultan's reading of the stars named an heir the
-  Court of Viziers has quietly declined to confirm. Neither side has made
-  the disagreement public, which is the only reason it hasn't become one yet
+- **Economic Specialties** Incense, spices, dyed silk, fine glasswork,
+  celestial charts
+- **Military** Camel-mounted lancers, walled-city militia, and bound
+  ward-constructs stationed at the great caravanserais
+- **History** Too far east to fight in the [[The Two-Crown War|Two-Crown War]],
+  Qeshara profited briskly from wartime trade and later joined
+  [[The Pilgrim's Peace]] by letter. It has never once brought a dispute before
+  the Concord Table.
+- **Reputation** Cultured, sharp-tongued, and nearly impossible to out-bargain
+- **Tension** The Sultan's star-reading named an heir the Court of Viziers has
+  quietly declined to confirm, leaving both sides manoeuvring behind polite
+  verse before the quarrel breaks into the open.
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Sahenna Compact]] — **Allied**: The Salt Road pact, and the oldest working alliance on either continent: Sahenna clans guarantee the caravans and Qeshara guarantees the wells. …
     - [[Cindral Ashlands]] — **Trade**: Obsidian and volcanic glass into Qeshara's glassworks, which cut and sell it back at eight times the price to buyers who know exactly where it came from
