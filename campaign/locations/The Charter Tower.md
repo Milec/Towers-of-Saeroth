@@ -9,50 +9,46 @@ entered: At least six parties; none returned
 pitch: At party level — GM only; unknowable in-world
 ---
 
-It stands in jungle that the [[Kesmarch Frontier]]'s Territorial Council had
-already issued a homestead charter for, on paper, to a family who had never
-seen the land and were not told what else was on it.
-The [[Thornwild Confederation]] considers the same ground spoken for and
-always has.
+The Charter Tower stands on a strip of jungle edge that [[Kesmarch Frontier]]'s
+Territorial Council had already granted on paper to a homesteading family who
+had never walked the land. The [[Thornwild Confederation]] regards that same
+ground as ancestral hunting range and never recognized Kesmarch's ink.
 
-It is the most accessible tower anyone has found, which is the problem. Both
-nations can reach it overland in a week, neither can hold the approach, and it
-sits in the one place on the map that was already the likeliest thing to start
-a war.
+Because both sides can march there overland in about a week — eight days from
+Charterhold over open scrub, six days from Rootmeet under heavy canopy — it has
+become the most visited and most contested tower on Saeroth. It is also the
+strongest proof that new towers are still appearing: a Thornwild scouting party
+crossed that exact clearing eleven days before the stone was sighted, and their
+trackers swear nothing stood there then.
 
-It is also the clearest proof that the towers are still arriving. A Thornwild
-scouting party crossed that exact ground eleven days before it was found there,
-and says so — the clan has no reason to lie about it and every reason to wish
-it were otherwise.
-
-It is pale stone fluted the whole way up the shaft, carried at every joint and
-lintel by more ornament than any cathedral on either continent could raise the
-money for, lit from inside by a cold blue that never goes out. It is also the
-tower most people picture when told to picture one at all —
-[[The Towers|the same building]] used to show what a tower looks like — not
-because it is typical, nothing about a tower is typical, but because it is
-the one somebody could actually walk up to and sketch. [[The Drowned Spire]]
-was found five months earlier and nobody has painted it yet.
+Pale fluted stone rises straight out of the undergrowth, crowded at every
+lintel and cornice with intricate gothic carving and lit from inside by a cold
+blue glow that stays bright even at noon. Most travellers picture this spire
+when they hear the word "tower" (see [[The Towers]]), simply because it sits
+close enough to a road for surveyors and painters to sketch it from a safe
+ridge — unlike [[The Drowned Spire]], which was found five months earlier and
+still has no reliable drawing.
 
 - **Where** Jungle edge, eight days from Charterhold and six from Rootmeet
-- **Approach** Open ground on the Kesmarch side, canopy on the Thornwild side
-- **Entrance** At the base, facing no particular direction, standing open
-- **Entered by** Two chartered Kesmarch companies, a Thornwild clan-party, and
-  at least three ventures that told nobody whose they were
-- **Returned** Nobody. Six parties in four months, not one of which could have
-  come out even if it had wanted to
-- **Claim** Disputed. Kesmarch has a charter with a surveyor's seal on land no
-  surveyor has walked. The Thornwild has a claim older than Kesmarch
+- **Approach** Open scrub on the Kesmarch side; dense canopy on the Thornwild
+  side
+- **Entrance** Wide open at the base, unbarred, facing no cardinal direction
+- **Entered by** Two chartered Kesmarch companies, one Thornwild clan-party,
+  and at least three unrecorded private ventures
+- **Returned** Nobody; all six parties crossed the one-way threshold over the
+  past four months
+- **Claim** Disputed between Kesmarch's sealed land-charter and the
+  Thornwild's older territorial claim
 
-Kesmarch's Territorial Council has issued two further charters for adjacent
-parcels since the tower was found, which the Circle of First Packs has read
-exactly as it was meant. Rootmeet has now adjourned three times without
-deciding what to do, and the two clans arguing for blood have stopped losing
-the argument.
+Since the sighting, Kesmarch's Territorial Council has provocatively issued two
+more homestead charters for neighbouring parcels, and camp followers have begun
+setting up a muddy supply post half a mile back from the clearing to sell rope,
+salt pork, and sketched maps to incoming adventurers. At Rootmeet, the Circle
+of First Packs has adjourned three times in a row without consensus, and the
+two clans arguing to burn Kesmarch's perimeter camp are gaining votes after
+every lost scouting party.
 
-Nobody is fighting over the tower. They are fighting over who gets to lose
-people in it — and both sides have now lost enough that the arguing has taken
-on the shape of a grievance rather than a race.
+Both sides have already lost enough blood to the doorway that the quarrel has
+hardened from a treasure race into a matter of pride and grief.
 
-*See [[The Towers]] for what is known about towers generally, which is very
-little.*
+*See [[The Towers]] for what is known about the towers generally.*

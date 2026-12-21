@@ -7,35 +7,70 @@ founded: c. 1560 AR as a march; c. 2116 as a trade
 view: nation
 ---
 
-Kelvary sells soldiers. Not levies raised in an emergency — standing
-regiments, raised as businesses, chartered by the Muster Court, hired out by
-contract with penalty clauses. Half the wars fought on the continent in the two centuries
-before the Peace had Kelvary regiments on both sides, which the March regards
-as proof of its professionalism and everyone else regards as the problem. Its
-own borders have not been attacked in living memory, because the people who
-would have to do it would be hiring Kelvary to help.
+Kelvary raises standing regiments the way other countries build ships:
+chartered by the Muster Court, backed by underwriting ledgers, and hired out
+under strict penalty clauses. Across the two centuries before the Peace,
+Kelvary banners flew on both sides of half the continent's wars. Nobody has
+invaded the March itself in living memory, partly because every neighbouring
+crown would have to hire Kelvary veterans to try.
 
-Not everyone who fights for money holds a charter. The Muster Court has no
-authority over a man working alone, and the freelancers who drift between
-contracts — [[Garrick Thorne]] is the one every paymaster in Almenara can
-name — are tolerated precisely because they are useful for the work no
-chartered company will put its seal on.
+Alongside the twenty-odd chartered companies lives a rougher layer of
+unlicensed freelancers — men and women like [[Garrick Thorne]] whom every
+paymaster in Almenara knows by sight. The Muster Court has no legal hold over
+solo blades, and quietly lets them operate because they take the dirty jobs no
+chartered company will put its wax seal on.
 
-- **Founded** c. 1560 AR as a border march that was never garrisoned properly and started renting the garrison out instead. The Muster Court is the old march-warden's court with the warden removed and the accountants left in.
-- **Capital** Almenara, less a city than a permanent muster ground with a town grown around the paymasters
-- **Geography** Rolling hill country and horse pasture, poor for grain and excellent for training; every ridge has an old earthwork on it from a company practising
-- **Government** A Muster Court of company captains and paymasters that regulates contracts, arbitrates disputes, and governs the March almost as an afterthought
-- **Races** [[Human|Humans]], [[Half-Orc|Half-Orcs]], [[Hobgoblin|Hobgoblins]], [[Dwarf|Dwarves]], [[Orc|Orcs]], [[Centaur|Centaurs]]
-- **Naming** Castilian frontier naming, with Iberian and Arabic-derived place names. Diego Montoro, Beatriz Valera
+## Internal fault lines
+
+- **The unwritten Ambry Ford rule.** For the first time since two Kelvary
+  regiments slaughtered each other at Ambry Ford sixty years ago, two chartered
+  companies have signed onto opposite sides of the same border dispute. Because
+  neither employer has declared formal war — and the old ban was never put into
+  writing — paymasters who want the coin are clashing fiercely with veteran
+  captains who remember burying both regiments in one season.
+- **Captains against paymasters.** Inside the Muster Court, field commanders
+  who bleed on foreign mud resent the accountants and insurers in Almenara who
+  price a regiment's casualties like freight loss and veto risky contracts when
+  [[Tessine]] premiums spike.
+- **Chartered pride versus freelancers.** Licensed soldiers despise unchartered
+  cutthroats who undercut company wages and tarnish Kelvary's reputation, yet
+  every senior captain secretly hires them as scouts and deniable fixers.
+
+- **Founded** c. 1560 AR, as a neglected border march whose wardens began
+  renting out their underfunded garrisons to pay the bills. The Muster Court
+  survived after the old march-wardens vanished, leaving captains and
+  paymasters in charge.
+- **Capital** Almenara, a sprawling permanent muster ground surrounded by
+  armourers, horse-brokers, taverns, and paymasters' counting houses
+- **Geography** Rolling horse pasture and training hills scarred with practice
+  earthworks and staked drill grounds
+- **Government** A Muster Court of chartered company captains and paymasters
+  that regulates contracts, arbitrates disputes, and handles civic rule as a
+  side duty
+- **Races** [[Human|Humans]], [[Half-Orc|Half-Orcs]],
+  [[Hobgoblin|Hobgoblins]], [[Dwarf|Dwarves]], [[Orc|Orcs]],
+  [[Centaur|Centaurs]]
+- **Naming** Castilian frontier naming paired with Iberian and Arabic-rooted
+  place names — Diego Montoro, Beatriz Valera
 - **Faith** [[Gorum]] for the fighting and [[Abadar]] for the contract, kept in the same building and argued about constantly. The March has never resolved which of them the oath is actually sworn to
-- **Economic Specialties** Contract regiments, officer training, remounts, armour and field kit, and a genuinely sophisticated insurance market covering the whole business
-- **Military** Twenty-odd chartered companies, the best drilled on the continent — and, by charter, never more than four of them at home at once
-- **History** Ambry Ford, in the eighth year of the [[The Two-Crown War|Two-Crown War]]: two chartered companies, both Kelvary, both properly sealed, recognised each other across a ford and fought for eleven hours anyway. Almenara buried both in one season and has not chartered opposite sides of the same conflict since. It refused every charter offered for [[The Delta War]] on a separate principle — Kelvary does not sell regiments against the Lichdom, because Kelvary's dead do not stay sold.
-- **Reputation** Reliable, expensive, and morally exhausting to deal with
-- **Tension** Two chartered companies have taken contracts on opposite sides of the same quarrel — a border dispute, not a war, which is the only reason it is arguable at all — for the first time since Ambry Ford. The Muster Court cannot decide whether that breaks the sixty-year rule or merely bends it, and the rule has never been written down, so there is nothing to read
+- **Economic Specialties** Chartered regiments, officer training, warhorse
+  remounts, armour and field kit, military contract insurance
+- **Military** Roughly twenty chartered companies — among the best drilled on
+  Saeroth — with a standing rule that no more than four stay home at once
+- **History** In the eighth year of the [[The Two-Crown War|Two-Crown War]],
+  two properly sealed Kelvary companies met across Ambry Ford, recognized each
+  other's banners, and fought for eleven hours anyway. Almenara buried both
+  companies that season and swore off chartering opposite sides of a war. The
+  March also refused every contract offered for [[The Delta War]], holding a
+  firm taboo against fighting the [[Lazarian Lichdom|Lichdom]] because raised
+  corpses break the terms of a soldier's death.
+- **Reputation** Disciplined, expensive, and unsettlingly businesslike about
+  bloodshed
+- **Tension** Two chartered companies have taken opposing contracts in an
+  undeclared border quarrel, testing the unwritten taboo from Ambry Ford.
 
-*A mercenary state gives a GM an army for hire, a rival party, and a reason
-for any two nations to escalate faster than either intended.*
+*A mercenary state gives the table an army for hire, rival companies, and a
+fast way for any local border quarrel to escalate.*
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Sarrowmere]] — **Trade**: Field surgeons, antitoxins and the cultured moulds that stop a camp wound going bad. …
     - [[Silicar]] — **Trade**: Field kit, remount tack and the pumps that keep a camp alive, all built to the March's specification and sold to whoever the March is working for

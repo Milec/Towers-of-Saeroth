@@ -7,25 +7,66 @@ founded: c. 1700 AR
 view: nation
 ---
 
-Voskreld was several rival duchies within living memory, and the Union
-treats national unity as an ongoing project rather than a finished one.
-Shared holidays, a common tongue enforced in schoolrooms, an army that mixes
-conscripts from every old province on purpose. All of it is policy rather
-than accident. The old grudges are supposed to stay in the history books.
-They don't always.
+Voskreld treats unity as daily engineering. Seven rival river-plain duchies
+merged three centuries ago because none of them had a single defensible ridge
+between their wheat fields and the open steppe, and the Crown still works hard
+to keep old borders from resurfacing: standardized weights, a single schoolroom
+tongue, shared state holidays, and a Unified Legion that deliberately mixes
+conscripts from every province into the same barracks.
 
-- **Founded** c. 1700 AR, out of fear of open ground. Seven duchies with nothing but farmland between themselves and the steppe, unifying on terms that handed none of them the capital. Voskgrad was chosen because it belonged to nobody. The Provincial Council is the old ducal court, kept on as a place to complain.
-- **Capital** Voskgrad, chosen as capital precisely because it belonged to none of the old duchies
-- **Geography** River plains between the mountains and the steppe. Good farmland, and not one ridge worth holding. That is why the duchies unified
-- **Government** The Voskreld Crown, advised by a Provincial Council of the old duchies
-- **Races** [[Human|Humans]] (from several once-rival provincial peoples), [[Dwarf|Dwarves]], [[Halfling|Halflings]], [[Goblin|Goblins]], [[Half-Elf|Half-Elves]]
-- **Naming** Slavic. Miroslav Petrek, Danika Vetrova
+When the grain barges run full, that design looks unshakable. This year a poor
+harvest in one eastern province has forced Voskgrad to redistribute grain
+quotas — and inside the Provincial Council, old ducal resentments have roared
+back using almost the exact insults from before 1700.
+
+## Internal fault lines
+
+- **Who feeds whom.** A lean harvest in one province has reopened the oldest
+  wound in the Union: wealthy western grain duchies resent shipping subsidized
+  wheat east under Crown quotas, while poorer eastern provinces accuse Voskgrad
+  of treating them as a buffer zone against raids and draining their sons into
+  the Legion.
+- **Voskgrad clerks against provincial pride.** Crown officials enforce
+  standardized measures, [[Abadar]]'s civic law, and the Register's strict
+  licensing of magic — even quietly buying covert reports from the
+  [[Undertide Reaches]] to double-check their own dukes' tax rolls. Rural
+  [[Erastil]] parishes resent schoolmasters who punish children for speaking
+  old provincial dialects.
+- **Cannon foundries and drained fens.** Voskreld's royal foundries and canal
+  engineers are modernizing the realm fast, yet draining the eastern fenlands
+  is provoking [[Sarrowmere]]'s cantons and forcing border engineers to post
+  guards on every sluice gate.
+
+- **Founded** c. 1700 AR, when seven exposed lowland duchies united for mutual
+  defence on terms that denied any single duchy the capital — building
+  Voskgrad on neutral ground instead.
+- **Capital** Voskgrad, a planned administrative river-city chosen specifically
+  because it belonged to none of the seven founding duchies
+- **Geography** Broad, fertile river plains stretching between the mountains
+  and the steppe, crossed by Crown roads and grain canals with almost no
+  natural defensive ridges
+- **Government** The Voskreld Crown, advised by a Provincial Council
+  representing the seven historic duchies
+- **Races** [[Human|Humans]] (drawn from several once-rival provincial
+  peoples), [[Dwarf|Dwarves]], [[Halfling|Halflings]], [[Goblin|Goblins]],
+  [[Half-Elf|Half-Elves]]
+- **Naming** Slavic — Miroslav Petrek, Danika Vetrova
 - **Faith** Patron [[Abadar]] as god of roads, law and the standardized measure, chosen at unification because he belonged to none of the old duchies. [[Erastil]] is still the provinces' real faith. [[Gorum]] is the Legion's
-- **Economic Specialties** Standardized coinage and measures, armaments manufacturing, grain surplus redistribution, road and canal infrastructure, and the Register — the national [[Magic|practitioners' guild]], which standardised what a working is worth the same way it standardised the ell
-- **Military** The Unified Legion, an integrated multiethnic conscript army; provincial militia reserves, engineer corps, royal cannon foundries — the largest gunpowder [[Technology|industry]] anywhere, and the one nobody argues is stolen
-- **History** Stood with Reichsmund from the first month of the [[The Two-Crown War|Two-Crown War]]. A hostile Vaelic on an undefendable border is not something Voskreld survives. The Unified Legion took its present integrated form during those eleven years, built out of provincial levies that could not be trusted to fight beside one another. It was kept that way afterwards for the same reason.
-- **Reputation** Disciplined, ambitious, and one bad harvest away from remembering old grievances
-- **Tension** A poor harvest in one province has revived the old argument about which duchy feeds which, in almost the original wording
+- **Economic Specialties** Standardized coinage and measures, cannon and
+  armaments manufacturing, grain redistribution, road and canal works, and the
+  Register — the national [[Magic|practitioners' guild]]
+- **Military** The Unified Legion (an integrated conscript army), provincial
+  reserves, sappers, and royal cannon foundries operating Saeroth's largest
+  gunpowder [[Technology|industry]]
+- **History** Voskreld backed Reichsmund from the opening month of the
+  [[The Two-Crown War|Two-Crown War]], knowing its flat western border could
+  never survive a hostile Vaelic. The Unified Legion adopted its mixed-province
+  regiments during those eleven years after separate ducal levies refused to
+  hold the line beside each other, and the Crown kept the structure afterward.
+- **Reputation** Disciplined, industrious, and one bad harvest away from old
+  provincial grudges
+- **Tension** A failed provincial harvest has revived bitter Council arguments
+  over grain quotas and which old duchies carry the Union's weight.
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Thesal Theocracy]] — **Allied**: Voskreld lays the road and Thesal staffs the hospice at the end of it. …
     - [[Vaelic Principality]] — **Allied**: The two heaviest land powers of the western centre, and neither wants to find out which is heavier. …

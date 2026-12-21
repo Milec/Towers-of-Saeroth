@@ -28,15 +28,25 @@ import sys
 # Set against the target register rather than the vault's own past output, so
 # the flags mean "too long/ornamented even for the terser voice".
 BANDS = {
-    'em_dash':   (0.0, 8.0,  'em dashes / 1k words'),
-    'colon':     (0.0, 6.0,  'colon-then-explanation / 1k words'),
-    'short':     (20.0, 100.0, '% sentences under 8 words'),
-    'median':    (0.0, 18.0, 'median sentence length'),
-    'superlative': (0.0, 8.0, 'superlatives / 1k words'),
-    'clipped':   (0.0, 12.0, '% clipped verbless sentences'),
-    'hdr':       (0.0, 40.0, '% headers naming no subject'),
-    'simile':    (0.0, 3.0,  'simile markers ("like a/an/the", "as if/though") / 1k words'),
+    'em_dash':      (0.0, 8.0,   'em dashes / 1k words'),
+    'colon':        (0.0, 6.0,   'colon-then-explanation / 1k words'),
+    'short':        (5.0, 35.0,  '% sentences under 8 words'),
+    'median':       (0.0, 20.0,  'median sentence length'),
+    'superlative':  (0.0, 8.0,   'superlatives / 1k words'),
+    'clipped':      (0.0, 10.0,  '% clipped verbless sentences'),
+    'hdr':          (0.0, 40.0,  '% headers naming no subject'),
+    'simile':       (0.0, 3.0,   'simile markers ("like a/an/the", "as if/though") / 1k words'),
+    'neg_contrast': (0.0, 4.0,   'negative-contrast ("not X, Y" / "rather than") / 1k words'),
 }
+
+# Negative-contrast / antithesis tics ("It is not X. It is Y.", "not because
+# ... but because", "not a X, a Y", heavy "rather than"). One is fine; four+
+# per 1k words creates the smug-aphorist cadence.
+NEG_CONTRAST = re.compile(
+    r'\b(?:it is not|that is not|they are not|this is not|was not a|is not a|'
+    r'did not start with|not because|rather than)\b',
+    re.I,
+)
 
 # A cheap, reliable tell for reached-for figurative comparison. It cannot
 # catch a bare metaphor with no marker ("fear moved through the hall"), but
@@ -177,6 +187,7 @@ def measure(text):
         'hinge_runs': longest_hinge_run(sents),
         'superlative': per1k(len(SUPERLATIVE.findall(body))),
         'simile': per1k(len(SIMILE.findall(body))),
+        'neg_contrast': per1k(len(NEG_CONTRAST.findall(body))),
         'stacked': sum(1 for s in sents if len(SUPERLATIVE.findall(s)) > 1),
         'clipped': 100.0 * sum(1 for s in sents if clipped(s)) / max(len(sents), 1),
         'mirrors': mirrored_pairs(sents),

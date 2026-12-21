@@ -6,140 +6,113 @@ signatories: Most of the western continent, plus the island powers; acceded to b
 known: Public in every particular. The text is posted in every signatory capital, and children learn the four clauses by rote
 ---
 
-The treaty that ended the [[The Two-Crown War|Two-Crown War]], named for the mountain pass whose
-closing started it. Sixty years old, never once broken by a signatory, and the
-reason a traveller can cross the western continent this season without seeing a
-soldier who is not bored.
+Signed at Concord in 2316 AR to end the [[The Two-Crown War|Two-Crown War]],
+the Pilgrim's Peace takes its name from the snowbound mountain pass whose
+closing triggered eleven years of bloodshed. For sixty years no signatory has
+declared war on another, letting merchant caravans cross the western heartlands
+with nothing more than watchmen against ordinary bandits.
 
-It is also not a peace treaty in the ordinary sense. It settled almost nothing
-about who had been right. It was written by people who had watched a
-succession quarrel eat a continent and who had concluded — correctly — that
-the quarrel was never the dangerous part.
+The treaty never tried to settle who had been right in 2305. Its authors knew
+crowns would always quarrel; they built a mechanism to make fighting a major
+war financially impossible.
 
 ## The four clauses
 
-Short enough to be recited, which was deliberate.
+Posted publicly in every signatory capital and taught to schoolchildren by
+rote:
 
-1. **No war may be begun over a succession, an election or an anointing.** A
-   disputed crown goes to arbitration at Concord. The ruling is not binding on
-   anybody.
-2. **No signatory will lend to, insure, charter for, victual or carry a war of
-   aggression between signatories.** This is the clause with teeth, and it is
-   the only one that has ever had to be used.
-3. **Border and claim disputes go before the Concord Table.** Its findings are
-   likewise not binding. Refusing to appear is what triggers clause 2 against
-   you, and that is the entire mechanism.
-4. **The roads of pilgrimage stay open, and unfortified, in every season.**
-   Written for the Pilgrim's Stair specifically. It is why the
-   [[Vaelic Principality]] pays to keep that pass cleared to this day, and why
-   the crossroads of [[Thesal Theocracy]] have no fortifications on them.
+1. **No war may be opened over a succession, an election, or an anointing.**
+   Disputed crowns go to Concord for arbitration, though rulings carry no
+   binding force.
+2. **No signatory may lend to, insure, charter for, supply, or transport a war
+   of aggression between signatories.** This is the enforcement lever that has
+   held the peace for sixty years.
+3. **Border and territorial claims go before the Concord Table.** Its findings
+   are likewise non-binding; refusing to appear is what triggers Clause 2
+   against the absent state.
+4. **The pilgrimage roads remain open and unfortified in every season.**
+   Drafted specifically for the Pilgrim's Stair, this clause obliges
+   [[Vaelic Principality]] to keep the pass cleared and keeps
+   [[Thesal Theocracy]]'s crossroads free of fortresses.
 
-## The clause with teeth
+## Why Clause 2 works
 
-Nobody became better. What changed is who put their name to clause 2.
+A continental war requires far more than royal tax coffers — it runs on
+[[Thurion Merchant Alliance]] credit, [[Kelvary March]] regiments,
+[[Tal Ulad]] warhorses, [[Silicar]] powder, [[Melisor Magocracy]] artillery,
+[[Aquoniti]] transport hulls, and imported grain. Every one of those suppliers
+suffered badly in the Two-Crown War: Thurion nearly collapsed from bad debt,
+Kelvary buried two neighbouring companies at Ambry Ford, and the Hungry Year
+starved neutral farms.
 
-A war between great powers is not fought out of a treasury. It is fought on
-[[Thurion Merchant Alliance]] credit, with [[Kelvary March]] regiments,
-[[Tal Ulad]] remounts, [[Silicar]] powder and [[Melisor Magocracy]] artillery,
-carried in [[Aquoniti]] bottoms and fed on somebody else's grain. Every one of
-those parties came out of the Two-Crown War having lost catastrophically by
-supplying it — Thurion nearly failed as a nation, Kelvary buried two companies
-of its own neighbours at Ambry Ford, and the Hungry Year killed farmers in
-countries that never raised a soldier.
-
-So the treaty does not ask crowns to stop wanting things. It asks the
-merchants, the bankers, the mercenaries, the mages and the shipmasters to
-refuse the work, and every one of them had already decided to.
-
-The result is that a modern aggressor faces something no aggressor faced
-seventy years ago: **a campaign it must pay for in coin, out of its own
-granaries, with its own people, and no second season.** Nobody on the board can
-afford that. Not one.
+Clause 2 simply bound those suppliers to refuse war work together. Any modern
+aggressor would have to fund a campaign out of its own coin, grain, and
+population with no second season of credit — a price no signatory crown can
+afford.
 
 ## The Concord Table
 
-The standing congress, meeting every third spring at Concord, where the world's
-border quarrels are aired in front of everyone. [[Thesal Theocracy]] provides
-the room, the record and no opinion whatsoever.
+Every third spring, envoys gather at Concord to air territorial grievances
+while [[Thesal Theocracy]] hosts the chamber, records the minutes, and casts
+no vote.
 
-It has heard the same handful of disputes for decades and settled almost none
-of them. That is not the failure it looks like. The Table's function is not
-resolution — it is *attendance*: while you are arguing at Concord you are not
-refusing to argue, and while you are not refusing, your credit is good. A
-quarrel parked at the Table for thirty years is a quarrel that has not killed
-anybody for thirty years.
+The Table has heard the same stubborn disputes for decades without settling
+most of them: [[Kesmarch Frontier]]'s unsurveyed homestead deeds, the
+nine-century mountain claim between [[Stoneborn Holds]] and
+[[Undertide Reaches]], [[Nordheim]] logging camps in elven pine, and now
+[[Silicar]]'s canal across [[Tal Ulad]]'s spring route. Yet simply showing up
+to argue keeps Clause 2 at bay and keeps credit flowing — turning lethal border
+feuds into decades of loud, bloodless paperwork.
 
-Perennial items include the Kesmarch homestead charters, the Stoneborn and
-Undertide claims on the same mountain from above and below, the logging in the
-northern pine, and — new this cycle — Silicar's canal across the Ulad spring
-route.
+## Where the Peace does not reach
 
-## The gaps
+- **Raids and skirmishes.** Because the treaty defines war as a declared
+  campaign between signatories, burned frontier homesteads, lifted herds, and
+  border-patrol firefights happen most seasons while both capitals log them as
+  local policing.
+- **Non-signatories.** The [[Lazarian Lichdom]] was never invited, and the
+  [[Khazan Khaganate]] refused to sign terms it would not keep. Consequently,
+  [[The Delta War]] and the endless skirmishes along [[The Long Frontier]] sit
+  completely outside the Peace.
+- **Domestic policy and foreign writs.** [[Dalstan]] uses this gap carefully:
+  its internal purges are domestic affairs, and its cross-border inquisitorial
+  writs are framed as ecclesiastical licensing for local courts to accept or
+  reject.
+- **Unmapped threats.** The entire treaty assumes borders are fixed and known.
 
-The gaps are as important as the clauses, and every one of them is somebody's
-current problem.
+## How [[The Towers]] break the machine
 
-- **Raiding, skirmish and patrol.** The Peace forbids *war*, which it defines
-  as a declared campaign between signatory states. A burned homestead, a
-  driven-off herd, a marshal's patrol shot at across a line nobody surveyed:
-  none of that is a war, all of it happens most years, and everyone involved
-  is careful to keep it that way.
-- **Non-signatories.** The [[Lazarian Lichdom]] was never invited and is bound
-  by nothing. The [[Khazan Khaganate]] declined outright, on the grounds that
-  the Khagan does not sign what he does not intend to keep — which the
-  signatories found insulting at the time and have come to regard as the most
-  honest answer anyone gave. The Khazan–[[Xian Ti]] frontier has therefore run
-  its own way for six hundred years, unaffected.
-- **What one nation does inside its own borders.** [[Dalstan]] read this
-  carefully and has been living in it ever since. Everything the Cathedral
-  Court does to its own is outside the treaty; everything it does abroad is
-  licensed, chartered, or a matter for the courts of the country it happens
-  in. Nobody has yet worked out how to bring an inquisition before the Table.
-- **Anything that is not a border.** Which is the whole of the current crisis.
+Every lever in the Pilgrim's Peace relies on surveyed claims and financial
+leverage — and [[The Towers]] bypass both:
 
-## The towers break it
+- **No procedure at the Table.** Two sittings since 2375 AR have adjourned
+  without a ruling because delegates cannot even agree whether a tower counts
+  as territory, salvage, or a hazard.
+- **Clause 2 misses expeditions.** [[Thurion Merchant Alliance]] syndicates are
+  underwriting armed chartered companies heading into towers across disputed
+  ground, pouring credit into competitive armed ventures without technically
+  violating the ban on wars of aggression.
+- **Wealth beyond ledgers.** Because almost every court believes the rumour
+  that conquering a tower grants riches beyond any treasury, a victorious
+  master would no longer care whether Thurion's banks cut off their credit.
+- **Instant flashpoints.** A border dispute safely parked at the Concord Table
+  for thirty years turns overnight into an armed race the morning a tower
+  appears inside it.
 
-The Peace assumes the map is finished. Every mechanism in it — arbitration,
-attendance, the credit clause — operates on claims to ground that existed when
-the ground was surveyed and by parties who signed.
-
-[[The Towers]] are none of that.
-
-- **A tower is not a border dispute**, so the Table has no procedure for one,
-  and the two sittings since the towers began have adjourned without a finding
-  because the delegates could not agree what kind of thing they were arguing
-  about.
-- **Clause 2 does not bite on an expedition.** Thurion underwriting a chartered
-  company walking into a door is not financing a war of aggression by any
-  reading, and Thurion is underwriting a great many of them. For the first time
-  in sixty years the Alliance's credit is flowing toward armed men with a
-  competitive objective, and the clause that stopped the last war does not
-  apply.
-- **A conquered tower answers to nothing.** If the rumour is true — and it is
-  believed almost universally — whoever comes out the master of a tower is
-  rich beyond any crown's reckoning and beholden to no ledger. The Peace's
-  entire power is that it can make a war unaffordable. It has no answer at all
-  to a party that stops needing to be able to afford things.
-- **Towers appear on ground nobody agreed to.** A border argument that has sat
-  safely at the Table for thirty years converts, the morning a tower turns up
-  in it, into a race with a prize at the end.
-
-Nobody has said any of this at a Table sitting. Several delegations have said
-it privately, and the [[Thurion Merchant Alliance]]'s own insurers have begun
-writing memoranda that use the word *war* about the fourth or fifth year of
-this, which no Thurion document has done in sixty years.
+Nobody has voiced those fears on the floor of the Concord Table yet, though
+Thurion marine insurers have begun circulating private memoranda that use the
+word *war* for the first time in sixty years.
 
 ## At the table
 
-- **This is why the world is peaceful and why that peace is brittle.** Players
-  should be able to travel, trade and adventure across a continent that is
-  genuinely not at war — and should be able to feel exactly which threads are
-  load-bearing.
-- **The Peace is an economic instrument, so it can be attacked economically.**
-  Anyone who wanted a war would not need to raise an army. They would need
-  Thurion's credit committee, or a Muster Court vote at Almenara, or a
-  reason for one great house to stop appearing at Concord.
-- **Nobody in the world is nostalgic for the war.** A villain arguing that the
-  Peace has made everyone soft is arguing an unpopular position badly, and
-  should be played as such. The real threat to it is not a warmonger. It is a
-  door in a field that the treaty has no word for.
+- **Show both the peace and its hairline cracks.** Let players travel safely
+  through the heartlands while feeling which treaties, loans, and passes are
+  carrying all the weight.
+- **Treat the Peace as an economic target.** Anyone plotting a war does not
+  start by mobilizing an army; they try to crack Thurion's underwriting
+  committee, swing a Muster Court vote in Almenara, or provoke a rival into
+  boycotting Concord.
+- **Nobody misses 2305.** Warmongers who claim peace made the continent soft
+  sound foolish to people whose grandparents survived the Hungry Year. The real
+  danger is a sudden doorway in a contested field that the treaty has no rule
+  to contain.

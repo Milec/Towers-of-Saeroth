@@ -7,23 +7,62 @@ founded: c. 180 AR in the forests; the Confederacy as a name, c. 1900
 view: nation
 ---
 
-Each tribe maintains its own unique traditions, some older than most
-nations, and gathers in council only during times of crisis. Patience is a
-virtue measured in centuries here — a Confederacy elder will happily let a
-dispute season for a decade before ruling on it.
+The Elven Confederacy is less a single state than an agreement among scattered
+forest tribes to speak with one voice when outsiders press too hard. Each tribe
+keeps its own dialect, canopy trails, and memory stretching back to the
+Resettlement. Elders measure time in tree-rings and human dynasties, willingly
+letting a boundary quarrel cool for a decade before calling a full gathering
+at Sylanthir.
 
-- **Founded** c. 180 AR, and not founded. The Confederacy is what the tribes began calling themselves when settled nations needed a single name to address, and several chiefs still regard the word as a courtesy extended to outsiders rather than a description of anything.
-- **Capital** None by design; the tribal council convenes at Sylanthir, a grove-city that stands mostly empty between gatherings
-- **Geography** Ancient forest belts spanning several climates — temperate heartwood, northern pine, desert oasis-groves, and drowned coastal woods
-- **Government** Council of tribal chiefs
-- **Races** [[Woodland Elf|Forest Elves]], [[Arctic Elf|Winter Elves]], [[Desert Elf|Desert Elves]], [[Aquatic Elf|Sea Elves]], other elven ancestries
-- **Naming** Elvish: long vowels, soft endings, no hurry. Sylandriel, Thaeloth Anuvar
+That long patience is now fracturing from within. While heartwood chiefs wait
+for human kingdoms to burn themselves out, border tribes along the northern
+pine and southern groves are watching [[Nordheim]] axes and [[Dalstan]]
+torches eat into sacred ground right now.
+
+## Internal fault lines
+
+- **Border tribes against heartwood elders.** Southern forest clans whose
+  grove-shrines have been torched by [[Dalstan]] inquisitors — and northern
+  winter tribes watching [[Nordheim]] logging camps push deeper past the 1276
+  boundary stones — are furious that deep-forest chiefs still argue over
+  whether to convene a war council at Sylanthir.
+- **Younger rangers acting without sanction.** Tired of waiting decades for
+  tribal consensus, bands of younger scouts and druids have begun ambushing
+  Dalstani patrols and burning Nordheim timber sleds on their own authority,
+  threatening to drag the entire Confederacy into a two-front war before the
+  chiefs ever vote.
+- **Named gods versus the [[Green Faith]].** Traditionalist tribes who follow
+  the nameless [[Green Faith]] bear the brunt of Dalstan's heresy raids and
+  quietly resent wealthier trading clans who honour [[Findeladlara]] and
+  [[Yuelral]] and sell silk and wine to [[Quivar]] and [[Melisor Magocracy]].
+
+- **Founded** c. 180 AR, when the elven tribes first entered the great forest
+  belts. The name "Confederacy" appeared around 1900 AR mainly so human
+  ambassadors had something to write on treaties; several chiefs still treat it
+  as a diplomatic convenience.
+- **Capital** None permanently; tribal chiefs gather at Sylanthir, a quiet
+  grove-city of living boughs that stands nearly empty between councils
+- **Geography** Broad ancient forest belts spanning temperate heartwood,
+  northern pine, oasis-groves, and drowned coastal woods
+- **Government** Council of tribal chiefs, convened only by agreement
+- **Races** [[Woodland Elf|Forest Elves]], [[Arctic Elf|Winter Elves]],
+  [[Desert Elf|Desert Elves]], [[Aquatic Elf|Sea Elves]], and other elven
+  lineages
+- **Naming** Flowing Elvish with long vowels and soft endings — Sylandriel,
+  Thaeloth Anuvar
 - **Faith** Patron [[Ketephys]], the elven hunter, honored by every tribe regardless of what else they disagree on. [[Yuelral]] holds the magical traditions and [[Findeladlara]] the artistic ones; several forest tribes keep the [[Green Faith]] instead of any named god
-- **Economic Specialties** Rare timber, herbs, wines, silk, magical plants
-- **Military** Elite archers, druids, rangers, beast riders
-- **History** Refused both crowns in the [[The Two-Crown War|Two-Crown War]] and was burned anyway: Dalstani inquisitorial companies fired grove-shrines on the southern edge, well beyond any front, in a war the tribes had declined to join. The burnings did not stop when the war did. It is the one grievance the Council has never adjourned.
-- **Reputation** Ancient, graceful, patient
-- **Tension** The tribes cannot agree whether encroachment on the old forests warrants a council at all, and the delay is itself becoming the answer
+- **Economic Specialties** Rare timber, medicinal herbs, forest wines, silk,
+  arcane botanicals
+- **Military** Longbow skirmishers, druids, canopy rangers, beast riders
+- **History** The tribes stayed neutral during the
+  [[The Two-Crown War|Two-Crown War]], yet [[Dalstan]] inquisitorial companies
+  crossed the southern edge anyway to burn unmanned grove-shrines. Those
+  burnings continued long after the Peace was signed, leaving the one wound the
+  tribal council has never laid aside.
+- **Reputation** Ancient, graceful, and maddeningly slow to act
+- **Tension** The tribes cannot agree whether border encroachment warrants a
+  full council at Sylanthir, while impatient frontier rangers have begun
+  fighting back on their own.
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Corvane Republic]] — **Friendly**: The only neighbour that ever wrote it down: the Republic's charter recognises tribal timber title, which cost Corvane its cheapest lumber and bought it the one border in the north it has never had to garrison
     - [[Thesal Theocracy]] — **Friendly**: Sarenrae's hospices treat the tribes at the forest edge and ask nothing for it, which the Council of chiefs watched for two centuries before deciding to take at face value

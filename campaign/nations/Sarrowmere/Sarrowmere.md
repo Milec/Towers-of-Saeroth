@@ -7,28 +7,65 @@ founded: c. 1240 AR
 view: nation
 ---
 
-Sarrowmere is a country of standing water and very good doctors. Its cantons
-grew up around the fen-physicians who learned which of the mere's plants heal
-and which kill. Being one guild, they learned both at once. Sarrowmere sells
-the finest medicines in the world and has never once convinced anybody that
-it does not also sell the other thing. The cantons find the suspicion useful.
-They resent it at the same time, and see no contradiction in that.
+Sarrowmere is a low expanse of reed channels, drowned alder woods, and stilt
+villages built around eleven rival physicians' guilds. Generations of fen
+herbalists learned which marsh moulds save a fevered soldier and which root
+extracts stop a heart cleanly, and they never bothered splitting those two
+crafts into separate trades. Foreign kings buy Sarrowmere antitoxins by the
+crate while eyeing their wine cups whenever a fen envoy visits.
 
-- **Founded** c. 1240 AR, by eleven cantons that have never agreed on anything except that no one of them should speak for the others. The Confederation is the minimum arrangement required to sell physic abroad, and it has never been asked to do more.
-- **Capital** Ilmen Wharf, a town built entirely on pilings, where the guildhalls float and are moored rather than founded
-- **Geography** A vast freshwater fen of channels, reed islands and drowned forest; nothing is more than a mile from navigable water and nothing at all is more than ten feet above it
-- **Government** A confederation of eleven cantons, each governed by its physicians' guild, meeting four times a year and agreeing on very little
-- **Races** [[Human|Humans]], [[Grippli|Grippli]], [[Lizardfolk]], [[Halfling|Halflings]], [[Leshy|Leshys]], [[Ratfolk]]
-- **Naming** English fenland, damp and old. Wren Ilmen, Cobb Marrish
+Because the eleven cantons originally federated only to protect their export
+seals, nobody in Ilmen Wharf holds the legal authority to police a rogue
+canton — a weakness that has just turned dangerous.
+
+## Internal fault lines
+
+- **The "sleeping draught" canton.** One canton has begun exporting an
+  unlabelled compound it insists is a painless sleeping draught, even as
+  foreign buyers use it for political assassinations. The other ten cantons
+  fear an embargo from [[Thesal Theocracy]] and [[Kelvary March]], yet their
+  own 1240 charter gives them zero mechanism to sanction a member guild.
+- **Voskreld's drainage canals.** Along the eastern rim, [[Voskreld Union]]
+  engineers are steadily draining fenland into dry farmland. Eastern cantons
+  losing their rare marsh-mould beds want to sabotage the sluices; western
+  cantons safe in deep water refuse to risk a war with Voskreld.
+- **Healers versus Lazarian buyers.** Devout [[Milani]] and [[Pharasma]]
+  physicians who run Sarrowmere's charity wards are appalled by the covert
+  barges that still trade rare reagents with the [[Lazarian Lichdom]] under
+  canton guild seals.
+
+- **Founded** c. 1240 AR, when eleven fen cantons agreed that none of them
+  would ever speak for the others — creating the bare minimum confederation
+  needed to certify and export medicine abroad.
+- **Capital** Ilmen Wharf, a sprawling timber-piling town where guildhalls sit
+  on moored barges and punt-ferries replace streets
+- **Geography** A vast freshwater fen of reed islands, peat channels, and
+  drowned forest, with every hamlet within a mile of navigable water
+- **Government** Confederation of eleven cantons, each run by its local
+  physicians' guild, meeting quarterly to argue over trade seals
+- **Races** [[Human|Humans]], [[Grippli|Grippli]], [[Lizardfolk]],
+  [[Halfling|Halflings]], [[Leshy|Leshys]], [[Ratfolk]]
+- **Naming** Damp, old-fashioned English fenland names — Wren Ilmen, Cobb
+  Marrish
 - **Faith** [[Pharasma]] above all. The goddess of birth and death is a fitting patron for a nation that presides over both professionally. [[Milani]] is kept by the canton physicians who treat whoever arrives, whatever they have done
-- **Economic Specialties** Medicines, antitoxins, surgical work, rare fen reagents, leeches and cultured moulds, punts and shallow-draft boats
-- **Military** Almost none in the open field; the fen is the defence, and canton levies who know the channels have drowned two invasions without a pitched battle
-- **History** Invaded twice and drowned two invasions, neither time with a pitched battle. The second was an Ostravin column in the [[The Two-Crown War|Two-Crown War]], trying to turn the Reichsmund flank through the fen; the fen took it in nine days. Sarrowmere sold to both sides throughout and treated the survivors of both, which is the fen cantons' entire foreign policy stated once.
-- **Reputation** Skilled, indispensable, and never entirely trusted at dinner
-- **Tension** A canton has begun selling a compound it will only describe as a "sleeping draught", and the other ten have discovered they have no mechanism to make it stop
+- **Economic Specialties** Medicines, antitoxins, field surgery, fen reagents,
+  leeches, cultured moulds, shallow-draft punts
+- **Military** Almost no field army; local canton levies know every hidden
+  channel and have drowned two invading columns without ever forming a battle
+  line
+- **History** Twice invaded, Sarrowmere swallowed both armies in the marshes —
+  most recently an Ostravin column during the [[The Two-Crown War|Two-Crown War]]
+  that tried to flank Reichsmund through the fens and vanished inside nine
+  days. Throughout the war, Sarrowmere sold field medicine to both sides and
+  treated every wounded survivor who made it to a wharf.
+- **Reputation** Brilliant healers whom nobody fully trusts near a spice rack
+- **Tension** One canton is exporting a lethal "sleeping draught" under
+  confederation seals, and the other ten cantons have no legal power to stop
+  it.
 
-*Full of hooks: a cure only Sarrowmere can make, a poison only Sarrowmere
-could have made, and a confederation with no way to police its own members.*
+*A reliable source of hooks: a rare cure only one fen guild brews, a poison
+traced back to Ilmen Wharf, and a confederation powerless to discipline its
+own members.*
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Thesal Theocracy]] — **Friendly**: The two nations that everyone sends their dying to. …
     - [[Kelvary March]] — **Trade**: Field surgeons, antitoxins and the cultured moulds that stop a camp wound going bad. …

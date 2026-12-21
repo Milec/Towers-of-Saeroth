@@ -7,23 +7,65 @@ founded: c. 310 AR by the surface reckoning; the Holds say they were never close
 view: nation
 ---
 
-Honor, family, and craftsmanship define every hold. A Stoneborn dwarf's
-word and their handiwork are held to the same standard — both are expected
-to outlast the person who made them. Nothing built here is meant to be the
-last of its kind; it's meant to be inherited.
+Every Stoneborn hold measures pride in permanence: a sworn oath, a vault
+arch, and a hammer-forged blade are all expected to outlive the dwarf who made
+them. Highforge's great furnace has burned without interruption for nine
+centuries, and surface realms rely on Stoneborn steel, gem-settings, and
+fortress engineering even when they bristle at dwarven stubbornness.
 
-- **Founded** c. 310 AR by everyone else's reckoning. Not founded; excavated. The Assembly of High Thanes is a standing arrangement between holds that were old before the first surface kingdom was chartered, and its capital has never been anything other than whichever hold is deepest.
-- **Capital** Highforge, the oldest and deepest hold, whose great furnace has not been allowed to go out in nine centuries
-- **Geography** A northern mountain range, with most of the nation's living space cut downward into it rather than built on top
+Behind the granite gates, the Assembly of High Thanes is uneasy. A minor hold
+on the deep frontier has gone completely silent — and in the same year that
+strange towers began appearing on the surface, older thanes are arguing behind
+locked doors over whether the trouble came from [[Undertide Reaches]] raiders
+or something far older rising from the lowest seams.
+
+## Internal fault lines
+
+- **The silent deep hold.** Messengers sent to a minor frontier hold have
+  stopped returning. Younger captains want to march a relief column down the
+  shaft immediately; conservative High Thanes, haunted by the memory of
+  [[The Shut Gate]] and wary of walking blindly into whatever sealed
+  [[The Sealed Ascent]], favour walling off the lower gallery until scouts
+  report back.
+- **Old craft against standardized export.** Selling steel into
+  [[Voskreld Union]] foundries and [[Silicar]] gearworks keeps the mountain
+  holds flush with grain and timber, yet traditionalist master-smiths resent
+  casting ingots to foreign standardized weights and watching Silicar's
+  clockmakers earn more from dwarven iron than the holds do.
+- **The shadow of [[The Shut Gate]].** Though [[Nordheim]] is now a valued
+  ally, younger dwarfs and human merchants living in the outer trade wards
+  still argue over the ancient vote that locked Highforge's gates against its
+  own surface tenants in 1124 AR — a precedent that still shapes how the Holds
+  treat outsiders in a crisis.
+
+- **Founded** c. 310 AR by surface chronicles, though Stoneborn records insist
+  the holds were never truly sealed during the Silent Years. The Assembly of
+  High Thanes unites mountain holds older than any surface crown.
+- **Capital** Highforge, the deepest and oldest hold, anchored around a great
+  furnace kept alight for nine centuries
+- **Geography** A towering northern mountain range whose main cities, vaults,
+  and galleries descend deep beneath the peaks
 - **Government** Assembly of High Thanes
-- **Races** [[Dwarf|Dwarves]], small [[Human|human]] merchant communities
-- **Naming** Compounds that describe a trade or a deed. Durgan Ironmark, Halla Stonewright
+- **Races** [[Dwarf|Dwarves]], alongside small, tightly regulated
+  [[Human|human]] merchant quarters near the outer gates
+- **Naming** Trade- or deed-rooted compounds — Durgan Ironmark, Halla
+  Stonewright
 - **Faith** Patron [[Torag]], honored in every forge-hall as the maker who never stops working. [[Magrim]] receives the dead and the oaths that outlive them; the human merchant quarters keep [[Abadar]] instead, which the thanes tolerate as a trade concession
-- **Economic Specialties** Steel, gold, gems, engineering, masterwork weapons
-- **Military** Heavy infantry, shield walls, tunnel fighters, engineers
-- **History** Worked the northern valleys through surface tenants for centuries, and in the winter of c. 1124 declined to open Highforge to them — properly debated, properly voted, properly written down, and the reason [[Nordheim]] exists at all. See [[The Shut Gate]]. Stood with Reichsmund and fought the only unambiguous siege of the [[The Two-Crown War|Two-Crown War]], at a hold that did not fall and has the ram still leaning against the gate as a matter of policy. Its quarrel with the [[Undertide Reaches]] over the same mountain is nine centuries old and has been before the Concord Table eighteen times.
-- **Reputation** Unbreakable and dependable
-- **Tension** A minor hold on the deep frontier has stopped answering the Assembly's messengers, and nobody wants to be the thane who says why out loud
+- **Economic Specialties** High-grade steel, gold, cut gems, fortress
+  engineering, masterwork arms and enchantment settings
+- **Military** Heavy infantry, tunnel shield-walls, sapper engineers, crossbow
+  garrisons
+- **History** In the harsh winter of c. 1124 AR, the Assembly formally voted to
+  keep Highforge's gates shut against its northern surface tenants, driving the
+  survivors north to found [[Nordheim]] (see [[The Shut Gate]]). During the
+  [[The Two-Crown War|Two-Crown War]], the Holds backed Reichsmund and broke an
+  enemy siege whose battering ram still leans outside the gate as a trophy.
+  Their subterranean border dispute with the [[Undertide Reaches]] has gone
+  before the Concord Table eighteen times over nine centuries.
+- **Reputation** Unyielding, methodical, and slow to forgive
+- **Tension** A minor deep-frontier hold has stopped answering Assembly
+  messengers, and the High Thanes are divided over whether to send a rescue
+  column or seal the lower shafts.
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Nordheim]] — **Allied**: An alliance built over a grave, and worth a great deal to both anyway: Nordheim's founders were the Holds' field-hands until a winter the gates stayed shut against them. …
     - [[Cindral Ashlands]] — **Friendly**: Two forge cultures that keep Torag in the same corner of the workshop, half a world apart. …

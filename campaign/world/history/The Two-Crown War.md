@@ -6,189 +6,151 @@ scale: The worst war in recorded history; every nation on the western continent 
 known: Ordinary history, and the defining event of the world's grandparents. Everyone knows the outline. Almost nobody agrees on the blame
 ---
 
-Eleven years, the whole western continent, and it started because a road was
-shut in the wrong month.
+The worst war in Saeroth's recorded history lasted eleven years, dragged in
+every power on the western continent, and began because an early blizzard
+closed a mountain pass in the wrong month.
 
-It is the war every living thing in Saeroth is still standing inside the shape
-of. The alliances, the trade routes, the reason [[Tessine]] exists in its
-present form, the reason no crown has raised an army against another in sixty
-years — all of it is the Two-Crown War, either as consequence or as
-overcorrection. Anyone over seventy remembers it. Everyone else was raised by
-someone who did.
+Sixty years later, the entire political map still bears its scars — the modern
+alliances, [[Tessine]]'s rise as an exile port, the [[Drake Rider Order]]'s
+charter, and [[The Pilgrim's Peace]] itself all grew directly out of what
+happened between 2305 and 2316 AR. Anyone past seventy lived through it;
+everyone younger grew up hearing their grandparents argue over who started it.
 
 ## The deadlocked Diet
 
-The High Prince of the [[Vaelic Principality]] died in autumn without an heir
-of his own body, which was ordinary — Vaelic's crown is elective and has never
-been anything else. The Diet of seven Elector Princes convened at Reichsmund to
-choose the next, which was also ordinary.
+In the autumn of 2305 AR, the High Prince of the [[Vaelic Principality]] died
+and the seven Elector Princes met at Reichsmund to choose a successor. One seat
+sat vacant on a forgotten two-hundred-year-old technicality, and the remaining
+six electors deadlocked three to three. Before a compromise could be brokered,
+an early blizzard sealed the **Pilgrim's Stair** — cutting off the only road a
+[[Thesal Theocracy|Thesal]] celebrant could take to crown a Vaelic prince.
 
-Then it deadlocked three against three, with the seventh seat vacant on a
-technicality nobody had thought to fix in two hundred years, and a hard early
-snow closed the **Pilgrim's Stair** — the single mountain pass between Vaelic
-and [[Thesal Theocracy]], and the only road a Thesal celebrant can travel to
-crown a Vaelic prince.
+Each faction made a move it insisted was lawful:
 
-Everything after that followed from two decisions that were each, on their own,
-perfectly defensible:
+- The Reichsmund bloc found a Thesal priest who happened to be wintering on
+  the Vaelic side of the pass and crowned **Gerhard Dravensk** of
+  [[House Dravensk]], though Concord never endorsed the ceremony.
+- The walkout bloc escorted **Aleksander Kesslin** of [[House Kesslin]] east to
+  Ostravin, where [[Dalstan]]'s Cathedral Court anointed him using the old
+  four-hundred-year-old Concord rite — historically authentic, yet holding no
+  legal standing in Vaelic.
 
-- The faction holding Reichsmund found a Thesal celebrant who had wintered on
-  the wrong side of the pass, and crowned **Gerhard Dravensk**, of
-  [[House Dravensk]], with him. No theocracy stood behind the rite. Thesal
-  never claimed the celebrant as its own.
-- The faction that had walked out took its candidate east to Ostravin, where
-  the Cathedral Court of [[Dalstan]] anointed **Aleksander Kesslin**, of
-  [[House Kesslin]], with the Concord's own four-hundred-year-old rite —
-  performed correctly, by a church with every historical claim to perform it
-  and no standing whatsoever to crown a Vaelic prince.
+Within six weeks, two crowned High Princes were raising levies. Vaelic's
+official regnal rolls still omit Aleksander's name.
 
-Two crowned High Princes, six weeks apart, each legitimate by an argument the
-other could not refute. Vaelic's official regnal list still skips the second
-name entirely.
+## How the continent chose sides
 
-## The sides
+Neighbouring powers jumped in along trade and border lines almost immediately:
 
-Because half the continent had decided which crown it preferred before either
-head was under one.
+- **[[Voskreld Union]], [[Corvane Republic]], [[Stoneborn Holds]], and
+  [[Silicar]]** backed Reichsmund — Voskreld because its flat border could not
+  survive a hostile Vaelic, the others to protect western trade.
+- **[[Dalstan]]** backed Ostravin primarily to establish a lasting precedent
+  that the Cathedral Court's rite could crown foreign monarchs, a claim it has
+  never retracted.
+- **[[Quivar]]** declared for Ostravin in Year 2, switched to Reichsmund in
+  Year 7, and has spent sixty years defending the pivot as clever diplomacy.
+- **[[Thesal Theocracy]]** refused to endorse either claimant and was denounced
+  by both courts in the same season — stubborn neutrality that eventually made
+  Concord the only neutral room where both sides would talk peace.
+- **[[Melisor Magocracy]]** sold arcane artillery and weather workings to both
+  camps through separately incorporated academies.
+- **[[Kelvary March]]** chartered standing regiments to both sides.
+- **[[Thurion Merchant Alliance]]** extended war credit to both crowns.
+- **[[Nordheim]]** stayed formally neutral and raided both warring coasts for
+  nine lucrative years.
+- **[[Tal Ulad]]** sold warhorses to any buyer arriving at the spring camps
+  with silver.
+- **[[Sarrowmere]]** drowned an Ostravin flanking column in its marshes in
+  nine days without fighting a pitched battle, while selling field medicine to
+  both sides.
+- **[[Undertide Reaches]]** sold intelligence on each camp to the other,
+  forging covert pipelines the Warden-Conclave still operates today.
+- **[[Aquoniti]]** ran profitable blockade charters for whichever port paid
+  highest.
+- **[[Elven Confederacy]]** stayed out of the war, yet Dalstani inquisitorial
+  companies crossed its southern edge to burn grove-shrines anyway — a bitter
+  grievance that never ended when the peace was signed.
+- **[[Lazarian Lichdom]]** declared for neither crown, waited four years until
+  Vaelic's southern garrisons were stripped bare, and seized a hundred miles of
+  frontier it still holds.
 
-- **[[Voskreld Union]]**, **[[Corvane Republic]]**, **[[Stoneborn Holds]]** and
-  **[[Silicar]]** stood with Reichsmund. Voskreld has no defensible border and
-  a hostile Vaelic on it was unsurvivable; the rest followed the trade.
-- **[[Dalstan]]** stood with Ostravin, and got what it actually wanted, which
-  was not a Vaelic prince but a precedent: that the Cathedral Court's rite is
-  the valid one. It has never given that claim up.
-- **[[Quivar]]** declared for Ostravin in the second year, for Reichsmund in
-  the seventh, and has spent sixty years explaining that this was statecraft.
-- **[[Thesal Theocracy]]** refused both. It would not disown the celebrant who
-  crowned Gerhard and would not call the Ostravin rite invalid, and was
-  denounced by both crowns in the same season for it — which is exactly why
-  both crowns could eventually sit in the same room at Concord.
-- **[[Melisor Magocracy]]** sold arcane artillery and weather to both sides
-  through separately incorporated academies, and has never once apologised.
-- **[[Kelvary March]]** chartered regiments to both sides, as it always had.
-- **[[Thurion Merchant Alliance]]** lent to both sides, which was its usual
-practice and had never yet cost it anything.
-- **[[Nordheim]]** joined nobody and raided both coasts for nine years.
-- **[[Tal Ulad]]** sold remounts to whoever came to the spring camps with
-  silver, and regards the whole question of who was right as a settled
-  people's disease.
-- **[[Sarrowmere]]** was invaded once, by an Ostravin column trying to turn the
-  Reichsmund flank through the fen. The fen took it. There was no battle.
-- **[[Undertide Reaches]]** sold each side everything it knew about the other,
-  which is the origin of nearly every covert arrangement the Warden-Conclave
-  still holds today.
-- **[[Aquoniti]]** blockaded whichever coast paid better, and grew very rich.
-- **[[Elven Confederacy]]** stayed out, and had grove-shrines on its southern
-  edge burned by Dalstani inquisitorial companies operating well beyond any
-  front. That grievance is younger than the war and has outlived it.
-- The **[[Lazarian Lichdom]]** declared for nobody, waited four years, and then
-  took a hundred miles of Vaelic's southern frontier while both crowns were
-  looking north.
+Only the eastern continent kept clear. [[Xian Ti]] dispatched military
+observers whose chronicles remain the best record of the conflict, and the
+[[Khazan Khaganate]] turned down gold from both sides.
 
-Only the eastern continent kept any real distance. [[Xian Ti]] sent observers
-and wrote them up. The [[Khazan Khaganate]] was offered money by both crowns
-and took neither.
+## The Drake Riders stand down
 
-## The Drake Riders stood down
+Sworn to the office of the High Prince instead of any bloodline, the
+[[Drake Rider Order]] judged that two rival claimants meant no lawful office
+existed. The Order grounded its drakes and refused to fly for either faction
+for nine straight years, even as the [[Lazarian Lichdom]] marched north onto
+Vaelic soil.
 
-The [[Drake Rider Order]] swears to the office of High Prince — not to a
-bloodline, and not to a man. With two crowned princes there was no office, and
-the Order, reading its own oath the only way that oath can be read, refused to
-fly for either.
+Vaelic has never fully forgiven that nine-year silence, yet no Diet has dared
+rewrite the oath to let the Order choose its own prince. The Order's modern
+charter — answering directly to the crown with an independent Marshal-Elector
+seat — was hammered out in bitter post-war debates that [[House Kesslin]] still
+reopens today.
 
-It held that position for nine years, while the Lichdom came north.
+## The Hungry Year (2309 AR)
 
-Vaelic has never entirely forgiven the Order and has never seriously proposed
-changing the oath, because the alternative is an Order that picks. Its whole
-present form — answering to the High Prince directly, outside the conventional
-chain of command, with a throne-eligible Grand Marshal's seat — was rewritten
-in the decade after the Peace by people arguing about those nine years.
-[[House Kesslin]] is still arguing about them.
+By Year 5, both sides were exhausted and turned to starving each other out.
+Raiding columns burned granaries, smashed mills, cut [[Silicar]]'s irrigation
+canals, and seized seed corn as contraband. Because the western continent
+depended on that shared grain belt (see [[Economy]]), the resulting winter
+famine killed more people in five months than nine years of battle — hitting
+neutral realms just as hard as the combatants.
 
-## The Hungry Year
+Memory of the Hungry Year shaped every practical clause of
+[[The Pilgrim's Peace]], focusing the treaty on credit, shipping, and food
+supply.
 
-The fifth year is why this is remembered as the worst war and not merely the
-biggest one.
+## Ambry Ford (2312 AR)
 
-Both crowns, stalemated, went for each other's harvests: granaries fired, mills
-broken, seed grain seized as contraband, canal works cut. It worked. It worked
-on both sides at once, on a continent that fed itself, and the winter that
-followed killed more people in five months than nine years of fighting had
-managed — most of them in nations that never raised a soldier.
+In the eighth year, two properly chartered [[Kelvary March]] companies met
+across Ambry Ford, recognized friends and neighbours from the same home valleys
+under the opposite banner, and fought for eleven hours anyway. Between them
+they lost more soldiers than Kelvary had buried in the previous century.
+Almenara held both funerals in the same season and has refused to charter
+opposite sides of a declared war ever since.
 
-Why it reached that far is in [[Economy]]: three nations grow the west's bread,
-both crowns were Vaelic, and the war was fought inside the grain belt rather
-than along its edge.
+## How the war ended
 
-The Hungry Year is why the [[The Pilgrim's Peace|Pilgrim's Peace]] reads as it does. Every clause
-in it with teeth is about credit, supply and food rather than about armies.
+No decisive battle broke the stalemate. By Year 11, both crowns were fighting
+entirely on borrowed coin. Facing ruinous default, the
+[[Thurion Merchant Alliance]] called in every war loan at once; in the same
+month, Kelvary's Muster Court suspended all new charters to both claimants.
+Within six weeks, treasuries and camp rosters went dry.
 
-## Ambry Ford
+Gerhard Dravensk had died of camp fever by then; Aleksander Kesslin signed the
+armistice. Delegations gathered at Concord under [[Thesal Theocracy|Thesal]]
+mediation, where the Diet elected a compromise candidate nobody had proposed in
+eleven years — **Rutger Thornwycke**, whose thirty-one-year reign earned deep
+respect largely because he owed favours to neither faction. Together the
+belligerents sealed [[The Pilgrim's Peace]].
 
-The war's other memory belongs to [[Kelvary March]]. In the eighth year two
-chartered companies — both Kelvary, both properly sealed by the Muster Court —
-met at a ford neither paymaster could afterwards prove he had ordered taken.
-They recognised each other. They fought anyway, for eleven hours, and between
-them lost more men than the March had lost in the preceding century of selling
-soldiers.
+## What the war left behind
 
-They were neighbours. Kelvary is a small country and its regiments recruit from
-the same valleys. Almenara buried both companies in one season and has not
-chartered opposite sides of the same conflict since — a rule that appears in no
-statute and has never once been broken.
-
-## A bank and a muster court
-
-Not with a battle. With a bank and a muster court.
-
-By the eleventh year both crowns were fighting entirely on credit. The
-[[Thurion Merchant Alliance]] had lent to both, could no longer pretend either
-would repay, and called the loans. In the same month the Muster Court at
-Almenara suspended new charters to either crown, for reasons Kelvary has
-always described as commercial and everyone else understands as Ambry Ford.
-
-The money stopped and the soldiers stopped within about six weeks of each
-other, and neither crown could raise another season.
-
-Gerhard Dravensk was dead of fever by then. Aleksander Kesslin was not, and
-signed. Both delegations went to Concord because [[Thesal Theocracy]] was the
-only capital on the continent that had denounced neither of them; the Diet
-reconvened there under Thesal mediation and elected a third man nobody had
-proposed in eleven years — **Rutger Thornwycke**, who reigned thirty-one years
-and is generally reckoned the best High Prince Vaelic ever had, largely because
-he had no faction to reward.
-
-What they signed is the [[The Pilgrim's Peace|Pilgrim's Peace]].
-
-## The inheritance
-
-- **A continent that believes wars are stopped by ledgers.** This is not
-  cynicism. It is the one thing that demonstrably worked, and it is the weight
-  the Peace actually carries.
-- **A hundred miles of Vaelic frontier the Lichdom never gave back**, and the
-  Drake Rider Order in the shape that grew around that fact.
-- **Dalstan's precedent, unretracted.** The Cathedral Court still holds its
-  rite valid, which is why licensing inquisitions abroad feels to Dalstan like
-  an old right and to everyone else like the same move again.
-- **[[Tessine]] as it now is** — a neutral harbour that took both sides'
-  fortunes and both sides' exiles and never gave either back.
-- **Nobody who won.** This matters at the table more than any of the above.
-  There is no victor's narrative in Saeroth, no nation that remembers the war
-  fondly, and no crown that can invoke it to justify anything. Every court's
-  version of the Two-Crown War is a story about how it was somebody else's
-  fault and everybody's disaster.
+- **Faith in financial deterrence.** Western courts believe ledgers stop wars
+  where treaties fail, because calling the loans actually ended 2316.
+- **Lost Vaelic ground.** The [[Lazarian Lichdom]] kept the hundred miles of
+  southern borderland it seized during the Drake Riders' stand-down.
+- **Dalstan's unretracted claim.** Ostravin still insists its Cathedral Court
+  rite is valid abroad, underpinning its modern cross-border inquisitions.
+- **Modern [[Tessine]].** The free port grew rich absorbing war-exiles and
+  fleeing fortunes from both camps.
+- **No victor's myth.** Nobody remembers the Two-Crown War with pride; every
+  nation tells it as a disaster someone else started.
 
 ## Threads
 
-- **Vaelic's next Diet.** The current one is unsettled: [[House Aldreich]]'s
-  own succession is in doubt and [[House Kesslin]] is assembling votes against
-  the Drake Rider Order. Everyone in that room knows precisely what a
-  deadlocked Diet costs, which is the best reason to think it will not happen
-  again and the reason it would be catastrophic if it did.
-- **The seventh seat.** The technicality that left a seat vacant was fixed
-  afterwards. Whether it was fixed *well* has never been tested, because there
-  has not been a contested Diet since.
-- **Sixty years is one lifetime.** The last people who fought in it are in
-  their eighties. The last people who remember the Hungry Year as children are
-  in their sixties and run things. When that generation goes, the Peace loses
-  the only argument for it that has never needed explaining.
+- **Vaelic's coming Diet.** With [[House Aldreich]]'s succession uncertain and
+  [[House Kesslin]] counting votes against the Drake Riders, everyone in
+  Reichsmund remembers what a deadlocked election cost sixty years ago.
+- **The untested seventh-seat fix.** The technicality that left an elector seat
+  empty in 2305 was patched after the Peace, yet no contested Diet has ever
+  tested whether the fix holds.
+- **A fading generation.** The last veterans of 2316 are in their eighties, and
+  children who survived the Hungry Year are now elderly councillors. As living
+  memory dies out, the Peace loses its strongest emotional anchor.

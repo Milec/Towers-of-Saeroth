@@ -7,30 +7,68 @@ founded: c. 940 AR, and three times since — most recently 2337
 view: nation
 ---
 
-Downwind of [[Cindral Ashlands]] lies the richest farmland anyone has ever
-been afraid to live on. Ashfall buries the Pale about once a generation, and
-in the years between it makes the best soil on the continent. So the Ashkari
-farm on a clock nobody can read. Plant, prosper, evacuate, return, dig out,
-plant again. They are unsentimental, well drilled, and famously hard to
-impress. A Pale household measures its wealth by how fast it can be got onto
-a cart.
+Downwind of [[Cindral Ashlands]] lies the richest black-loam farmland on the
+continent — and the deadliest. Once every generation or two, volcanic ashfall
+buries the Pale knee-deep, choking wells and collapsing roofs before settling
+into fresh mineral soil. The Ashkari build their lives around that cycle:
+every farmstead keeps its valuables packed in chest-carts, every village sits
+within a day's march of a painted evacuation road, and nobody wastes money on
+stone ornament that will have to be dug out in forty years.
 
-- **Founded** c. 940 AR, and three times since on the same stone footings by the same people. The fourth was 2337, the year after the last fall. The wards began as an evacuation system and acquired a government by doing the job well; the Warden's office started as whoever decided when to run.
-- **Capital** Vetch Landing, rebuilt four times on the same stone footings because the footings are the part worth keeping
-- **Geography** Broad ash plains and terraced river valleys under the volcanic highland; every settlement sits within a day of a marked evacuation road
-- **Government** A Warden elected for seven years, who may order an evacuation without consulting anyone and answers for it afterwards
-- **Races** [[Human|Humans]], [[Oread|Oreads]], [[Dwarf|Dwarves]], [[Ifrit|Ifrits]], [[Halfling|Halflings]]
-- **Naming** Clipped and practical, often after the ground itself. Hesper Vetch, Orin Dalk
+It has now been nearly forty years since the last great fall in 2336. In the
+past month, the elected Warden quietly sent survey crews to repaint the
+evacuation markers — and across Vetch Landing, families are watching the
+smoke-plumes over the ridge and arguing about whether to harvest early or pack
+the wagons now.
+
+## Internal fault lines
+
+- **The Warden's silent repainting.** Because a Warden can declare an
+  evacuation on her own authority and answer to the ward assemblies only
+  afterward, calling a false alarm ruins a harvest while waiting a day too long
+  buries a valley. Merchants with full wine cellars want proof before anyone
+  panics; hill-ward elders remember 2336 and want the carts loaded already.
+- **Old footings against new settlers.** Eleven thousand refugees from the
+  Hungry Year settled in the Pale and have never lived through a real ashfall.
+  Native Ashkari families grumble that newcomers build heavy timber barns,
+  neglect wagon drills, and treat the evacuation markers as local folklore.
+- **Salvage rights after a fall.** Whenever the ash settles, licensed salvage
+  crews dig out buried towns and claim a share of what they recover. Poorer
+  wards accuse rich salvage syndicates of waiting just long enough for
+  stranded families to sell off their deeds cheap.
+
+- **Founded** c. 940 AR, and resettled three times since on the same stone
+  foundations — most recently in 2337, the year after the last fall. The ward
+  assemblies began as neighbourhood evacuation drills and grew into a standing
+  government; the Warden's office started as the person trusted to give the
+  order to run.
+- **Capital** Vetch Landing, rebuilt four times on the same heavy stone
+  footings
+- **Geography** Wide ash-loam plains and terraced river valleys below the
+  volcanic highlands, crossed by maintained evacuation roads leading toward
+  [[Thornwild Confederation|Thornwild]] canopy shelter
+- **Government** A Warden elected for a seven-year term, with sole authority to
+  order an evacuation and answer to the ward assemblies afterward
+- **Races** [[Human|Humans]], [[Oread|Oreads]], [[Dwarf|Dwarves]],
+  [[Ifrit|Ifrits]], [[Halfling|Halflings]]
+- **Naming** Short, practical names often drawn from soil and landforms —
+  Hesper Vetch, Orin Dalk
 - **Faith** [[Erastil]] for the harvest and the household, kept plainly; [[Pharasma]] for the counting of the dead after a fall, since the Pale has never pretended those years do not come
-- **Economic Specialties** Grain and vine crops of exceptional quality, sulphur, pumice, glass, ash-glaze pottery, salvage work after a fall
-- **Military** A militia of every able adult, organized by ward; drilled for evacuation as much as for war, and unnervingly good at both
-- **History** Ashkar Pale has never fought a war with a neighbour and has never needed to. The mountain has killed more Ashkari than every army in history put together. It sent nobody to the [[The Two-Crown War|Two-Crown War]] and took in eleven thousand who had nowhere else to go after the Hungry Year.
-- **Reputation** Stubborn, practical, impossible to frighten with anything short of a mountain
-- **Tension** The last fall was forty years ago and the current Warden has begun quietly re-marking the evacuation roads. Nobody has asked her why, and the silence is doing the asking
+- **Economic Specialties** High-yield grain and wine grapes, sulphur, pumice,
+  glass, ash-glaze pottery, post-disaster salvage
+- **Military** Adult ward militias drilled equally for orderly evacuation and
+  field defence
+- **History** Ashkar Pale has never fought a war of conquest with a neighbour;
+  the volcanic range has killed far more Ashkari than any army. It stayed out
+  of the [[The Two-Crown War|Two-Crown War]] and sheltered eleven thousand
+  displaced survivors of the Hungry Year.
+- **Reputation** Unflappable, practical, and hard to intimidate
+- **Tension** Forty years have passed since the last eruption, and the current
+  Warden has begun quietly re-marking the evacuation roads without telling the
+  assemblies what her scouts saw on the ridge.
 
-*Volcanic soil, a fixed cycle of catastrophe, and a people organized around
-surviving it — the Pale is where a party goes for a deadline that is
-geological rather than political.*
+*Volcanic soil, a looming geological clock, and a society engineered to pack up
+and survive it — the Pale gives a campaign a deadline no treaty can postpone.*
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Thornwild Confederation]] — **Friendly**: When the mountain goes, the Pale evacuates into Thornwild canopy, and has done for six recorded falls. …
     - [[Xian Ti]] — **Friendly**: Ward assemblies and examination halls: two administrative cultures that recognise each other on sight. …

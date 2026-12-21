@@ -7,26 +7,65 @@ founded: Disputed. Surface records begin c. 860 AR; the Reaches say long before 
 view: nation
 ---
 
-Nothing survives the Undertide by accident. Every hold is built around a
-secret worth keeping — a mineral vein, a sealed vault, a passage to
-somewhere older and worse — and every citizen is trained from childhood to
-notice when a stranger is asking the wrong questions. Trust is not
-withheld out of cruelty; it's withheld because the surface has no idea
-what actually lives down here.
+Down in the Undertide, every cavern hold survives because it guards something
+worth hiding — a silver seam, a clean aquifer, an ancient vault, or a tunnel
+leading somewhere best left sealed. Children learn early to watch a stranger's
+eyes when they ask after routes and depths. The Reaches keep surface powers at
+arm's length because they know how much older and stranger the deep dark is
+than anything walking under the sun.
 
-- **Founded** c. 860 AR, if you believe the surface. The Warden-Conclave predates every claim made about it, including its own. What the Reaches say is that the deep holds were settled by people going down rather than out, and that the surface's dates for this are wrong.
-- **Capital** Sunkenhold, a warden-hold built across a chasm, reachable only by bridges that can be cut from either side
-- **Geography** A cavern network running beneath the northern mountains and well past them; the Reaches claim more territory than anyone above ground has confirmed
-- **Government** Warden-Conclave of the Deep Holds
-- **Races** [[Duskwalker|Duskwalkers]], [[Umbral Gnome|Umbral Gnomes]], [[Kobold|Kobolds]], [[Automaton|Automatons]] (built to survive where flesh struggles)
-- **Naming** The same compounds gone quiet and downward. Vell Downkeep, Ashen Marrow
-- **Culture** Information is currency, and everyone assumes everyone else is holding out. A Warden's authority rests entirely on knowing things no rival Warden does.
+This year, even the Warden-Conclave's legendary calm has cracked. A lower hold
+sealed its own iron gates from the inside — right beside the Rumoured site of
+[[The Sealed Ascent]] — and the Conclave has voted twice to leave it shut and
+deny that anything stands behind those doors.
+
+## Internal fault lines
+
+- **The sealed hold and the Conclave's silence.** Senior Wardens in Sunkenhold
+  voted twice against sending a survey team to the hold that locked itself in,
+  enforcing a strict gag order on every scout who saw the lower gallery.
+  Neighbouring holds along that tunnel branch feel abandoned and have begun
+  trading rumours — and private rescue contracts — behind the Conclave's back.
+- **Brokers who sell to everyone.** The Conclave's wealth comes from selling
+  intelligence and rare reagents simultaneously to [[Quivar]],
+  [[Thurion Merchant Alliance]], [[Voskreld Union]], and the
+  [[Lazarian Lichdom]]. Deep-hold [[Pharasma]] wardens despise doing business
+  with the Lichdom and warn that double-dealing an undead empire will
+  eventually bring bone legions down the shafts.
+- **Construct labour and living artisans.** [[Automaton|Automatons]] endure
+  toxic vents and crushing depths that kill flesh, making the holds that repair
+  them rich — while umbral gnome and kobold miners complain that Wardens trust
+  metal sentinels more than their own citizens.
+
+- **Founded** Disputed. Surface chronicles date the Reaches to c. 860 AR, while
+  the Warden-Conclave insists its deepest holds were settled by people going
+  downward long before the current calendar began.
+- **Capital** Sunkenhold, a fortified chasm-city suspended across narrow stone
+  spans engineered to drop at a moment's notice
+- **Geography** A sprawling subterranean web of caverns, blind rivers, and
+  deep-vein tunnels stretching beneath the northern mountains and far beyond
+  any surface map
+- **Government** Warden-Conclave of the Deep Holds, where each Warden's weight
+  depends on the secrets their hold controls
+- **Races** [[Duskwalker|Duskwalkers]], [[Umbral Gnome|Umbral Gnomes]],
+  [[Kobold|Kobolds]], and [[Automaton|Automatons]] built for hazardous depths
+- **Naming** Quiet, subterranean compound names — Vell Downkeep, Ashen Marrow
+- **Culture** Information serves as both currency and armour; every negotiation
+  assumes the other side is holding back half the truth.
 - **Faith** Patron [[Norgorber]], god of secrets — an unsettlingly literal fit for a nation whose currency is information. [[Pharasma]] is kept in the deepest holds, where the dead are numerous and very old
-- **Economic Specialties** Deep-vein minerals, luminous fungus cultivation, salvaged relics, secret-keeping as a paid service, construct labor
-- **Military** Tunnel ambush corps, construct sentinels, fungal beast handlers, deep scouts
-- **History** Fought nobody in the [[The Two-Crown War|Two-Crown War]] and sold each side everything it knew about the other. Nearly every covert arrangement the Conclave holds today began as a wartime one that nobody thought to cancel.
-- **Reputation** Secretive, self-sufficient, and unnervingly hard to surprise
-- **Tension** A deep hold has sealed itself from the inside and the Warden-Conclave has voted twice not to investigate, which tells the other holds everything they need to know
+- **Economic Specialties** Deep-vein ores, luminous fungus farming, salvaged
+  relics, paid secret-keeping and intelligence brokerage, construct labour
+- **Military** Tunnel ambush corps, construct sentinels, fungal-beast handlers,
+  deep scouts
+- **History** The Reaches stayed out of the [[The Two-Crown War|Two-Crown War]]
+  and quietly sold military intelligence to both camps. Most of the Conclave's
+  modern covert networks are wartime pipelines that nobody ever bothered to
+  close.
+- **Reputation** Clandestine, self-reliant, and almost impossible to catch off
+  guard
+- **Tension** A deep hold sealed itself from the inside near
+  [[The Sealed Ascent]], and the Warden-Conclave has voted twice not to
+  investigate — leaving lower holds wondering what is pushing up from below.
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Melisor Magocracy]] — **Trade**: Deep reagents and luminous fungus, sold by the Warden-Conclave at prices the academies resent and pay
     - [[Nordheim]] — **Trade**: Amber and whale oil down into the deep holds, deep-vein iron back up. …

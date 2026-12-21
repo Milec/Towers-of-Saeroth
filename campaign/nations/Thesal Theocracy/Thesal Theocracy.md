@@ -7,24 +7,50 @@ founded: 1976 AR as a nation; 1496 as the Concord
 view: nation
 ---
 
-Every good and neutral deity has a temple in Thesal, and tolerance is held
-to be sacred in its own right rather than merely convenient. A Sarenite
-hospice and a Desnan waystation share a street and a well and give each
-other no trouble at all. When two nations need a mediator that neither will
-refuse, they send for Thesal.
+Thesal is built on a deliberate gamble: that rival faiths can share one city,
+one charter, and one water supply without tearing each other apart. Every
+recognized good and neutral deity keeps a temple inside Concord's sacred
+precinct. On any given morning, Sarenite orderlies carry linen past Desnan
+wayfarers' hostels while Pharasmin clerks log births and deaths under the same
+colonnades. When two foreign courts need a mediator neither side can dismiss as
+bought, they still send for Thesal.
 
-- **Founded** 1976 AR, out of a church founded in 1496: the first order of the **Concord**, which [[Dalstan]] and the [[Lazarian Lichdom]] broke away from four centuries ago. Thesal held the city, the archives, and the numbers to call both departures heresy and win that war inside a year. It refused to fight it. It would not compel belief, so it let them go, and answered the loss by opening its precinct to every faith that would come. The state lost two thirds of itself. The city did not. Concord is larger and busier now than it ever was as the seat of one church, and is the largest religious city in the world — see [[The Sundering of the Concord]]
-- **Capital** Concord, a sprawling holy city where the temples of a dozen faiths share a single sacred precinct and a single water supply. Pilgrimage, hospices and schools fill districts the old church-state never built, and a good deal of the building is paid for by [[Vaelic Principality]]
-- **Geography** Central crossroads country, crossed by pilgrim roads kept deliberately open and unfortified
+Keeping that peace is harder than outsiders assume. Concord's hospices are
+perpetually crowded with Dalstani refugees, stewards bicker over precinct
+well-maintenance and endowment budgets, and the nation's open-road charter
+leaves its border towns exposed to neighbours who do not share Thesal's
+scruples.
+
+## Internal fault lines
+
+- **The tolerance dilemma.** [[Dalstan]] missionaries now preach openly at
+  Thesal's border shrines, drawing crowds and taunting local wardens. Younger
+  clergy and border mayors want them expelled before someone gets killed; the
+  senior Sarenite and Desnan seats on the Council warn that the day Concord
+  polices sermons, the charter is dead.
+- **Vaelic's quiet leverage.** Concord outgrew Thesal's local harvests long
+  ago. Because [[Vaelic Principality]] sends grain down the Pilgrim's Stair and
+  endows much of the hospice network, Vaelic envoys carry unspoken weight in
+  precinct politics — a fact many Shelynite and Pharasmin delegates resent but
+  cannot afford to challenge.
+- **Charity versus upkeep.** Refugee inflows from the Dalstani border strain
+  the wards every winter. Parish stewards in Concord's older districts quietly
+  complain that foreign pilgrims and wounded strangers receive fresh bandages
+  and soup while the city's own cisterns and aqueducts wait another year for
+  repair.
+
+- **Founded** 1976 AR, out of a church founded in 1496: the first order of the **Concord**, which [[Dalstan]] and the [[Lazarian Lichdom]] broke away from four centuries ago. Thesal held the city, the archives, and the numbers to declare both departures heresy and crush them within a year. Instead, its clerics refused to compel belief by force, let both orders go, and opened Concord's precinct to every good and neutral faith that would come. The old church-state shrank by two thirds, yet Concord itself grew into the busiest religious city on the continent — see [[The Sundering of the Concord]]
+- **Capital** Concord, a sprawling holy city where temples of a dozen faiths share a single walled precinct, a common aqueduct system, and crowded hospice quarters largely endowed by [[Vaelic Principality]]
+- **Geography** Central crossroads country laced with unfortified pilgrim roads, roadside wells, and stone waystations
 - **Government** Council of High Clerics representing every recognized faith
 - **Races** Every ancestry
-- **Naming** Latin and ecclesiastical, often a title in place of a surname. Serapha of the Third Hospice, Brother Ottavian
+- **Naming** Latinate and ecclesiastical, often substituting a hospice or order title for a surname — Serapha of the Third Hospice, Brother Ottavian
 - **Faith** Patron [[Sarenrae]], goddess of healing and redemption, whose hospices are the nation's most visible export. By charter every good or neutral faith holds a temple in Concord. After hers, the largest belong to [[Shelyn]], [[Desna]] and [[Pharasma]]
 - **Economic Specialties** Healing, religious pilgrimage, education, charity, medicine
 - **Military** Paladins, clerics, defensive militias, hospital corps
-- **History** Refused both crowns in the [[The Two-Crown War|Two-Crown War]], and was denounced by both in the same season for it. That is why both could eventually sit in the same room at Concord. The [[The Pilgrim's Peace|Pilgrim's Peace]] was signed in its precinct, and the Concord Table has met there every third spring for sixty years. Thesal supplies the room, the record, and no opinion whatever.
-- **Reputation** Trusted mediators and healers
-- **Tension** [[Dalstan]] missionaries have started preaching openly in the border shrines. Thesal's own doctrine of tolerance is the reason it cannot simply throw them out
+- **History** Thesal refused to back either claimant in the [[The Two-Crown War|Two-Crown War]] and was denounced by both sides for it. That stubborn neutrality is the only reason both crowns eventually agreed to meet inside Concord's walls to sign the [[The Pilgrim's Peace|Pilgrim's Peace]]. Every third spring since, the Concord Table has convened there while Thesal's scribes host the halls, keep the minutes, and decline to cast a vote.
+- **Reputation** Trusted mediators and tireless healers, sometimes dismissed by harsher courts as naive
+- **Tension** [[Dalstan]] missionaries are preaching openly in Thesal's border shrines, daring the Council to either break its own charter of tolerance or watch its border parishes fracture.
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Corvane Republic]] — **Allied**: A standing accord over the Dalstani refugee flow — Thesal hospices staff Corvane's overflowing wards, and Corvane's assembly argues Thesal's case where a theocracy's own word carries less
     - [[Vaelic Principality]] — **Allied**: Vaelic feeds Concord: grain out of the Diet's estates over the Pilgrim's Stair, and the coin that endows the hospices, in place of any troops at all. …

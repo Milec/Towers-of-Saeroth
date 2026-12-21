@@ -7,32 +7,54 @@ founded: 1976 AR
 view: nation
 ---
 
-Dalstan's nobility measures devotion the way other nations measure gold. In
-Dalstan those are the same measurement. Cathedrals here are gilded rather
-than austere, penance is a public performance staged in silk, and suffering
-is a currency the pious are expected to spend lavishly. A lord who has not
-commissioned a martyr's shrine in his own likeness is reckoned spiritually
-behind on his dues.
+In Dalstan, wealth and piety are braided together so tightly that most nobles
+cannot tell where one ends and the other begins. Cathedrals in the fertile
+valleys gleam with leaf-gold, penitent processions walk in dyed silk, and a
+great house proves its devotion by commissioning martyr-shrines, buying brass
+indulgence seals for its lintels, and funding inquisitorial circuits.
 
-Not everyone gets to take part in the opulence. The zealotry falls hardest on
-whoever the Cathedral Court decides looks least like grace. It decides
-often.
+Life looks different up on the rocky slopes. Poor hill-parishes and the
+persecuted [[Tiefling]] quarters bear the sharp end of the Cathedral Court's
+discipline — public penance, heavy tithes, and sudden heresy hearings whenever
+a local magistrate needs to show zeal. Even so, Dalstan holds together because
+it delivers something real to its loyal valley towns: patrolled roads, fixed
+interest from the tithe-banks, and cathedral grain stores that open in hard
+winters for parishes in good standing.
+
+## Internal fault lines
+
+- **The Gilded See against the Hairshirts.** Out in the hill-country, austere
+  rural priests still take [[Zon-Kuthon]]'s discipline literally — wearing
+  coarse wool, fasting through winter, and preaching that Ostravin's silk-clad
+  bishops have sold the faith for silver. They rarely rebel openly, because
+  they fear [[Thesal Theocracy|Thesal]]'s softness even more than Ostravin's
+  greed, yet their sermons make the Cathedral Court nervous.
+- **Valley order versus slope misery.** Prosperous lowland estates and
+  merchant-farmers quietly back the Inquisition because it keeps banditry off
+  the shrine roads and enforces contracts without delay. Families on the
+  slopes — and any Tiefling caught outside their ward after curfew — experience
+  the same courts as legalized predation.
+- **Relics nobody inspects too closely.** Ostravin's booming trade in certified
+  martyr-bones and gilded reliquaries depends on quiet shipments out of
+  [[Lazarian Lichdom|Lazarian]] grave-fields. Most parish priests genuinely
+  believe the bones on their altars are saints; the handful of Cathedral Court
+  factors who know the truth keep quiet to stay alive.
 
 - **Founded** 1976 AR. The second order of the **Concord**, which demanded the council condemn mercy itself as heresy and, refused, walked out in fury four centuries ago with a third of the clergy, a third of the treasury and most of the relics, to found its own see at Ostravin. Four centuries later the wrath has found it profitable. It considers itself the Concord's true heir and [[Thesal Theocracy]] the remnant that lost its nerve — see [[The Sundering of the Concord]]
-- **Capital** Ostravin, the Gilded See, where the cathedral's roof is worth more than the district beneath it
-- **Geography** Hill country of cathedral-towns and pilgrim shrines, prosperous in the valleys and conspicuously poor on the slopes
+- **Capital** Ostravin, the Gilded See, where the cathedral's copper-and-gold roof rises above crowded tenement alleys and wax-seal stalls
+- **Geography** Hill country of cathedral-towns and pilgrim shrines, with rich estates in the valleys and thin, stony farms on the slopes
 - **Government** Grand Inquisitor-King, anointed for life by the Cathedral Court
-- **Races** [[Human|Humans]] (clergy and nobility), [[Aasimar|Aasimar]] (revered as living proof of favor), [[Tiefling|Tieflings]] (a persecuted underclass, blamed on principle)
-- **Naming** Slavic given names under gilded titles. Yevka Doranin, Inquisitor Vasil Krume
-- **Culture** Faith is inseparable from status; the richer the display of devotion, the more genuine it's assumed to be. Suffering is sanctified only when it's someone else's.
+- **Races** [[Human|Humans]] (clergy, nobility, and valley commoners), [[Aasimar|Aasimar]] (revered as visible proof of grace, often pressured into priesthood from childhood), [[Tiefling|Tieflings]] (a restricted underclass blamed first whenever crops or prayers fail)
+- **Naming** Slavic given names paired with ecclesiastical or gilded titles — Yevka Doranin, Inquisitor Vasil Krume
+- **Culture** Public devotion doubles as social credit. Households display stamped indulgence plaques beside their doors, and charity is expected to be witnessed. In the hill-parishes, older habits of genuine self-denial survive alongside deep resentment of Ostravin's court.
 - **Faith** Patron [[Zon-Kuthon]], whose doctrine that suffering refines the soul has been reinterpreted, slowly and to Dalstan's own advantage, into a licence for splendour. [[Asmodeus]] supplies the rest of the theology — hierarchy, binding contract, and the indulgence trade that funds the cathedrals
 - **Economic Specialties** Gilded relics, penitent's silk, ceremonial armaments, tithe-banking, indulgence brokerage
 - **Military** Inquisitorial knights, flagellant shock troops, cathedral guard, relic-bound zealots
-- **History** Backed the Ostravin crown through all eleven years of the [[The Two-Crown War|Two-Crown War]] and came out of it with the thing it actually wanted: the precedent that the Cathedral Court's rite is a valid one. It has never retracted that claim, which is why licensing inquisitions abroad feels to Dalstan like an old right and to everyone else like the same move again.
-- **Reputation** Devout to the point of cruelty, and richer than its piety should allow
-- **Want** The Cathedral Court wants every neighboring court to convert, gilded shrine by gilded shrine.
-- **Won't** Dalstan will not admit that its faith and its avarice are the same appetite wearing different robes.
-- **Tension** The Cathedral Court has begun licensing inquisitions beyond Dalstan's own borders, and has not yet been told no by anyone with the standing to make it stick
+- **History** Dalstan backed the Ostravin crown through all eleven years of the [[The Two-Crown War|Two-Crown War]] to win a single concession: recognition that the Cathedral Court's rite carries legal standing. Dalstan still cites that precedent whenever it licenses inquisitors across foreign borders, while neighboring courts treat those writs as quiet annexation.
+- **Reputation** Fiercely devout, brutally orderly, and far wealthier than an austere creed ought to be
+- **Want** The Cathedral Court wants neighboring realms to accept its rites and courts, parish by parish, until Ostravin's seal outranks local crowns.
+- **Won't** Ostravin's bishops will not admit — even to their own hill-priests — that their tithe-banks and their theology now serve the same appetite.
+- **Tension** The Cathedral Court has started issuing inquisitorial writs beyond Dalstan's borders, testing whether [[Vaelic Principality]] or any other neighbour has the will to arrest a licensed inquisitor and start a diplomatic crisis.
 - **Relations** — in brief; every tie in full, and the web, are in [[Political Relations]]
     - [[Thurion Merchant Alliance]] — **Trade**: Gilded relics out, tithe-silver in, and the Alliance's factors are the only foreigners the Cathedral Court receives without an inquisitor present
     - [[Silicar]] — **Friction**: Indulgence brokers working Silicar's farm cantons, selling absolution to people the guilds consider their own. …
